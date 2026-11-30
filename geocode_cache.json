@@ -35,6 +35,10 @@
   43.5674662,
   10.5066841
  ],
+ "@comune:Montecatini Val di Cecina": [
+  43.3928165,
+  10.7490933
+ ],
  "@comune:Montescudaio": [
   43.3262785,
   10.6269946
@@ -138,6 +142,7 @@
  ],
  "Caserma Gamerra, Via di Gello 138, Pisa": null,
  "Castel Tonini, Via Marianini, Buti": null,
+ "Castello Ginori di Querceto, Via del Borgo, Montecatini Val di Cecina": null,
  "Certosa di Pisa, Via Roma, Calci": [
   43.7220444,
   10.5228002
@@ -275,6 +280,10 @@
   43.7102179,
   10.3990109
  ],
+ "Piazza Vittorio Veneto, Lajatico": [
+  43.4754674,
+  10.728172
+ ],
  "Piazza dei Cavalieri, Pisa": [
   43.7194618,
   10.4000909
@@ -338,10 +347,15 @@
  ],
  "Sistema Museale Ateneo, Via Bonanno Pisano, Pisa": null,
  "Stazione Leopolda, Piazza Guerrazzi, Pisa": null,
+ "Teatro Comunale di Fauglia, Piazza Trento e Trieste, Fauglia": null,
  "Teatro Comunale di Lari, Via Dante, Casciana Terme Lari": null,
  "Teatro Era, Via Indipendenza, Pontedera": [
   43.6645325,
   10.6482048
+ ],
+ "Teatro Marchionneschi, Via Palestro, Guardistallo": [
+  43.3136584,
+  10.6330877
  ],
  "Teatro Verdi, Via Palestro, Pisa": null,
  "Teatro Verdi, Via Verdi, Santa Croce sull'Arno": null,

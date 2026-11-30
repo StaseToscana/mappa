@@ -338,5 +338,15 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Montopoli_v.a.%2C_torre_di_san_matteo_01.JPG",
   "verificato": "2026-11-25"
+ },
+ "piazza vittorio veneto|lajatico": {
+  "luogo": "Piazza Vittorio Veneto",
+  "assente": true,
+  "verificato": "2026-11-30"
+ },
+ "teatro marchionneschi via palestro 44|guardistallo": {
+  "luogo": "Teatro Marchionneschi, Via Palestro, 44",
+  "assente": true,
+  "verificato": "2026-11-30"
  }
 }

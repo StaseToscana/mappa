@@ -263,5 +263,25 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Palaia%2C_rocca%2C_vista_02.JPG",
   "verificato": "2026-11-25"
+ },
+ "montecatini val di cecina": {
+  "comune": "Montecatini Val di Cecina",
+  "assente": true,
+  "verificato": "2026-11-30"
+ },
+ "lajatico": {
+  "comune": "Lajatico",
+  "file": "paese-lajatico-95u2mk.jpg",
+  "titolo": "Lajatico",
+  "autore": "Sailko",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Lajatico%2C_palazzo_gotti_00.JPG",
+  "verificato": "2026-11-30"
+ },
+ "guardistallo": {
+  "comune": "Guardistallo",
+  "assente": true,
+  "verificato": "2026-11-30"
  }
 }
