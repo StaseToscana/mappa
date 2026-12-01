@@ -768,5 +768,15 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Clusini.jpg",
   "verificato": "2026-11-26"
+ },
+ "capraia isola li|capraia isola": {
+  "luogo": "Capraia Isola, LI",
+  "assente": true,
+  "verificato": "2026-12-01"
+ },
+ "montemignaio ar|montemignaio": {
+  "luogo": "Montemignaio, AR",
+  "assente": true,
+  "verificato": "2026-12-01"
  }
 }

@@ -768,5 +768,20 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Campanile_Chiesa_di_San_Martino_(Bargecchia).jpg",
   "verificato": "2026-11-26"
+ },
+ "capraia isola": {
+  "comune": "Capraia Isola",
+  "assente": true,
+  "verificato": "2026-12-01"
+ },
+ "montemignaio": {
+  "comune": "Montemignaio",
+  "file": "paese-montemignaio-15sfg5p.jpg",
+  "titolo": "Montemignaio",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Montemignaio2.jpg",
+  "verificato": "2026-12-01"
  }
 }
