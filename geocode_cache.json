@@ -23,6 +23,10 @@
   43.6766738,
   10.5492244
  ],
+ "@comune:Castelnuovo Val di Cecina": [
+  43.2079982,
+  10.9060512
+ ],
  "@comune:Chianni": [
   43.4613075,
   10.6392538
@@ -320,6 +324,7 @@
   10.5995286
  ],
  "Riserva naturale Santa Luce, Via Rosignanina, Santa Luce": null,
+ "Sala Polifunzionale La Pista, Via Antonio Gramsci, Castelnuovo Val di Cecina": null,
  "San Giuliano Terme": [
   43.7629956,
   10.4410399
@@ -402,6 +407,10 @@
  "Via Roma, Peccioli": [
   43.5484461,
   10.7209707
+ ],
+ "Via Tosco Romagnola, San Miniato Basso, San Miniato": [
+  43.6909978,
+  10.832798
  ],
  "Via Vittorio Emanuele, Calcinaia": [
   43.6836852,

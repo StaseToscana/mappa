@@ -348,5 +348,10 @@
   "luogo": "Teatro Marchionneschi, Via Palestro, 44",
   "assente": true,
   "verificato": "2026-11-30"
+ },
+ "via tosco romagnola san miniato basso|san miniato": {
+  "luogo": "Via Tosco Romagnola, San Miniato Basso",
+  "assente": true,
+  "verificato": "2026-12-03"
  }
 }

@@ -283,5 +283,15 @@
   "comune": "Guardistallo",
   "assente": true,
   "verificato": "2026-11-30"
+ },
+ "castelnuovo val di cecina": {
+  "comune": "Castelnuovo Val di Cecina",
+  "file": "paese-castelnuovo-val-di-cecina-10r4mdf.jpg",
+  "titolo": "Castelnuovo di Val di Cecina",
+  "autore": "Peter von Wesendonk",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castelnuovo_di_Val_di_Cecina.JPG",
+  "verificato": "2026-12-03"
  }
 }
