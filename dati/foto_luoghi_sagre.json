@@ -353,5 +353,20 @@
   "luogo": "Via Tosco Romagnola, San Miniato Basso",
   "assente": true,
   "verificato": "2026-12-03"
+ },
+ "via roma|castellina marittima": {
+  "luogo": "Via Roma",
+  "assente": true,
+  "verificato": "2026-12-05"
+ },
+ "collezioni egittologiche via san frediano 12|pisa": {
+  "luogo": "Collezioni Egittologiche, Via San Frediano, 12",
+  "file": "collezioni-egittologiche-via-san-fredian-1px7tql.jpg",
+  "titolo": "Chiesa di San Frediano (Pisa)",
+  "autore": "Luca Aless",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Pisa_-_Chiesa_di_San_Frediano.JPG",
+  "verificato": "2026-12-05"
  }
 }

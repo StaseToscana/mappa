@@ -163,6 +163,10 @@
  "Chiesa di Santa Maria della Spina, Lungarno Gambacorti, Pisa": null,
  "Cinema Arsenale, Via San Martino, Pisa": null,
  "Cinema Teatro Odeon, Via dei Mille, Ponsacco": null,
+ "Collezioni Egittologiche, Via San Frediano, Pisa": [
+  43.718391,
+  10.4000143
+ ],
  "Comune di Calci, Piazza Garibaldi, Calci": null,
  "Comune di Crespina Lorenzana, Piazza Cesare Battisti, Crespina Lorenzana": null,
  "Convento di Nicosia, Nicosia, Calci": [
@@ -277,6 +281,7 @@
   43.7117997,
   10.6200781
  ],
+ "Piazza Rimembranza, Santa Luce": null,
  "Piazza San Matteo, Montopoli in Val d'Arno": [
   43.668714,
   10.7602282
@@ -404,6 +409,10 @@
  "Via Rinaldo Piaggio, Pontedera": [
   43.6609852,
   10.6331838
+ ],
+ "Via Roma, Castellina Marittima": [
+  43.4109244,
+  10.5767051
  ],
  "Via Roma, Peccioli": [
   43.5484461,
