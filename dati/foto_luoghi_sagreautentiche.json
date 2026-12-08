@@ -783,5 +783,15 @@
   "luogo": "Castelfranco di Sotto, PI",
   "assente": true,
   "verificato": "2026-12-03"
+ },
+ "civitella marittima gr|civitella marittima": {
+  "luogo": "Civitella Marittima, GR",
+  "assente": true,
+  "verificato": "2026-12-08"
+ },
+ "pergine valdarno ar|pergine valdarno": {
+  "luogo": "Pergine Valdarno, AR",
+  "assente": true,
+  "verificato": "2026-12-08"
  }
 }
