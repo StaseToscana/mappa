@@ -163,6 +163,7 @@
  "Chiesa di Santa Maria della Spina, Lungarno Gambacorti, Pisa": null,
  "Cinema Arsenale, Via San Martino, Pisa": null,
  "Cinema Teatro Odeon, Via dei Mille, Ponsacco": null,
+ "Cinema Teatro Olimpia, Via G.B. Barsuglia, Vecchiano": null,
  "Collezioni Egittologiche, Via San Frediano, Pisa": [
   43.718391,
   10.4000143
@@ -224,14 +225,23 @@
   43.7147201,
   10.4078619
  ],
+ "Museo Nazionale di Palazzo Reale, Lungarno Pacinotti, Pisa": [
+  43.7164001,
+  10.3969905
+ ],
  "Museo Piaggio, Via Rinaldo Piaggio, Pontedera": null,
  "Museo degli Strumenti di Fisica-Ludoteca Scientifica, Largo Padre Renzo Spadoni, Pisa": null,
+ "Museo degli Strumenti per il Calcolo, Largo Padre Renzo Spadoni, Pisa": null,
  "Museo della Ceramica Coccapani, Via Aurelio Saffi, Calcinaia": [
   43.6844802,
   10.613951
  ],
  "Museo di Storia Antica di Bientina, Piazzetta dell'Angiolo, Bientina": null,
  "Officina Culturale San Miniato, Via Augusto Conti, San Miniato": null,
+ "Officine Garibaldi, Via Gioberti, Pisa": [
+  43.7145597,
+  10.4123351
+ ],
  "Orto Botanico di Pisa, Via Luca Ghini, Pisa": [
   43.7198464,
   10.3971804
@@ -251,6 +261,10 @@
  "Peccioli": [
   43.5480274,
   10.7208485
+ ],
+ "Piazza D'Appiano, Ponsacco": [
+  43.6207498,
+  10.6306551
  ],
  "Piazza Dante, San Miniato": [
   43.6816679,

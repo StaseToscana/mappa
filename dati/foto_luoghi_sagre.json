@@ -368,5 +368,25 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Pisa_-_Chiesa_di_San_Frediano.JPG",
   "verificato": "2026-12-05"
+ },
+ "museo nazionale di palazzo reale lungarno pacinotti 46|pisa": {
+  "luogo": "Museo Nazionale di Palazzo Reale, Lungarno Pacinotti, 46",
+  "file": "museo-nazionale-di-palazzo-reale-lungarn-1fo05op.jpg",
+  "titolo": "Museo nazionale di palazzo Reale",
+  "autore": "Federigo Federighi",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Reale_Pisa.jpg",
+  "verificato": "2026-12-10"
+ },
+ "officine garibaldi via gioberti|pisa": {
+  "luogo": "Officine Garibaldi, Via Gioberti",
+  "assente": true,
+  "verificato": "2026-12-10"
+ },
+ "piazza d appiano|ponsacco": {
+  "luogo": "Piazza D'Appiano",
+  "assente": true,
+  "verificato": "2026-12-10"
  }
 }
