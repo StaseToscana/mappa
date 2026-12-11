@@ -232,7 +232,7 @@
  "piazza garibaldi|santa croce sull arno": {
   "luogo": "Piazza Garibaldi",
   "assente": true,
-  "verificato": "2026-11-11"
+  "verificato": "2026-12-11"
  },
  "piazza dei miracoli|pisa": {
   "luogo": "Piazza dei Miracoli",
@@ -388,5 +388,10 @@
   "luogo": "Piazza D'Appiano",
   "assente": true,
   "verificato": "2026-12-10"
+ },
+ "mura di pisa piazza dei miracoli|pisa": {
+  "luogo": "Mura di Pisa, Piazza dei Miracoli",
+  "assente": true,
+  "verificato": "2026-12-11"
  }
 }

@@ -160,6 +160,7 @@
   43.7175773,
   10.404534
  ],
+ "Chiesa di San Michele, via san Michele 2/b, San Miniato": null,
  "Chiesa di Santa Maria della Spina, Lungarno Gambacorti, Pisa": null,
  "Cinema Arsenale, Via San Martino, Pisa": null,
  "Cinema Teatro Odeon, Via dei Mille, Ponsacco": null,
@@ -219,6 +220,10 @@
   10.9575816
  ],
  "Montione Badia, Via Tosco Romagnola, Cascina": null,
+ "Mura di Pisa, Piazza dei Miracoli, Pisa": [
+  43.7232892,
+  10.3929138
+ ],
  "Musei Villa Baciocchi, Via del Castello, Capannoli": null,
  "Museo Kienerk, Piazza Trento e Trieste, Fauglia": null,
  "Museo Nazionale San Matteo, Piazza San Matteo in Soarta, Pisa": [
@@ -366,6 +371,7 @@
   10.6858074
  ],
  "Santuario Madre dei Bimbi, Via di Cigoli, San Miniato": null,
+ "Santuario della Madonna delle Grazie, Tre Colli, Calci": null,
  "Scuola Superiore Sant’Anna, Piazza Martiri della Libertà, Pisa": [
   43.7206078,
   10.4026444
