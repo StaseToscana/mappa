@@ -162,6 +162,26 @@
     #btn-filtri-toggle.attivo { background: var(--rosso-tenue); border-color: var(--rosso); color: var(--rosso-scuro); }
 
     #filtri-riga { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    /* Filtri rapidi in sovraimpressione: sotto la mappa e la lista, sopra la barra. */
+    #riga-scorciatoie {
+      position: fixed;
+      left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px));
+      bottom: calc(var(--nav-h, 0px) + 8px);
+      z-index: 800; display: flex; gap: 8px;
+    }
+    #riga-scorciatoie .btn-filtro {
+      flex: 1 1 0; min-width: 0; background: var(--crema); border-color: var(--rosso); border-width: 2.5px;
+      padding: 10px 8px; font-size: 0.8rem; font-weight: 700; white-space: nowrap;
+      overflow: hidden; text-overflow: ellipsis;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.14);
+    }
+    #riga-scorciatoie .btn-filtro.attivo {
+      background: var(--rosso-scuro); color: #fff; border-color: var(--rosso-scuro);
+    }
+    /* Su desktop la mappa sta a destra della lista: la riga resta solo sulla mappa. */
+    @media (min-width: 761px) {
+      #riga-scorciatoie { left: 492px; right: 12px; bottom: 28px; }
+    }
 
     .btn-filtro {
       background: var(--crema);
@@ -177,6 +197,38 @@
     .btn-filtro:hover { border-color: var(--rosso); color: var(--rosso-scuro); }
     .btn-filtro.attivo { background: var(--rosso-scuro); color: white; border-color: var(--rosso-scuro); }
     .btn-filtro:active { transform: scale(0.95); }
+    .btn-filtro .punto-live {
+      display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+      background: var(--rosso-scuro); margin-right: 6px; vertical-align: middle;
+    }
+    #btn-in-corso.attivo .punto-live { background: #fff; }
+    @media (prefers-reduced-motion: no-preference) {
+      #btn-in-corso.attivo .punto-live { animation: puntoLive 1.6s ease-in-out infinite; }
+    }
+    @keyframes puntoLive { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    /* Posizione dell'utente: un bersaglio blu, diverso dai cerchi degli eventi. */
+    .marker-utente { background: transparent; border: none; }
+    .marker-utente-anello {
+      position: absolute; inset: 0; border-radius: 50%; box-sizing: border-box;
+      border: 3px solid #1A73E8; background: rgba(255,255,255,0.9);
+      box-shadow: 0 0 0 3px #fff, 0 2px 6px rgba(0,0,0,0.28);
+    }
+    .marker-utente-centro {
+      position: absolute; left: 50%; top: 50%; width: 9px; height: 9px;
+      margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: #1A73E8;
+    }
+    .marker-utente-alone {
+      position: absolute; inset: -11px; border-radius: 50%;
+      background: rgba(26,115,232,0.18); transform-origin: center;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .marker-utente-alone { animation: aloneUtente 2.4s ease-out infinite; }
+    }
+    @keyframes aloneUtente {
+      0% { transform: scale(0.5); opacity: 0.75; }
+      70%, 100% { transform: scale(1.2); opacity: 0; }
+    }
 
     .multiselect { position: relative; }
     .ms-toggle {
@@ -278,6 +330,12 @@
       padding: 10px 16px 4px; font-size: 0.8rem; font-weight: 700; color: var(--grigio-testo);
       letter-spacing: 0.3px; text-transform: uppercase;
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-wrap: wrap;
+    }
+    #nota-filtri {
+      width: 100%; margin-top: 4px; font-size: 0.78rem; font-weight: 400;
+      letter-spacing: 0; text-transform: none;
+      color: var(--grigio-testo);
     }
     /* Il link alle pagine provincia vive nella riga del contatore: è una riga
        che c'era già, così non costa altezza e non scorre via insieme ai giorni. */
@@ -582,39 +640,51 @@
       #province-backdrop { align-items: center; }
       #province-sheet { border-radius: 18px; margin-bottom: 0; max-height: 72vh; }
     }
+    /* La scheda evento sale dal basso e scorre al suo interno. */
     #dettaglio-panel {
-      position: fixed; top: 0; right: 0; bottom: 0; width: 460px; max-width: 100%;
+      position: fixed; left: 0; right: 0; bottom: 0; margin: 0 auto;
+      width: 100%; max-width: 560px; height: auto; max-height: 92vh;
       background: var(--crema-card); z-index: 1001; overflow-y: auto;
-      box-shadow: -8px 0 32px rgba(0,0,0,0.2);
-      transform: translateX(100%);
+      border-radius: 20px 20px 0 0;
+      box-shadow: 0 -10px 34px rgba(0,0,0,0.25);
+      transform: translateY(100%);
       will-change: transform;
+      overscroll-behavior: contain;
       /* niente "transition" qui: l'apertura, la chiusura e il trascinamento
          sono guidati dalla molla JS, che può essere interrotta e invertita
          in qualsiasi istante senza scatti (vedi funzione animaMolla). */
     }
     #dettaglio-drag-handle {
-      display: none;
+      position: sticky; top: 0; z-index: 3;
+      width: 40px; height: 5px; margin: 10px auto 2px;
+      background: rgba(0,0,0,0.22); border-radius: 3px;
+      /* Bordo chiaro: la maniglia resta visibile anche sopra la locandina. */
+      box-shadow: 0 0 0 2px rgba(255,255,255,0.55);
+      touch-action: none; cursor: grab;
     }
+    #dettaglio-drag-handle:active { cursor: grabbing; background: rgba(0,0,0,0.32); }
     @media (max-width: 760px) {
-      #dettaglio-panel { padding-top: env(safe-area-inset-top, 0px); }
-      #dettaglio-drag-handle {
-        display: block; position: sticky; top: 0; z-index: 3;
-        width: 40px; height: 5px; margin: 10px auto 2px;
-        background: rgba(0,0,0,0.15); border-radius: 3px;
-        touch-action: none; cursor: grab;
-      }
-      #dettaglio-drag-handle:active { cursor: grabbing; background: rgba(0,0,0,0.25); }
+      #dettaglio-panel { max-width: 100%; }
+    }
+    /* Barra fissa in cima al pannello: indietro e cuore restano a vista
+       anche quando il contenuto scorre. Non occupa spazio (altezza 0). */
+    #dettaglio-barra {
+      position: sticky; top: 0; z-index: 4;
+      height: 0; margin: 0; padding: 0;
     }
     #btn-chiudi-dettaglio, #btn-salva-dettaglio {
-      position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); z-index: 2;
-      background: rgba(0,0,0,0.5); color: white; border: none; border-radius: 50%; padding: 0;
+      position: absolute; top: 14px; z-index: 2;
+      background: rgba(0,0,0,0.5); color: white;
+      border: 2px solid var(--rosso); border-radius: 50%; padding: 0;
+      box-sizing: border-box;
       width: 38px; height: 38px; cursor: pointer; line-height: 1;
       display: flex; align-items: center; justify-content: center;
-      transition: background 0.15s; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+      transition: background 0.15s, border-color 0.15s;
+      -webkit-tap-highlight-color: transparent; touch-action: manipulation;
     }
     #btn-chiudi-dettaglio { left: 14px; }
     #btn-salva-dettaglio { right: 14px; font-size: 1.3rem; }
-    #btn-chiudi-dettaglio:hover, #btn-salva-dettaglio:hover { background: rgba(0,0,0,0.7); }
+    #btn-chiudi-dettaglio:hover, #btn-salva-dettaglio:hover { background: rgba(0,0,0,0.7); border-color: var(--rosso-scuro); }
     #btn-salva-dettaglio.attivo { background: var(--rosso-scuro); }
     #btn-chiudi-dettaglio:active, #btn-salva-dettaglio:active { transform: scale(0.92); }
     /* Il gesto "indietro" con lo swipe orizzontale e' gestito da JS: il browser tiene solo lo scroll verticale. */
@@ -624,6 +694,114 @@
     #dettaglio-zoom-hint {
       position: absolute; bottom: 10px; right: 10px; background: rgba(0,0,0,0.55); color: white;
       border-radius: 20px; padding: 4px 10px; font-size: 0.72rem; font-weight: 700; pointer-events: none;
+    }
+
+    /* ===== Scheda pin: bottom sheet che sostituisce il popup di Leaflet =====
+       Stessa fisica a molla del pannello dettaglio (#dettaglio-panel), ma su
+       translateY. Sta sopra la mappa e sotto i modali dei filtri. */
+    #scheda-pin {
+      position: fixed; left: 0; right: 0; bottom: var(--nav-h, 0px); margin: 0 auto;
+      width: 100%; max-width: 480px; max-height: 45vh;
+      display: flex; flex-direction: column; overflow: hidden;
+      background: var(--crema-card); color: var(--inchiostro);
+      font-family: 'League Spartan', sans-serif;
+      border-radius: 20px 20px 0 0;
+      border-top: 3px solid #CC0000;
+      box-shadow: 0 -10px 34px rgba(0,0,0,0.22);
+      z-index: 900;
+      /* Stato chiuso: tutta la scheda sotto il bordo dello schermo, oltre la barra mobile. */
+      transform: translateY(calc(100% + var(--nav-h, 0px) + 24px));
+      will-change: transform;
+      pointer-events: none;
+      /* niente "transition": apertura, chiusura e trascinamento passano dalla molla JS */
+    }
+    #scheda-pin.aperta { pointer-events: auto; }
+    #scheda-pin-maniglia {
+      flex-shrink: 0; width: 40px; height: 5px; margin: 9px auto 3px;
+      background: rgba(0,0,0,0.15); border-radius: 3px;
+      touch-action: none; cursor: grab;
+    }
+    #scheda-pin-maniglia:active { cursor: grabbing; background: rgba(0,0,0,0.25); }
+    #scheda-pin-corpo {
+      flex: 1 1 auto; min-height: 0; overflow-y: auto;
+      padding: 6px 16px 10px;
+      scrollbar-width: none; -ms-overflow-style: none;
+    }
+    #scheda-pin-corpo::-webkit-scrollbar { width: 0; height: 0; display: none; }
+    #scheda-pin-riga { display: flex; gap: 12px; align-items: flex-start; }
+    #scheda-pin-foto {
+      flex-shrink: 0; width: 96px; height: 96px; border-radius: 12px;
+      overflow: hidden; background: var(--crema);
+    }
+    #scheda-pin-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #scheda-pin-testi { flex: 1 1 auto; min-width: 0; padding-right: 46px; }
+    #scheda-pin-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.7rem; font-weight: 700; color: white;
+      padding: 3px 10px; border-radius: 20px; margin-bottom: 6px;
+    }
+    #scheda-pin-titolo {
+      font-size: 1.02rem; font-weight: 800; line-height: 1.25;
+      letter-spacing: -0.01em; margin-bottom: 6px;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .scheda-pin-meta {
+      display: flex; gap: 6px; font-size: 0.8rem; line-height: 1.4;
+      color: var(--grigio-testo); margin-bottom: 2px;
+    }
+    #scheda-pin-azioni {
+      flex-shrink: 0; display: flex; flex-wrap: wrap; gap: 6px;
+      padding: 8px 12px 10px; border-top: 1px solid var(--bordo);
+      background: var(--crema-card);
+    }
+    /* Bottoni bassi e stretti: la scheda deve lasciare spazio alla mappa. */
+    .btn-scheda {
+      flex: 1 1 0; min-height: 34px;
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 6px 8px; border: none; border-radius: 17px;
+      font-family: inherit; font-size: 0.76rem; font-weight: 700;
+      text-decoration: none !important; color: var(--inchiostro);
+      background: var(--crema); cursor: pointer; white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn-scheda:active { transform: scale(0.97); }
+    #btn-scheda-pin-completa { flex: 1.5 1 0; background: var(--rosso-scuro); color: white; }
+    /* Cuore dei preferiti in alto a destra della scheda del pin. */
+    #btn-scheda-pin-salva {
+      position: absolute; top: 20px; right: 12px; z-index: 3;
+      width: 38px; height: 38px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--crema); color: var(--rosso-scuro);
+      border: 1.5px solid var(--bordo); font-family: inherit;
+      font-size: 1.15rem; line-height: 1; cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #btn-scheda-pin-salva.attivo { background: var(--rosso-scuro); color: #fff; border-color: var(--rosso-scuro); }
+    #btn-scheda-pin-salva:active { transform: scale(0.92); }
+
+    /* ===== Condividi: menu per i browser senza condivisione di sistema ===== */
+    #condividi-backdrop {
+      display: none; position: fixed; inset: 0; background: rgba(20,10,8,0.55); z-index: 1100;
+      align-items: flex-end; justify-content: center;
+    }
+    #condividi-backdrop.aperto { display: flex; }
+    #condividi-sheet {
+      width: 100%; max-width: 480px; background: var(--crema-card);
+      border-radius: 20px 20px 0 0; padding: 16px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -8px 32px rgba(0,0,0,0.2); font-family: 'League Spartan', sans-serif;
+    }
+    #condividi-titolo { font-size: 1rem; font-weight: 800; margin-bottom: 12px; text-align: center; }
+    #condividi-opzioni { display: flex; flex-direction: column; gap: 8px; }
+    .btn-condividi-voce {
+      display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px;
+      padding: 10px 14px; border-radius: 14px; border: 1.5px solid var(--bordo);
+      background: var(--crema); color: var(--inchiostro); text-decoration: none;
+      font-family: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer;
+    }
+    .btn-condividi-voce:active { transform: scale(0.98); }
+    #btn-condividi-chiudi {
+      width: 100%; margin-top: 10px; padding: 10px; border: none; background: none;
+      color: var(--grigio-testo); font-family: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer;
     }
 
     #lightbox {
@@ -645,15 +823,41 @@
       position: absolute; top: calc(18px + env(safe-area-inset-top, 0px)); right: 18px; background: rgba(255,255,255,0.15); color: white;
       border: none; border-radius: 50%; width: 38px; height: 38px; font-size: 1.2rem; cursor: pointer;
     }
-    #dettaglio-body { padding: 22px; }
+    /* I dati della scheda passano nel pannello con una transizione condivisa
+       (animata da JS con l'API Web Animations, vedi morphDatiNelPannello_). */
+    #dettaglio-body { padding: 22px 22px calc(22px + env(safe-area-inset-bottom, 0px)); }
     #dettaglio-nome { font-size: 1.3rem; font-weight: 900; line-height: 1.2; letter-spacing: -0.012em; margin-bottom: 10px; }
     #dettaglio-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 700; padding: 5px 14px; border-radius: 20px; margin-bottom: 14px; }
     .dett-riga { display: flex; align-items: flex-start; gap: 10px; padding: 9px 0; border-top: 1px solid var(--bordo); font-size: 0.88rem; }
     .dett-riga .icona { font-size: 1.05rem; flex-shrink: 0; }
     #dettaglio-descrizione { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--bordo); font-size: 0.88rem; line-height: 1.6; white-space: pre-line; }
-    #dettaglio-azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-    .btn-azione { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 20px; font-weight: 700; font-size: 0.82rem; text-decoration: none !important; color: white !important; border: none; cursor: pointer; transition: transform 0.1s; }
-    .btn-azione:active { transform: scale(0.95); }
+    /* ===== Azioni del pannello: gruppi con titolo, bottoni tutti uguali ===== */
+    #dettaglio-azioni { display: flex; flex-direction: column; gap: 18px; margin-top: 18px; }
+    .dett-gruppo { display: flex; flex-direction: column; gap: 8px; }
+    .dett-gruppo-titolo {
+      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--grigio-testo); margin-bottom: 2px;
+    }
+    .btn-azione {
+      display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px;
+      padding: 10px 14px; border-radius: 14px; border: 1.5px solid var(--bordo);
+      background: var(--crema-card); color: var(--inchiostro);
+      font-family: inherit; font-size: 0.86rem; font-weight: 700; line-height: 1.25;
+      text-decoration: none !important; text-align: left; cursor: pointer;
+      transition: transform 0.1s, background 0.15s;
+    }
+    .btn-azione .icona-azione { font-size: 1.05rem; line-height: 1; flex-shrink: 0; }
+    .btn-azione .freccia-azione { margin-left: auto; color: var(--grigio-testo); font-size: 1.1rem; }
+    .btn-azione:active { transform: scale(0.985); }
+    .btn-azione.primario { background: var(--rosso-scuro); border-color: var(--rosso-scuro); color: #fff; }
+    .btn-azione.primario .freccia-azione { color: rgba(255,255,255,0.85); }
+    .btn-azione.accento { background: var(--crema); border-color: var(--rosso); color: var(--rosso-scuro); }
+    .btn-azione.accento .freccia-azione { color: var(--rosso-scuro); }
+    .dett-note {
+      display: flex; flex-direction: column; gap: 6px; margin-top: 2px;
+      font-size: 0.72rem; line-height: 1.5; color: var(--grigio-testo);
+    }
+    .dett-note a { color: var(--grigio-testo); }
 
     #banner-cta-content {
       display: none;
@@ -785,6 +989,8 @@
       :root { --banner-h: 68px; }
       #toggle-vista { display: flex; }
       #pannello-lista { width: 100%; min-width: 0; }
+      /* Spazio in fondo alla lista per i due bottoni in sovraimpressione. */
+      #pannello-lista { padding-bottom: calc(var(--nav-h, 0px) + 56px); }
       #pannello-lista.nascosto, #map-wrap.nascosto { display: none; }
       /* min-height:0 toglie i 100px ereditati dall'header desktop: su un telefono
          erano un quarto dello schermo speso male. */
@@ -1211,6 +1417,12 @@
   <div id="map-wrap" class="nascosto">
     <div id="map"></div>
   </div>
+  <div id="riga-scorciatoie">
+    <button class="btn-filtro" id="btn-in-corso" onclick="toggleInCorso(this)"
+            aria-pressed="false"><span class="punto-live" aria-hidden="true"></span>In corso ora</button>
+    <button class="btn-filtro" id="btn-geolocate" onclick="geolocate()"
+            aria-pressed="false">📍 Vicino a me</button>
+  </div>
 </div>
 
 <div id="view-aggiungi">
@@ -1259,7 +1471,6 @@
     </div>
     <div id="filtri-sheet-body">
       <div id="filtri-riga">
-        <button class="btn-filtro" id="btn-geolocate" onclick="geolocate()">Vicino a me</button>
         <button class="btn-filtro attivo" data-periodo="tutti" onclick="setPeriodo('tutti', this)">Tutti</button>
         <button class="btn-filtro" data-periodo="oggi" onclick="setPeriodo('oggi', this)">Oggi</button>
         <button class="btn-filtro" data-periodo="weekend" onclick="setPeriodo('weekend', this)">Weekend</button>
@@ -1297,8 +1508,10 @@
 <div id="dettaglio-backdrop" onclick="chiudiDettaglioSeCliccatoFuori(event)">
   <div id="dettaglio-panel">
     <div id="dettaglio-drag-handle" aria-hidden="true"></div>
-    <button id="btn-chiudi-dettaglio" type="button" onclick="chiudiDettaglio()" aria-label="Indietro" title="Indietro"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <button id="btn-salva-dettaglio" type="button" onclick="toggleSalvato(this.dataset.id)" aria-label="Salva evento" title="Salva evento" aria-pressed="false">♡</button>
+    <div id="dettaglio-barra">
+      <button id="btn-chiudi-dettaglio" type="button" onclick="chiudiDettaglio()" aria-label="Indietro" title="Indietro"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button id="btn-salva-dettaglio" type="button" onclick="toggleSalvato(this.dataset.id)" aria-label="Salva evento" title="Salva evento" aria-pressed="false">&#9825;</button>
+    </div>
     <div id="dettaglio-img-wrap" onclick="apriLightbox()">
       <img id="dettaglio-img" src="" alt="" onerror="this.parentElement.style.display='none'" />
       <span id="dettaglio-zoom-hint">Zoom</span>
@@ -1313,6 +1526,41 @@
       <div id="dettaglio-descrizione"></div>
       <div id="dettaglio-azioni"></div>
     </div>
+  </div>
+</div>
+
+<div id="scheda-pin" role="dialog" aria-label="Anteprima evento" aria-hidden="true">
+  <div id="scheda-pin-maniglia" title="Trascina in su per la scheda completa" aria-hidden="true"></div>
+  <button type="button" id="btn-scheda-pin-salva" aria-label="Salva nei preferiti" aria-pressed="false">&#9825;</button>
+  <div id="scheda-pin-corpo">
+    <div id="scheda-pin-riga">
+      <div id="scheda-pin-foto"><img id="scheda-pin-img" src="" alt="" onerror="this.parentElement.style.display='none'" /></div>
+      <div id="scheda-pin-testi">
+        <span id="scheda-pin-badge"></span>
+        <h2 id="scheda-pin-titolo"></h2>
+        <div id="scheda-pin-data" class="scheda-pin-meta"></div>
+        <div id="scheda-pin-luogo" class="scheda-pin-meta"></div>
+      </div>
+    </div>
+  </div>
+  <div id="scheda-pin-azioni">
+    <button type="button" id="btn-scheda-pin-completa" class="btn-scheda">Scheda completa</button>
+    <a id="btn-scheda-pin-maps" class="btn-scheda" href="#" target="_blank" rel="noopener">Maps</a>
+    <button type="button" id="btn-scheda-pin-condividi" class="btn-scheda">Condividi</button>
+  </div>
+</div>
+
+<div id="condividi-backdrop" onclick="chiudiCondividiSeFuori(event)">
+  <div id="condividi-sheet" role="dialog" aria-label="Condividi evento">
+    <div id="condividi-titolo">Condividi evento</div>
+    <div id="condividi-opzioni">
+      <a class="btn-condividi-voce" id="condividi-whatsapp" href="#" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+      <a class="btn-condividi-voce" id="condividi-telegram" href="#" target="_blank" rel="noopener">&#9992; Telegram</a>
+      <a class="btn-condividi-voce" id="condividi-facebook" href="#" target="_blank" rel="noopener">&#128216; Facebook</a>
+      <a class="btn-condividi-voce" id="condividi-email" href="#">&#9993; Email</a>
+      <button type="button" class="btn-condividi-voce" id="condividi-copia">&#128279; Copia link</button>
+    </div>
+    <button type="button" id="btn-condividi-chiudi" onclick="chiudiCondividi()">Chiudi</button>
   </div>
 </div>
 
@@ -1369,6 +1617,7 @@
   const JSON_URL_FI = 'https://stasetoscana.it/eventi_firenze.json';
   const JSON_URL_SAGRE = 'https://stasetoscana.it/eventi_sagre.json';
   const JSON_URL_SA = 'https://stasetoscana.it/eventi_sagreautentiche.json';
+  const JSON_URL_IS = 'https://stasetoscana.it/eventi_ilsagrista.json';
 
   const CATEGORIE = {
     'Concerto':                   { bg: '#6366f1', emoji: '\u{1F3A4}' },
@@ -1536,16 +1785,9 @@
   });
   map.addLayer(clusterGroup);
 
-  // Il bottone "Scheda completa" del popup non usa piu' onclick con l'id scritto nel
-  // markup: il collegamento si fa qui, a ogni apertura del popup.
-  map.on('popupopen', function(e) {
-    var el = e.popup && e.popup.getElement ? e.popup.getElement() : null;
-    var b = el ? el.querySelector('[data-apri-id]') : null;
-    if (b) b.onclick = function() { apriDettaglioDaId(b.getAttribute('data-apri-id')); };
-    var bs = el ? el.querySelector('[data-salva-id]') : null;
-    if (bs) bs.onclick = function() { toggleSalvato(bs.getAttribute('data-salva-id')); };
-    aggiornaBottoniSalvaPopup_();
-  });
+  // I popup di Leaflet non si usano piu': al click su un pin si apre la scheda
+  // in basso (#scheda-pin). Qui resta solo l'allineamento del cuore, che serve
+  // anche alla scheda evento completa.
   // Allinea il cuore dei popup della mappa allo stato dei preferiti.
   function aggiornaBottoniSalvaPopup_() {
     document.querySelectorAll('.popup-cuore').forEach(function(b) {
@@ -1672,8 +1914,20 @@
       tuttoOk = false;
       console.warn('Sagre Autentiche non disponibili:', err);
     }
-    // Unisci le cinque fonti e rimuovi i duplicati
-    var unici = unisciEDeduplica([eventiStase, eventiVT, eventiFI, eventiSagre, eventiSagreAutentiche]);
+    // 6. Carica Il Sagrista (opzionale, non blocca)
+    var eventiIlSagrista = [];
+    try {
+      var resIS = await fetch(JSON_URL_IS + '?t=' + Date.now());
+      if (resIS.ok) {
+        eventiIlSagrista = normalizzaEventiSagreAutentiche(await resIS.json(), 'ilsagrista');
+        console.log('Il Sagrista caricati:', eventiIlSagrista.length);
+      } else { tuttoOk = false; }
+    } catch (err) {
+      tuttoOk = false;
+      console.warn('Il Sagrista non disponibili:', err);
+    }
+    // Unisci le sei fonti e rimuovi i duplicati
+    var unici = unisciEDeduplica([eventiStase, eventiVT, eventiFI, eventiSagre, eventiSagreAutentiche, eventiIlSagrista]);
     if (unici.length === 0) {
       mostraToast('Nessun evento disponibile al momento. Riprova tra poco.');
       return [];
@@ -1949,10 +2203,12 @@
       });
   }
 
-  // ===================== SAGRE AUTENTICHE (eventi_sagreautentiche.json) =====================
-  // Solo titolo, date e luogo, stesso trattamento di Terre di Pisa:
-  // nessun badge, nessun pulsante e nessuna riga di attribuzione nella scheda.
-  function normalizzaEventiSagreAutentiche(data) {
+  // ===================== SAGRE AUTENTICHE / IL SAGRISTA =====================
+  // eventi_sagreautentiche.json e eventi_ilsagrista.json hanno la stessa forma:
+  // solo titolo, date e luogo, stesso trattamento di Terre di Pisa (nessun badge).
+  function normalizzaEventiSagreAutentiche(data, fonte) {
+    var fonteNome = fonte || 'sagreautentiche';
+    var prefissoId = fonteNome === 'ilsagrista' ? 'is-' : 'sa-';
     var lista = data && Array.isArray(data.eventi) ? data.eventi : [];
     var urlSicuro = function(u) { return /^https?:\/\//i.test(u || '') ? u : ''; };
     var dataOk = function(d) { return /^\d{4}-\d{2}-\d{2}$/.test(d || ''); };
@@ -1960,7 +2216,7 @@
       .filter(function(e) { return e && e.nome && dataOk(e.dataSort); })
       .map(function(e, i) {
         return {
-          id: String(e.id || ('sa-' + i)).replace(/[^a-zA-Z0-9_-]/g, '-'),
+          id: String(e.id || (prefissoId + i)).replace(/[^a-zA-Z0-9_-]/g, '-'),
           nome: e.nome,
           locandina: urlSicuro(e.locandina) || null,
           fotoCrediti: (e.fotoCrediti && urlSicuro(e.fotoCrediti.url)) ? { testo: String(e.fotoCrediti.testo || ''), url: e.fotoCrediti.url } : null,
@@ -1980,7 +2236,7 @@
           instagram: null,
           inEvidenza: false,
           dateIndicative: !!e.dateDaVerificare,
-          fonte: 'sagreautentiche'
+          fonte: fonteNome
         };
       });
   }
@@ -1990,7 +2246,7 @@
   // Vince la fonte con priorità più alta (Stase > Firenze > VisitTuscany) e,
   // se manca la locandina, si tiene quella dell'altra scheda.
   var _PAROLE_VUOTE = new Set(['il','lo','la','gli','le','di','del','della','dei','delle','alla','con','per','una','the','of']);
-  var _PRIORITA_FONTE = { stase: 5, visittuscany: 4, firenze: 3, terredipisa: 2, sagreautentiche: 1 };
+  var _PRIORITA_FONTE = { stase: 5, visittuscany: 4, firenze: 3, terredipisa: 2, sagreautentiche: 1, ilsagrista: 1 };
 
   function _normTesto(s) {
     return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -2074,6 +2330,7 @@
   var tuttiEventi = [];
   var periodoCorrente = 'tutti';
   var giornoFiltro = null;
+  var soloInCorso = false;
   var categorieSelezionate = new Set();
   var provinceSelezionate = new Set();
   var markersById = {};
@@ -2089,6 +2346,33 @@
     btn.classList.add('attivo');
     aggiornaUrl();
     applicaFiltri();
+  }
+
+  function toggleInCorso(btn) {
+    soloInCorso = !soloInCorso;
+    btn.classList.toggle('attivo', soloInCorso);
+    btn.setAttribute('aria-pressed', soloInCorso ? 'true' : 'false');
+    aggiornaNotaFiltri();
+    applicaFiltri();
+    var lista = document.getElementById('pannello-lista');
+    if (lista) lista.scrollTop = 0;
+  }
+
+  // Nota sotto il contatore: spiega cosa fanno i filtri attivi.
+  function aggiornaNotaFiltri() {
+    var cont = document.getElementById('contatore-lista');
+    if (!cont) return;
+    var nota = document.getElementById('nota-filtri');
+    var righe = [];
+    if (soloInCorso) righe.push('Solo eventi con date confermate, in corso oggi.');
+    if (posizioneUtente) righe.push('Ordinati dal più vicino alla tua posizione.');
+    if (righe.length === 0) { if (nota) nota.remove(); return; }
+    if (!nota) {
+      nota = document.createElement('div');
+      nota.id = 'nota-filtri';
+      cont.appendChild(nota);
+    }
+    nota.innerHTML = righe.join('<br>');
   }
 
   function toggleMultiselect(tipo) {
@@ -2166,6 +2450,11 @@
   function azzeraFiltri() {
     periodoCorrente = 'tutti';
     document.querySelectorAll('.btn-filtro[data-periodo]').forEach(function(b) { b.classList.toggle('attivo', b.dataset.periodo === 'tutti'); });
+    soloInCorso = false;
+    var btnCorso = document.getElementById('btn-in-corso');
+    if (btnCorso) { btnCorso.classList.remove('attivo'); btnCorso.setAttribute('aria-pressed', 'false'); }
+    if (posizioneUtente) pulisciPosizione(true);
+    aggiornaNotaFiltri();
     categorieSelezionate.clear();
     provinceSelezionate.clear();
     var catSet = new Set();
@@ -2185,7 +2474,9 @@
   }
 
   function aggiornaBadgeFiltri() {
-    var count = (periodoCorrente !== 'tutti' ? 1 : 0) + (giornoFiltro ? 1 : 0) + categorieSelezionate.size + provinceSelezionate.size;
+    var count = (periodoCorrente !== 'tutti' ? 1 : 0) + (giornoFiltro ? 1 : 0)
+              + (soloInCorso ? 1 : 0)
+              + categorieSelezionate.size + provinceSelezionate.size;
     var badge = document.getElementById('filtri-badge');
     var btnAzzera = document.getElementById('btn-azzera-filtri');
     if (count > 0) { badge.style.display = 'inline-block'; badge.textContent = count; btnAzzera.style.display = 'inline-block'; }
@@ -2196,6 +2487,7 @@
     var testo = document.getElementById('input-ricerca').value.trim().toLowerCase();
     aggiornaBadgeFiltri();
     var filtrati = tuttiEventi.filter(function(ev) {
+      if (soloInCorso && !eventoInCorsoOra(ev)) return false;
       if (giornoFiltro && !eventoInGiorno(ev, giornoFiltro)) return false;
       if (!inPeriodo(ev, periodoCorrente)) return false;
       if (categorieSelezionate.size > 0 && !categorieSelezionate.has(ev.categoria)) return false;
@@ -2206,11 +2498,22 @@
       }
       return true;
     });
-    filtrati.sort(function(a, b) {
-      var da = parseData(a.dataSort), db = parseData(b.dataSort);
-      if (!da) return 1; if (!db) return -1;
-      return da - db;
-    });
+    if (posizioneUtente) {
+      // "Vicino a me": prima i più vicini; gli eventi senza coordinate vanno in fondo.
+      filtrati.sort(function(a, b) {
+        var da = distanzaKm_(a), db = distanzaKm_(b);
+        if (da === null && db === null) return 0;
+        if (da === null) return 1;
+        if (db === null) return -1;
+        return da - db;
+      });
+    } else {
+      filtrati.sort(function(a, b) {
+        var da = parseData(a.dataSort), db = parseData(b.dataSort);
+        if (!da) return 1; if (!db) return -1;
+        return da - db;
+      });
+    }
     renderLista(filtrati);
     renderMappa(filtrati);
     var btnRisultati = document.getElementById('btn-mostra-risultati');
@@ -2283,6 +2586,11 @@
     if (contatoreTesto) contatoreTesto.textContent = eventi.length + (eventi.length === 1 ? ' evento trovato' : ' eventi trovati');
     else contatore.textContent = eventi.length + (eventi.length === 1 ? ' evento trovato' : ' eventi trovati');
     vuoto.style.display = eventi.length === 0 ? 'block' : 'none';
+    if (eventi.length === 0) {
+      vuoto.innerHTML = soloInCorso
+        ? 'Nessun evento in corso con date confermate.<br>Togli il filtro "In corso ora" per vedere tutti gli eventi.'
+        : 'Nessun evento trovato con questi filtri.<br>Prova ad allargare la ricerca.';
+    }
     Object.keys(cardsById).forEach(function(k) { delete cardsById[k]; });
 
     // ===== Sezione "In evidenza" pinnata in cima, separata dall'ordine
@@ -2531,6 +2839,29 @@
     return inizio <= giorno && fine >= giorno;
   }
 
+  // Distanza in km tra un evento e la posizione dell'utente (null se mancano i dati).
+  function distanzaKm_(ev) {
+    if (!posizioneUtente) return null;
+    var lat = parseFloat(ev.lat), lon = parseFloat(ev.lon);
+    if (!isFinite(lat) || !isFinite(lon)) return null;
+    var R = 6371, rad = Math.PI / 180;
+    var dLat = (lat - posizioneUtente.lat) * rad;
+    var dLon = (lon - posizioneUtente.lon) * rad;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+            Math.cos(posizioneUtente.lat * rad) * Math.cos(lat * rad) *
+            Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    return 2 * R * Math.asin(Math.min(1, Math.sqrt(a)));
+  }
+
+  function eventoInCorsoOra(ev) {
+    // Le date indicative non sono confermate: non possono essere "in corso".
+    if (ev.dateIndicative) return false;
+    // Gli eventi non hanno un orario: "in corso" = oggi compreso tra
+    // data di inizio e data di fine (per gli eventi di un giorno solo,
+    // vale tutta la giornata).
+    return eventoInGiorno(ev, isoDaData(new Date()));
+  }
+
   function costruisciStrisciaDate() {
     var strip = document.getElementById('striscia-date');
     if (!strip || strip.querySelector('.chip-giorno')) return;
@@ -2670,6 +3001,7 @@
       b.setAttribute('aria-pressed', attivo ? 'true' : 'false');
     });
     aggiornaBottoniSalvaPopup_();
+    aggiornaCuoreSchedaPin_();
     if (document.getElementById('view-salvati').style.display === 'block') renderSalvati();
     mostraToast(isSalvato(id) ? 'Evento salvato nei preferiti' : 'Evento rimosso dai preferiti');
   }
@@ -2811,32 +3143,20 @@
   }
 
   function renderMappa(eventi) {
+    // Se i marker vengono ricostruiti (filtri), la scheda del pin non e' piu' valida.
+    if (schedaPin.aperta) chiudiSchedaPin(0, true);
     clusterGroup.clearLayers();
     Object.keys(markersById).forEach(function(k) { delete markersById[k]; });
     var nuoviMarker = [];
     eventi.forEach(function(ev) {
       if (ev.lat == null || ev.lon == null || isNaN(ev.lat) || isNaN(ev.lon)) return;
-      var cat = getCat(ev.categoria);
-      var imgHtml = ev.locandina ? '<img src="' + escapeHtml_(ev.locandina) + '" class="popup-img" alt="' + escapeHtml_(ev.nome) + '" loading="lazy" onerror="this.style.display=\'none\'" />' : '';
-      var mapsBtn = ev.mapsUrl ? '<a href="' + escapeHtml_(ev.mapsUrl) + '" target="_blank" class="popup-btn" style="background:#333;">Maps</a>' : '';
-      var popupHtml = '<button type="button" class="popup-cuore" data-salva-id="' + escapeHtml_(ev.id) + '" aria-label="Salva evento" title="Salva evento" aria-pressed="false">♡</button>' + imgHtml +
-        '<div class="popup-header" style="background:' + cat.bg + '">' + escapeHtml_(ev.nome) + '</div>' +
-        '<div class="popup-body">' +
-        '<div class="popup-quando">&#128197; ' + escapeHtml_(ev.riepilogoDate || '') + '</div>' +
-        '<div>&#128205; ' + escapeHtml_([ev.comune, ev.provincia].filter(Boolean).join(', ')) + '</div>' +
-        '<button class="popup-btn" style="background:' + cat.bg + '" data-apri-id="' + escapeHtml_(ev.id) + '">Scheda completa</button>' +
-        mapsBtn +
-        '</div>';
-      var marker = L.marker([ev.lat, ev.lon], { icon: creaIcona(ev.categoria, false, ev.inEvidenza), zIndexOffset: ev.inEvidenza ? 1000 : 0 }).bindPopup(popupHtml, {
-        maxWidth: 260,
-        closeButton: true,
-        autoClose: false,
-        closeOnClick: false,
-        autoPan: false
+      var marker = L.marker([ev.lat, ev.lon], {
+        icon: creaIcona(ev.categoria, false, ev.inEvidenza),
+        zIndexOffset: ev.inEvidenza ? 1000 : 0
       });
       marker.on('click', function(e) {
         L.DomEvent.stopPropagation(e.originalEvent);
-        evidenziaCard(ev.id);
+        apriSchedaPin(ev);
         // Forza il ridisegno del marker nel cluster: su mobile, dopo il tap, a volte
         // il marker sparisce visivamente finche' non si muove la mappa. Questo
         // refresh esplicito evita che l'utente debba muovere la mappa per vederlo di nuovo.
@@ -2858,7 +3178,14 @@
       if (ev) marker.setIcon(creaIcona(ev.categoria, on, ev.inEvidenza));
     }
   }
+  // La lista si considera visibile solo se e' davvero a schermo (su mobile c'e' la mappa).
+  function listaVisibile_() {
+    var lista = document.getElementById('pannello-lista');
+    return !!lista && lista.getClientRects().length > 0;
+  }
   function evidenziaCard(id) {
+    // Pin cliccato dalla mappa: se la lista non e' visibile non c'e' niente da scorrere.
+    if (!listaVisibile_()) return;
     var card = cardsById[id];
     // La lista è progressiva: se l'evento è oltre il blocco già disegnato,
     // disegna i blocchi successivi finché la card non esiste (il ciclo termina
@@ -2878,7 +3205,10 @@
     if (ev) apriDettaglio(ev);
   }
 
-  function apriDettaglio(ev) {
+  // Da dove si apre il pannello: se la mappa e' visibile, chiudendolo torna la scheda.
+  var dettaglioTornaAllaScheda = null;
+
+  function apriDettaglio(ev, ancoraTop) {
     var cat = getCat(ev.categoria);
     var imgWrap = document.getElementById('dettaglio-img-wrap');
     var img = document.getElementById('dettaglio-img');
@@ -2902,36 +3232,70 @@
     if (ev.descrizione) { descBox.textContent = ev.descrizione; descBox.style.display = 'block'; }
     else { descBox.style.display = 'none'; }
 
-    var azioniHtml = '';
-    // Fonti che non forniscono descrizioni (Terre di Pisa, Sagre Autentiche): scorciatoia per cercare l'evento su Google.
+    // ===== Azioni in gruppi ordinati: prima cosa fare, poi dove e contatti,
+    // poi le altre fonti, e in fondo le note piccole. Bottoni tutti uguali. =====
+    function voceAzione(icona, testo, opts) {
+      opts = opts || {};
+      var classe = 'btn-azione' + (opts.classe ? ' ' + opts.classe : '');
+      var iconaHtml = '<span class="icona-azione" aria-hidden="true">' + icona + '</span>';
+      var freccia = '<span class="freccia-azione" aria-hidden="true">&#8250;</span>';
+      if (opts.azione) {
+        return '<button type="button" class="' + classe + '" data-azione="' + opts.azione + '">' +
+               iconaHtml + '<span>' + testo + '</span>' + freccia + '</button>';
+      }
+      return '<a class="' + classe + '" href="' + opts.href + '"' +
+             (opts.esterno ? ' target="_blank" rel="noopener"' : '') + '>' +
+             iconaHtml + '<span>' + testo + '</span>' + freccia + '</a>';
+    }
+    function gruppoAzioni(titolo, voci) {
+      if (!voci.length) return '';
+      return '<div class="dett-gruppo"><div class="dett-gruppo-titolo">' + titolo + '</div>' +
+             voci.join('') + '</div>';
+    }
+
+    var gPrincipali = [];
+    if (ev.dataSort) gPrincipali.push(voceAzione('📅', 'Aggiungi al calendario', { azione: 'ics', classe: 'primario' }));
+    gPrincipali.push(voceAzione('🔗', 'Condividi evento', { azione: 'condividi', classe: 'accento' }));
+
+    var gDove = [];
+    var mapsOk = urlSicuro_(ev.mapsUrl);
+    if (mapsOk) gDove.push(voceAzione('📍', 'Apri in Google Maps', { href: escapeHtml_(mapsOk), esterno: true }));
+    var sitoOk = urlSicuro_(ev.sitoWeb);
+    if (sitoOk) gDove.push(voceAzione('🌐', "Sito dell'organizzatore", { href: escapeHtml_(sitoOk), esterno: true }));
+    var sitoUffOk = urlSicuro_(ev.sitoUfficiale);
+    if (sitoUffOk) gDove.push(voceAzione('🌐', 'Sito ufficiale', { href: escapeHtml_(sitoUffOk), esterno: true }));
+    if (ev.telefono) {
+      var primoNumero = String(ev.telefono).split(/[\u2013\/]/)[0].replace(/[^\d+]/g, '');
+      if (primoNumero.length >= 6) gDove.push(voceAzione('📞', 'Chiama ' + escapeHtml_(ev.telefono), { href: 'tel:' + primoNumero }));
+    }
+    if (ev.email) gDove.push(voceAzione('✉️', 'Scrivi una email', { href: 'mailto:' + escapeHtml_(ev.email) }));
+
+    var gInfo = [];
+    // Fonti senza descrizione (Terre di Pisa, Sagre Autentiche): scorciatoia su Google.
     if ((ev.fonte === 'terredipisa' || ev.fonte === 'sagreautentiche') && ev.nome) {
       var annoEv = ev.dataSort ? String(ev.dataSort).slice(0, 4) : '';
       var qGoogle = [ev.nome, ev.comune, annoEv].filter(Boolean).join(' ');
-      azioniHtml += '<a class="btn-azione" style="background:#1a73e8" href="https://www.google.com/search?q=' + encodeURIComponent(qGoogle) + '" target="_blank" rel="noopener">🔎 Clicca qui per maggiori informazioni</a>';
+      gInfo.push(voceAzione('🔎', 'Cerca di più su Google', { href: 'https://www.google.com/search?q=' + encodeURIComponent(qGoogle), esterno: true }));
     }
+    var urlFonteOk = urlSicuro_(ev.url);
+    if (ev.fonte === 'firenze' && urlFonteOk) gInfo.push(voceAzione('🏙️', 'Vedi su FeelFlorence', { href: escapeHtml_(urlFonteOk), esterno: true }));
+    if (ev.fonte === 'ilsagrista' && urlFonteOk) gInfo.push(voceAzione('🍽️', 'Vedi su Il Sagrista', { href: escapeHtml_(urlFonteOk), esterno: true }));
+    if (ev.fonte === 'visittuscany' && urlFonteOk) gInfo.push(voceAzione('🏛️', 'Vedi su VisitTuscany', { href: escapeHtml_(urlFonteOk), esterno: true }));
+    var instaOk = urlSicuro_(ev.instagram);
+    if (instaOk) gInfo.push(voceAzione('📸', 'Vedi su Instagram', { href: escapeHtml_(instaOk), esterno: true }));
+    if (ev.comune) gInfo.push(voceAzione('🧭', 'Altre attività a ' + escapeHtml_(ev.comune), { href: 'https://www.getyourguide.it/s/?q=' + encodeURIComponent(ev.comune + ' Toscana') + '&partner_id=HTT15F7&utm_medium=affiliate', esterno: true }));
 
-    if (ev.fonte === 'firenze') {
-      if (ev.url) azioniHtml += '<a class="btn-azione" style="background:#8B1E3F" href="' + escapeHtml_(ev.url) + '" target="_blank" rel="noopener">🏙️ Vedi su FeelFlorence</a>';
-      if (ev.sitoUfficiale) azioniHtml += '<a class="btn-azione" style="background:#444" href="' + escapeHtml_(ev.sitoUfficiale) + '" target="_blank" rel="noopener">Sito ufficiale</a>';
-    }
-    if (ev.fonte === 'visittuscany' && ev.url) azioniHtml += '<a class=\"btn-azione\" style=\"background:#0066CC\" href=\"' + escapeHtml_(ev.url) + '\" target=\"_blank\" rel=\"noopener\">🏛️ Vedi su VisitTuscany</a>';
-    if (ev.mapsUrl) azioniHtml += '<a class=\"btn-azione\" style=\"background:' + cat.bg + '\" href=\"' + escapeHtml_(ev.mapsUrl) + '\" target=\"_blank\" rel=\"noopener\">Google Maps</a>';
-    if (ev.instagram) azioniHtml += '<a class="btn-azione" style="background:#c026d3" href="' + escapeHtml_(ev.instagram) + '" target="_blank" rel="noopener">Instagram</a>';
-    if (ev.comune) azioniHtml += '<a class="btn-azione" style="background:#FF5533" href="https://www.getyourguide.it/s/?q=' + encodeURIComponent(ev.comune + ' Toscana') + '&partner_id=HTT15F7&utm_medium=affiliate" target="_blank" rel="noopener">🌐 Altre attività a ' + escapeHtml_(ev.comune) + '</a>';
-    // Contatti dell'organizzatore, se presenti (telefono, e-mail, sito)
-    if (ev.sitoWeb) azioniHtml += '<a class="btn-azione" style="background:#0f766e" href="' + escapeHtml_(ev.sitoWeb) + '" target="_blank" rel="noopener">🌐 Sito web</a>';
-    if (ev.telefono) {
-      var primoNumero = String(ev.telefono).split(/[\u2013\/]/)[0].replace(/[^\d+]/g, '');
-      if (primoNumero.length >= 6) azioniHtml += '<a class="btn-azione" style="background:#0f766e" href="tel:' + primoNumero + '">📞 ' + escapeHtml_(ev.telefono) + '</a>';
-    }
-    if (ev.email) azioniHtml += '<a class="btn-azione" style="background:#0f766e" href="mailto:' + escapeHtml_(ev.email) + '">✉️ E-mail</a>';
-    if (ev.dataSort) azioniHtml += '<button class="btn-azione" style="background:#0f766e;" data-azione="ics">📅 Aggiungi al calendario</button>';
-    azioniHtml += '<button class="btn-azione" style="background:#555;" data-azione="condividi">Condividi</button>';
-    if (ev.fonte === 'firenze') azioniHtml += '<div style="width:100%;font-size:0.72rem;color:var(--grigio-testo);margin-top:6px;">Dati: <a href="https://www.feelflorence.it" target="_blank" rel="noopener">Comune di Firenze – FeelFlorence</a>, licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a></div>';
+    var noteAzioni = [];
+    if (ev.dateIndicative) noteAzioni.push('<div>ℹ️ Date indicative: verifica il programma presso l\'organizzatore.</div>');
+    if (ev.immagineIllustrativa) noteAzioni.push('<div>🖼️ Immagine illustrativa</div>');
+    var creditiUrlOk = ev.fotoCrediti ? urlSicuro_(ev.fotoCrediti.url) : '';
+    if (ev.fotoCrediti && creditiUrlOk) noteAzioni.push('<div>📷 <a href="' + escapeHtml_(creditiUrlOk) + '" target="_blank" rel="noopener">' + escapeHtml_(ev.fotoCrediti.testo) + '</a></div>');
+    if (ev.fonte === 'firenze') noteAzioni.push('<div>Dati: <a href="https://www.feelflorence.it" target="_blank" rel="noopener">Comune di Firenze – FeelFlorence</a>, licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a></div>');
 
-    if (ev.fotoCrediti) azioniHtml += '<div style="width:100%;font-size:0.72rem;color:var(--grigio-testo);">📷 <a href="' + escapeHtml_(ev.fotoCrediti.url) + '" target="_blank" rel="noopener">' + escapeHtml_(ev.fotoCrediti.testo) + '</a></div>';
-    if (ev.dateIndicative) azioniHtml += '<div style="width:100%;font-size:0.72rem;color:var(--grigio-testo);">ℹ️ Date indicative: verifica il programma presso l\'organizzatore.</div>';
-    if (ev.immagineIllustrativa) azioniHtml += '<div style="width:100%;font-size:0.72rem;color:var(--grigio-testo);">🖼️ Immagine illustrativa</div>';
+    var azioniHtml = gruppoAzioni('Più informazioni', gInfo)
+                   + gruppoAzioni('Aggiungi e condividi', gPrincipali)
+                   + gruppoAzioni('Dove e contatti', gDove);
+    if (noteAzioni.length) azioniHtml += '<div class="dett-note">' + noteAzioni.join('') + '</div>';
     var boxAzioni = document.getElementById('dettaglio-azioni');
     boxAzioni.innerHTML = azioniHtml;
     var bIcs = boxAzioni.querySelector('[data-azione="ics"]');
@@ -2939,12 +3303,16 @@
     var bCondividi = boxAzioni.querySelector('[data-azione="condividi"]');
     if (bCondividi) bCondividi.addEventListener('click', function() { condividiEvento(ev.id); });
 
+    var mappaVisibile = document.getElementById('map-wrap');
+    dettaglioTornaAllaScheda = (mappaVisibile && !mappaVisibile.classList.contains('nascosto')) ? ev.id : null;
+
     aggiornaUrlDettaglio(ev.id);
-    apriPannelloDettaglio();
+    apriPannelloDettaglio(ancoraTop);
   }
 
   // ===================== Pannello dettaglio: apertura/chiusura/drag a molla =====================
-  var dettPannello = { x: 0, molla: null, trascinando: false };
+  // Come la scheda del pin, ma piu' alta: sale dal basso e il contenuto scorre dentro.
+  var dettPannello = { y: 0, molla: null, trascinando: false };
   var dettPannelloApertoIl = 0;
 
   function chiudiDettaglioSeCliccatoFuori(event) {
@@ -2956,75 +3324,93 @@
     chiudiDettaglio();
   }
 
-  function larghezzaPannelloDettaglio() {
+  function altezzaPannelloDettaglio() {
     var panel = document.getElementById('dettaglio-panel');
-    return panel.getBoundingClientRect().width || panel.offsetWidth || 460;
+    return panel.getBoundingClientRect().height || panel.offsetHeight || 520;
   }
 
-  function impostaXPannello(x) {
+  function impostaYPannello(y) {
     var panel = document.getElementById('dettaglio-panel');
-    var w = larghezzaPannelloDettaglio();
-    var clamped = Math.max(0, x);
-    panel.style.transform = 'translateX(' + clamped + 'px)';
-    document.getElementById('dettaglio-backdrop').style.opacity = String(1 - Math.min(1, clamped / w));
-    dettPannello.x = clamped;
+    var h = altezzaPannelloDettaglio();
+    var clamped = Math.max(0, y);
+    panel.style.transform = 'translateY(' + clamped + 'px)';
+    document.getElementById('dettaglio-backdrop').style.opacity = String(1 - Math.min(1, clamped / h));
+    dettPannello.y = clamped;
   }
 
   function animaPannelloA(target, velocity, onComplete) {
     if (dettPannello.molla) dettPannello.molla.cancel();
     dettPannello.molla = animaMolla({
-      from: dettPannello.x, to: target, velocity: velocity || 0,
+      from: dettPannello.y, to: target, velocity: velocity || 0,
       damping: 1, response: 0.4, // "Move / reposition" — critically damped, nessun rimbalzo
-      onUpdate: impostaXPannello, onComplete: onComplete
+      onUpdate: impostaYPannello, onComplete: onComplete
     });
   }
 
-  function apriPannelloDettaglio() {
+  function apriPannelloDettaglio(ancoraTop) {
     dettPannelloApertoIl = Date.now();
     var backdrop = document.getElementById('dettaglio-backdrop');
     backdrop.style.display = 'block';
-    dettPannello.x = larghezzaPannelloDettaglio(); // parte dal valore reale a schermo (fuori vista)
-    impostaXPannello(dettPannello.x);
+    var h = altezzaPannelloDettaglio();
+    var partenza = h; // normalmente parte da sotto il bordo dello schermo
+    if (ancoraTop != null && isFinite(ancoraTop)) {
+      // Arrivando dalla scheda del pin: il pannello parte col bordo alto
+      // appoggiato a quello della scheda, cosi' sembra che la scheda si allarghi.
+      partenza = Math.max(0, Math.min(h, ancoraTop + h - window.innerHeight));
+    }
+    dettPannello.y = partenza;
+    impostaYPannello(dettPannello.y);
     // Un frame di respiro per far applicare lo stato "chiuso" prima di animare,
     // altrimenti il browser potrebbe fondere le due transform in un unico salto.
     requestAnimationFrame(function() { animaPannelloA(0, 0); });
+    document.getElementById('dettaglio-panel').scrollTop = 0;
     document.addEventListener('keydown', chiudiPannelloConEsc);
   }
 
   function chiudiDettaglio(velocity) {
     aggiornaUrl();
-    var w = larghezzaPannelloDettaglio();
-    animaPannelloA(w, velocity || 0, function() {
+    var h = altezzaPannelloDettaglio();
+    // La scheda del pin risale sotto il pannello: si scopre mentre il pannello scende.
+    riapriSchedaDopoDettaglio_();
+    animaPannelloA(h, velocity || 0, function() {
       document.getElementById('dettaglio-backdrop').style.display = 'none';
     });
     document.removeEventListener('keydown', chiudiPannelloConEsc);
   }
+
+  function riapriSchedaDopoDettaglio_() {
+    var id = dettaglioTornaAllaScheda;
+    dettaglioTornaAllaScheda = null;
+    if (!id || schedaPin.aperta) return;
+    var ev = tuttiEventi.find(function(e) { return e.id === id; });
+    if (ev) apriSchedaPin(ev, true);
+  }
   function chiudiPannelloConEsc(e) { if (e.key === 'Escape') chiudiDettaglio(); }
 
-  // Drag-to-dismiss dalla maniglia in alto (mobile): tracking 1:1 col dito,
-  // rubber-band se si tenta di trascinare oltre l'aperto, e alla fine del
-  // gesto la scelta chiudi/riapri dipende dalla velocità e dalla posizione
-  // di rilascio — non solo dalla posizione, come indicato dalla skill.
+  // Drag-to-dismiss dalla maniglia (touch e mouse): tracking 1:1 col dito,
+  // rubber-band se si tenta di spingere oltre l'aperto, e alla fine del gesto
+  // la scelta chiudi/riapri dipende dalla velocita' e dalla posizione di rilascio.
+  // Il resto del contenuto scorre normalmente (touch-action: pan-y).
   (function initDragPannelloDettaglio() {
     var handle = document.getElementById('dettaglio-drag-handle');
     if (!handle) return;
-    var startClientX = 0, startPanelX = 0, storico = [];
+    var startClientY = 0, startPanelY = 0, storico = [];
 
     handle.addEventListener('pointerdown', function(e) {
       if (dettPannello.molla) dettPannello.molla.cancel();
-      handle.setPointerCapture(e.pointerId);
+      try { handle.setPointerCapture(e.pointerId); } catch (err) {}
       dettPannello.trascinando = true;
-      startClientX = e.clientX;
-      startPanelX = dettPannello.x;
-      storico = [{ x: e.clientX, t: performance.now() }];
+      startClientY = e.clientY;
+      startPanelY = dettPannello.y;
+      storico = [{ y: e.clientY, t: performance.now() }];
     });
     handle.addEventListener('pointermove', function(e) {
       if (!dettPannello.trascinando) return;
-      var delta = e.clientX - startClientX;
-      var nuovaX = startPanelX + delta;
-      if (nuovaX < 0) nuovaX = nuovaX * 0.25; // resistenza progressiva oltre l'aperto
-      impostaXPannello(nuovaX);
-      storico.push({ x: e.clientX, t: performance.now() });
+      var delta = e.clientY - startClientY;
+      var nuovaY = startPanelY + delta;
+      if (nuovaY < 0) nuovaY = nuovaY * 0.25; // resistenza progressiva oltre l'aperto
+      impostaYPannello(nuovaY);
+      storico.push({ y: e.clientY, t: performance.now() });
       if (storico.length > 5) storico.shift();
     });
     function fineTrascinamento() {
@@ -3034,70 +3420,410 @@
       if (storico.length >= 2) {
         var a = storico[0], b = storico[storico.length - 1];
         var dt = (b.t - a.t) / 1000;
-        if (dt > 0) v = (b.x - a.x) / dt; // px/s, portata alla molla di chiusura/riapertura
+        if (dt > 0) v = (b.y - a.y) / dt; // px/s, portata alla molla di chiusura/riapertura
       }
-      var w = larghezzaPannelloDettaglio();
-      var soglia = w * 0.3;
-      if (dettPannello.x > soglia || v > 500) chiudiDettaglio(v);
+      var h = altezzaPannelloDettaglio();
+      if (dettPannello.y > h * 0.3 || v > 500) chiudiDettaglio(v);
       else animaPannelloA(0, v);
     }
     handle.addEventListener('pointerup', fineTrascinamento);
     handle.addEventListener('pointercancel', fineTrascinamento);
   })();
 
-  // Swipe verso destra su tutta la scheda per tornare indietro (touch): il pannello segue il dito,
-  // poi chiude o si riapre in base a velocita' e distanza, come il trascinamento dalla maniglia.
-  (function initSwipeIndietroDettaglio() {
-    var panel = document.getElementById('dettaglio-panel');
-    if (!panel) return;
-    var start = null, attivo = false, storico = [], startPanelX = 0;
+  // ===================== Scheda pin (bottom sheet della mappa) =====================
+  // Sostituisce il popup di Leaflet: al click su un pin sale una scheda dal basso.
+  // Stessa fisica a molla del pannello dettaglio, ma su translateY invece che translateX.
+  var schedaPin = { y: 0, baseH: 0, molla: null, trascinando: false, aperta: false, id: null, apertaIl: 0 };
+  var pinSelezionatoId = null;
 
-    panel.addEventListener('pointerdown', function(e) {
-      if (e.pointerType === 'mouse') return;
-      if (e.target.closest && e.target.closest('#dettaglio-drag-handle')) return; // ha gia' il suo gesto
-      start = { x: e.clientX, y: e.clientY, id: e.pointerId };
-      attivo = false;
-    });
-    panel.addEventListener('pointermove', function(e) {
-      if (!start || e.pointerId !== start.id) return;
-      var dx = e.clientX - start.x, dy = e.clientY - start.y;
-      if (!attivo) {
-        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
-        // Solo gesto chiaramente orizzontale verso destra; altrimenti e' scroll verticale.
-        if (dx > 0 && Math.abs(dx) > Math.abs(dy) * 1.5) {
-          attivo = true;
-          if (dettPannello.molla) dettPannello.molla.cancel();
-          dettPannello.trascinando = true;
-          startPanelX = dettPannello.x;
-          start.x = e.clientX; // il movimento parte da qui, senza scatti
-          storico = [{ x: e.clientX, t: performance.now() }];
-          try { panel.setPointerCapture(e.pointerId); } catch (err) {}
-        } else { start = null; return; }
-      }
-      var nuovaX = startPanelX + (e.clientX - start.x);
-      if (nuovaX < 0) nuovaX = nuovaX * 0.25;
-      impostaXPannello(nuovaX);
-      storico.push({ x: e.clientX, t: performance.now() });
-      if (storico.length > 5) storico.shift();
-    });
-    function fine(e) {
-      if (!start || (e && e.pointerId !== start.id)) return;
-      var eraAttivo = attivo;
-      start = null; attivo = false;
-      if (!eraAttivo) return;
-      dettPannello.trascinando = false;
-      var v = 0;
-      if (storico.length >= 2) {
-        var a = storico[0], b = storico[storico.length - 1];
-        var dt = (b.t - a.t) / 1000;
-        if (dt > 0) v = (b.x - a.x) / dt;
-      }
-      var soglia = larghezzaPannelloDettaglio() * 0.3;
-      if (dettPannello.x > soglia || v > 500) chiudiDettaglio(v);
-      else animaPannelloA(0, v);
+  function altezzaSchedaPin() {
+    var el = document.getElementById('scheda-pin');
+    return el.getBoundingClientRect().height || el.offsetHeight || 240;
+  }
+
+  // Distanza (in px) da cui la scheda parte e a cui torna quando si chiude:
+  // abbastanza da finire sotto il bordo dello schermo, oltre la barra in basso.
+  function offsetBassoScheda() {
+    var el = document.getElementById('scheda-pin');
+    var b = parseFloat(getComputedStyle(el).bottom);
+    return isNaN(b) ? 0 : b;
+  }
+
+  function distanzaChiusuraScheda() {
+    return altezzaSchedaPin() + offsetBassoScheda() + 24;
+  }
+
+  function impostaYScheda(y) {
+    var el = document.getElementById('scheda-pin');
+    // Verso l'alto (gesto "apri") il fondo resta fermo e cresce l'altezza:
+    // cosi' sotto la scheda non si vede la mappa. Il contenuto sale con il bordo alto.
+    if (y < -0.5) {
+      el.style.maxHeight = '92vh';
+      el.style.height = (schedaPin.baseH + (-y)) + 'px';
+      el.style.transform = 'translateY(0)';
+      schedaPin.y = y;
+      return;
     }
-    panel.addEventListener('pointerup', fine);
-    panel.addEventListener('pointercancel', fine);
+    el.style.transform = 'translateY(' + Math.max(0, y) + 'px)';
+    if (y <= 0.5) { el.style.height = ''; el.style.maxHeight = ''; }
+    schedaPin.y = Math.max(0, y);
+  }
+
+  function animaSchedaA(target, velocity, onComplete) {
+    if (schedaPin.molla) schedaPin.molla.cancel();
+    // Accessibilita': con motion ridotto la scheda compare senza animazione.
+    if (motionRidotto()) {
+      impostaYScheda(target);
+      if (onComplete) onComplete();
+      return;
+    }
+    schedaPin.molla = animaMolla({
+      from: schedaPin.y, to: target, velocity: velocity || 0,
+      damping: 1, response: 0.4,
+      onUpdate: impostaYScheda, onComplete: onComplete
+    });
+  }
+
+  function riempiSchedaPin(ev) {
+    var cat = getCat(ev.categoria);
+    var badge = document.getElementById('scheda-pin-badge');
+    badge.textContent = cat.emoji + ' ' + (ev.categoria || 'Altro');
+    badge.style.background = cat.bg;
+    document.getElementById('scheda-pin-titolo').textContent = ev.nome || 'Evento senza nome';
+
+    var testoData = ev.riepilogoDate || '';
+    var testoLuogo = [ev.comune, ev.provincia].filter(Boolean).join(', ');
+    var boxData = document.getElementById('scheda-pin-data');
+    var boxLuogo = document.getElementById('scheda-pin-luogo');
+    boxData.innerHTML = testoData ? '<span aria-hidden="true">&#128197;</span><span>' + escapeHtml_(testoData) + '</span>' : '';
+    boxData.style.display = testoData ? 'flex' : 'none';
+    boxLuogo.innerHTML = testoLuogo ? '<span aria-hidden="true">&#128205;</span><span>' + escapeHtml_(testoLuogo) + '</span>' : '';
+    boxLuogo.style.display = testoLuogo ? 'flex' : 'none';
+
+    var foto = document.getElementById('scheda-pin-foto');
+    var img = document.getElementById('scheda-pin-img');
+    var srcFoto = urlSicuro_(ev.locandina);
+    if (srcFoto) {
+      img.style.display = 'block';
+      img.src = srcFoto;
+      img.alt = ev.nome || '';
+      foto.style.display = 'block';
+    } else {
+      img.removeAttribute('src');
+      foto.style.display = 'none';
+    }
+
+    var maps = document.getElementById('btn-scheda-pin-maps');
+    var mapsUrl = urlSicuro_(ev.mapsUrl);
+    if (!mapsUrl && ev.lat != null && ev.lon != null && !isNaN(ev.lat) && !isNaN(ev.lon)) {
+      mapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + ev.lat + ',' + ev.lon;
+    }
+    if (mapsUrl) { maps.href = mapsUrl; maps.style.display = ''; }
+    else { maps.removeAttribute('href'); maps.style.display = 'none'; }
+
+    var cuore = document.getElementById('btn-scheda-pin-salva');
+    if (cuore) cuore.dataset.id = ev.id;
+    aggiornaCuoreSchedaPin_();
+  }
+
+  // Cuore della scheda pin: stesso stato dei preferiti delle card.
+  function aggiornaCuoreSchedaPin_() {
+    var b = document.getElementById('btn-scheda-pin-salva');
+    if (!b || !b.dataset.id) return;
+    var att = isSalvato(b.dataset.id);
+    b.classList.toggle('attivo', att);
+    b.textContent = att ? '♥' : '♡';
+    b.setAttribute('aria-pressed', att ? 'true' : 'false');
+  }
+
+  // Centra il pin lasciandogli sotto mezza scheda libera: cosi' non finisce dietro la scheda.
+  function centraPinConScheda(ev) {
+    if (ev.lat == null || ev.lon == null || isNaN(ev.lat) || isNaN(ev.lon)) return;
+    var zoom = map.getZoom();
+    var latlng = L.latLng(ev.lat, ev.lon);
+    var offset = altezzaSchedaPin() / 2;
+    // In pixel dell'asse verticale: si sposta il centro verso sud di "offset",
+    // quindi il pin appare "offset" pixel sopra il centro.
+    var centro = map.unproject(map.project(latlng, zoom).add([0, offset]), zoom);
+    if (motionRidotto()) map.setView(centro, zoom, { animate: false });
+    else map.flyTo(centro, zoom, { duration: 0.6 });
+  }
+
+  function applicaStilePin(id, selezionato) {
+    var marker = markersById[id];
+    if (!marker) return;
+    var ev = tuttiEventi.find(function(e) { return e.id === id; });
+    if (!ev) return;
+    marker.setIcon(creaIcona(ev.categoria, selezionato, ev.inEvidenza));
+    marker.setZIndexOffset(selezionato ? 2000 : (ev.inEvidenza ? 1000 : 0));
+  }
+
+  function aggiornaPinSelezionato(id) {
+    var precedente = pinSelezionatoId;
+    pinSelezionatoId = id;
+    if (precedente && precedente !== id) applicaStilePin(precedente, false);
+    if (id) applicaStilePin(id, true);
+  }
+
+  function apriSchedaPin(ev, senzaCronologia) {
+    if (!ev) return;
+    var eraAperta = schedaPin.aperta;
+    riempiSchedaPin(ev);
+    schedaPin.id = ev.id;
+    schedaPin.aperta = true;
+    schedaPin.apertaIl = Date.now();
+    var el = document.getElementById('scheda-pin');
+    el.classList.add('aperta');
+    el.setAttribute('aria-hidden', 'false');
+    if (!eraAperta) {
+      schedaPin.baseH = altezzaSchedaPin(); // altezza a riposo: base del gesto "apri"
+      schedaPin.y = distanzaChiusuraScheda();
+      impostaYScheda(schedaPin.y);
+      // Una voce di cronologia in piu': il tasto "indietro" del browser chiude la scheda.
+      if (!senzaCronologia) {
+        try { history.pushState({ schedaPin: ev.id }, '', window.location.href); } catch (err) {}
+      }
+      document.addEventListener('keydown', chiudiSchedaPinConEsc);
+      // Un frame di respiro: il browser deve applicare lo stato "chiuso" prima della molla.
+      requestAnimationFrame(function() { animaSchedaA(0, 0); });
+    } else {
+      animaSchedaA(0, 0);
+    }
+    aggiornaPinSelezionato(ev.id);
+    centraPinConScheda(ev);
+    evidenziaCard(ev.id);
+  }
+
+  function chiudiSchedaPin(velocity, senzaIndietro) {
+    if (!schedaPin.aperta) return;
+    schedaPin.aperta = false;
+    var el = document.getElementById('scheda-pin');
+    // Se la scheda era cresciuta col gesto "apri", si torna all'altezza a riposo.
+    el.style.height = '';
+    el.style.maxHeight = '';
+    el.classList.remove('aperta');
+    // Il focus non puo' restare dentro un ramo nascosto agli screen reader.
+    if (el.contains(document.activeElement)) document.activeElement.blur();
+    el.setAttribute('aria-hidden', 'true');
+    document.removeEventListener('keydown', chiudiSchedaPinConEsc);
+    aggiornaPinSelezionato(null);
+    animaSchedaA(distanzaChiusuraScheda(), velocity || 0);
+    // Riporta la cronologia com'era: il tasto "indietro" resta coerente.
+    if (!senzaIndietro && history.state && history.state.schedaPin) {
+      try { history.back(); } catch (err) {}
+    }
+  }
+  function chiudiSchedaPinConEsc(e) { if (e.key === 'Escape') chiudiSchedaPin(); }
+
+  // Dalla scheda del pin alla scheda completa.
+  function apriDettaglioDaSchedaPin() {
+    var id = schedaPin.id;
+    if (!id) return;
+    var ev = tuttiEventi.find(function(e) { return e.id === id; });
+    if (!ev) return;
+    var cardTop = document.getElementById('scheda-pin').getBoundingClientRect().top;
+    // Posizioni di partenza dei dati nella scheda: servono per farli volare
+    // nella loro posizione nel pannello.
+    var sorgenti = {
+      foto: 'scheda-pin-foto',
+      badge: 'scheda-pin-badge',
+      titolo: 'scheda-pin-titolo',
+      data: 'scheda-pin-data',
+      luogo: 'scheda-pin-luogo'
+    };
+    var partenze = {};
+    Object.keys(sorgenti).forEach(function(k) {
+      var el = document.getElementById(sorgenti[k]);
+      if (!el || el.offsetParent === null) return; // es. foto assente
+      var r = el.getBoundingClientRect();
+      if (r.width && r.height) partenze[k] = r;
+    });
+    // La scheda sparisce senza scendere: il pannello ne prende il posto
+    // partendo dal suo bordo alto, cosi' il passaggio sembra un solo movimento.
+    nascondiSchedaPin_();
+    apriDettaglio(ev, cardTop);
+    morphDatiNelPannello_(partenze);
+  }
+
+  // Transizione condivisa: foto, badge, titolo, data e luogo partono dalla
+  // posizione che avevano nella scheda e arrivano alla loro posizione nel
+  // pannello. Nessuna dissolvenza: sono gli stessi dati che si spostano.
+  function morphDatiNelPannello_(partenze) {
+    if (!partenze || motionRidotto()) return;
+    var bersagli = {
+      foto: 'dettaglio-img-wrap',
+      badge: 'dettaglio-badge',
+      titolo: 'dettaglio-nome',
+      data: 'dett-data',
+      luogo: 'dett-luogo'
+    };
+    var toccati = [];
+    Object.keys(bersagli).forEach(function(k) {
+      var da = partenze[k];
+      var a = document.getElementById(bersagli[k]);
+      if (!da || !a) return;
+      var r = a.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      var dx = da.left - r.left;
+      var dy = da.top - r.top;
+      var sx = da.width / r.width;
+      var sy = da.height / r.height;
+      var inizio = 'translate(' + dx.toFixed(2) + 'px,' + dy.toFixed(2) + 'px) scale(' +
+                   sx.toFixed(4) + ',' + sy.toFixed(4) + ')';
+      a.style.transformOrigin = '0 0';
+      toccati.push(a);
+      try {
+        a.animate(
+          [{ transform: inizio }, { transform: 'none' }],
+          { duration: 420, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+        );
+      } catch (err) {
+        a.style.transform = '';
+      }
+    });
+    // Le trasformazioni sono temporanee: a fine animazione si torna puliti.
+    setTimeout(function() {
+      toccati.forEach(function(a) { a.style.transformOrigin = ''; });
+    }, 480);
+  }
+
+  function nascondiSchedaPin_() {
+    if (!schedaPin.aperta) return;
+    if (schedaPin.molla) { schedaPin.molla.cancel(); schedaPin.molla = null; }
+    dragScheda.attivo = false;
+    schedaPin.aperta = false;
+    var el = document.getElementById('scheda-pin');
+    el.style.height = '';
+    el.style.maxHeight = '';
+    el.classList.remove('aperta');
+    el.setAttribute('aria-hidden', 'true');
+    if (el.contains(document.activeElement)) document.activeElement.blur();
+    document.removeEventListener('keydown', chiudiSchedaPinConEsc);
+    impostaYScheda(distanzaChiusuraScheda());
+  }
+
+  // ===== Trascinamento della scheda: maniglia e corpo =====
+  // Tracking 1:1 con il dito. Si puo' partire anche dal corpo, ma solo se il
+  // contenuto e' gia' in cima e il dito va verso l'alto: altrimenti scorre.
+  // Al rilascio decidono posizione e velocita': apri / torna su / chiudi.
+  var dragScheda = { attivo: false, startY: 0, startClientY: 0, storico: [] };
+
+  function iniziaTrascinamentoScheda(clientY) {
+    if (!schedaPin.aperta) return;
+    if (schedaPin.molla) { schedaPin.molla.cancel(); schedaPin.molla = null; }
+    dragScheda.attivo = true;
+    dragScheda.startY = schedaPin.y;
+    dragScheda.startClientY = clientY;
+    dragScheda.storico = [{ y: clientY, t: performance.now() }];
+  }
+
+  function muoviTrascinamentoScheda(clientY) {
+    if (!dragScheda.attivo) return;
+    var nuovaY = dragScheda.startY + (clientY - dragScheda.startClientY);
+    if (nuovaY < 0) nuovaY = nuovaY * 0.5; // resistenza verso l'alto: e' il gesto "apri"
+    impostaYScheda(nuovaY);
+    dragScheda.storico.push({ y: clientY, t: performance.now() });
+    if (dragScheda.storico.length > 5) dragScheda.storico.shift();
+  }
+
+  function terminaTrascinamentoScheda() {
+    if (!dragScheda.attivo) return;
+    dragScheda.attivo = false;
+    var v = 0;
+    if (dragScheda.storico.length >= 2) {
+      var a = dragScheda.storico[0], b = dragScheda.storico[dragScheda.storico.length - 1];
+      var dt = (b.t - a.t) / 1000;
+      if (dt > 0) v = (b.y - a.y) / dt; // px/s
+    }
+    var h = altezzaSchedaPin();
+    // Trascinata abbastanza in alto: si apre la scheda completa.
+    if (schedaPin.y < -45 || v < -600) { apriDettaglioDaSchedaPin(); return; }
+    if (schedaPin.y > h * 0.3 || v > 500) chiudiSchedaPin(v);
+    else animaSchedaA(0, v);
+  }
+
+  (function initDragSchedaPin() {
+    var maniglia = document.getElementById('scheda-pin-maniglia');
+    if (maniglia) {
+      maniglia.addEventListener('pointerdown', function(e) {
+        try { maniglia.setPointerCapture(e.pointerId); } catch (err) {}
+        iniziaTrascinamentoScheda(e.clientY);
+      });
+      maniglia.addEventListener('pointermove', function(e) {
+        if (dragScheda.attivo) muoviTrascinamentoScheda(e.clientY);
+      });
+      maniglia.addEventListener('pointerup', terminaTrascinamentoScheda);
+      maniglia.addEventListener('pointercancel', terminaTrascinamentoScheda);
+    }
+
+    var corpo = document.getElementById('scheda-pin-corpo');
+    if (!corpo) return;
+    var attesa = false, clientY0 = 0, clientX0 = 0;
+
+    corpo.addEventListener('touchstart', function(e) {
+      attesa = false;
+      if (!schedaPin.aperta || e.touches.length !== 1) return;
+      if (corpo.scrollTop > 0) return; // contenuto gia' scorso: il dito deve solo scorrere
+      attesa = true;
+      clientY0 = e.touches[0].clientY;
+      clientX0 = e.touches[0].clientX;
+    }, { passive: true });
+
+    corpo.addEventListener('touchmove', function(e) {
+      if (!attesa && !dragScheda.attivo) return;
+      var y = e.touches[0].clientY, x = e.touches[0].clientX;
+      if (!dragScheda.attivo) {
+        var dy = y - clientY0, dx = x - clientX0;
+        if (Math.abs(dy) < 8) return; // tocco, non trascinamento
+        if (dy > 0 || Math.abs(dx) > Math.abs(dy)) { attesa = false; return; } // scorrimento normale
+        attesa = false;
+        iniziaTrascinamentoScheda(y);
+      }
+      if (dragScheda.attivo) {
+        if (e.cancelable) e.preventDefault(); // il gesto e' nostro, non dello scroll
+        muoviTrascinamentoScheda(y);
+      }
+    }, { passive: false });
+
+    function fineTouch() {
+      attesa = false;
+      terminaTrascinamentoScheda();
+    }
+    corpo.addEventListener('touchend', fineTouch);
+    corpo.addEventListener('touchcancel', fineTouch);
+  })();
+
+  // Tap fuori dalla scheda: chiude. I pin sono esclusi, cosi' un tocco su un
+  // altro pin apre direttamente la sua scheda.
+  (function initChiusuraFuoriSchedaPin() {
+    document.addEventListener('pointerdown', function(e) {
+      if (!schedaPin.aperta) return;
+      if (Date.now() - schedaPin.apertaIl < 300) return; // guardia anti-tap-fantasma
+      var el = document.getElementById('scheda-pin');
+      if (el.contains(e.target)) return;
+      // Un tocco su un pannello sopra la scheda (condividi, filtri, dettaglio...)
+      // non deve chiudere la scheda.
+      if (e.target.closest && e.target.closest('#condividi-backdrop, #dettaglio-backdrop, #filtri-backdrop, #province-backdrop, #lightbox')) return;
+      if (e.target.closest && e.target.closest('.leaflet-marker-icon:not(.marker-cluster-custom)')) return;
+      chiudiSchedaPin();
+    });
+  })();
+
+  // Pulsanti della scheda + tasto "indietro" del browser.
+  (function collegaAzioniSchedaPin() {
+    var bCompleta = document.getElementById('btn-scheda-pin-completa');
+    var bCondividi = document.getElementById('btn-scheda-pin-condividi');
+    if (bCompleta) bCompleta.addEventListener('click', apriDettaglioDaSchedaPin);
+    if (bCondividi) bCondividi.addEventListener('click', function() {
+      if (schedaPin.id) condividiEvento(schedaPin.id);
+    });
+    var bSalva = document.getElementById('btn-scheda-pin-salva');
+    if (bSalva) bSalva.addEventListener('click', function() {
+      if (schedaPin.id) toggleSalvato(schedaPin.id);
+    });
+    window.addEventListener('popstate', function() {
+      if (schedaPin.aperta) chiudiSchedaPin(0, true);
+    });
   })();
 
   // ===== Bottom sheet filtri (stessa fisica a molla del pannello di dettaglio,
@@ -3270,28 +3996,69 @@
     document.getElementById('lightbox').classList.remove('aperto');
   }
 
+  var condivisioneInCorso = { url: '', testo: '' };
+
   function condividiEvento(id) {
     var ev = tuttiEventi.find(function(e) { return e.id === id; });
     var url = window.location.origin + window.location.pathname + '?id=' + encodeURIComponent(id);
 
+    // Condivisione di sistema (telefono, tablet): apre il menu delle app.
     if (navigator.share) {
       navigator.share({
         title: ev ? ev.nome : 'Evento in Toscana',
-        text: ev ? (ev.nome + ' - ' + (ev.riepilogoDate || '')) : '',
+        text: ev ? (ev.nome + ' · ' + (ev.riepilogoDate || '')) : '',
         url: url
       }).catch(function(err) {
-        // L'utente ha annullato la condivisione, o il browser ha rifiutato: nessuna azione necessaria.
+        // Annullato dall'utente: niente da fare. Altri errori: si apre il menu.
+        if (err && err.name && err.name !== 'AbortError') apriCondividi(id);
       });
       return;
     }
 
-    // Fallback per browser desktop senza supporto alla condivisione nativa
-    navigator.clipboard.writeText(url).then(function() {
-      mostraToast('Link copiato negli appunti!');
-    }).catch(function() {
-      alert('Link: ' + url);
-    });
+    // Desktop senza condivisione di sistema: menu con le app più usate.
+    apriCondividi(id);
   }
+
+  function apriCondividi(id) {
+    var ev = tuttiEventi.find(function(e) { return e.id === id; });
+    var url = window.location.origin + window.location.pathname + '?id=' + encodeURIComponent(id);
+    var testo = ev ? (ev.nome + ' · ' + (ev.riepilogoDate || '')) : 'Evento in Toscana';
+    condivisioneInCorso = { url: url, testo: testo };
+    var u = encodeURIComponent(url), t = encodeURIComponent(testo);
+    document.getElementById('condividi-whatsapp').href = 'https://wa.me/?text=' + encodeURIComponent(testo + ' ' + url);
+    document.getElementById('condividi-telegram').href = 'https://t.me/share/url?url=' + u + '&text=' + t;
+    document.getElementById('condividi-facebook').href = 'https://www.facebook.com/sharer/sharer.php?u=' + u;
+    document.getElementById('condividi-email').href = 'mailto:?subject=' + t + '&body=' + encodeURIComponent(testo + '\n\n' + url);
+    document.getElementById('condividi-backdrop').classList.add('aperto');
+  }
+
+  function chiudiCondividi() {
+    var b = document.getElementById('condividi-backdrop');
+    if (b) b.classList.remove('aperto');
+  }
+
+  function chiudiCondividiSeFuori(e) {
+    if (e.target === e.currentTarget) chiudiCondividi();
+  }
+
+  (function collegaCondividi() {
+    var copia = document.getElementById('condividi-copia');
+    if (!copia) return;
+    copia.addEventListener('click', function() {
+      var url = condivisioneInCorso.url || window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function() {
+          mostraToast('Link copiato negli appunti!');
+          chiudiCondividi();
+        }).catch(function() { mostraToast('Link: ' + url); });
+      } else {
+        mostraToast('Link: ' + url);
+      }
+    });
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') chiudiCondividi();
+    });
+  })();
 
   function mostraToast(msg) {
     var container = document.getElementById('toast-container');
@@ -3319,6 +4086,13 @@
   }
   function caricaFiltriDaUrl() {
     var params = new URLSearchParams(window.location.search);
+    // "In corso ora" non passa dall'URL: resta solo in memoria, cosi' ricaricando
+    // la pagina il filtro e' spento. Se un vecchio link lo contiene, lo togliamo.
+    if (params.has('inCorso')) {
+      params.delete('inCorso');
+      var resto = params.toString();
+      history.replaceState(null, '', resto ? '?' + resto : window.location.pathname);
+    }
     var p = params.get('periodo');
     if (p) {
       var btn = document.querySelector('.btn-filtro[data-periodo="' + p + '"]');
@@ -3393,20 +4167,60 @@
   })();
 
   var markerUtente = null;
+  var posizioneUtente = null;
+
+  // Toglie l'ordinamento per distanza e il segnaposto.
+  function pulisciPosizione(nonApplicare) {
+    posizioneUtente = null;
+    if (markerUtente && map) { map.removeLayer(markerUtente); markerUtente = null; }
+    var btn = document.getElementById('btn-geolocate');
+    if (btn) {
+      btn.classList.remove('attivo');
+      btn.setAttribute('aria-pressed', 'false');
+      btn.removeAttribute('aria-busy');
+      btn.textContent = '📍 Vicino a me';
+    }
+    aggiornaNotaFiltri();
+    if (!nonApplicare) applicaFiltri();
+  }
+
   function geolocate() {
     if (!navigator.geolocation) { alert('Geolocalizzazione non supportata dal browser.'); return; }
     var btn = document.getElementById('btn-geolocate');
+    // Secondo tocco: toglie l'ordinamento per distanza.
+    if (posizioneUtente) { pulisciPosizione(); return; }
     btn.textContent = 'Ricerco...';
+    btn.setAttribute('aria-busy', 'true');
     navigator.geolocation.getCurrentPosition(function(pos) {
       var lat = pos.coords.latitude, lon = pos.coords.longitude;
-      mostraVista('mappa');
+      posizioneUtente = { lat: lat, lon: lon };
       map.setView([lat, lon], 12);
       if (markerUtente) map.removeLayer(markerUtente);
+      // Bersaglio blu, senza fumetto: si distingue dai cerchi colorati degli eventi.
       markerUtente = L.marker([lat, lon], {
-        icon: L.divIcon({ className: '', html: '<div style="width:16px;height:16px;background:#FF3131;border:3px solid white;border-radius:50%;box-shadow:0 0 0 4px rgba(255,68,56,0.3);"></div>', iconSize: [16,16], iconAnchor: [8,8] })
-      }).addTo(map).bindPopup('<b>Sei qui</b>').openPopup();
-      btn.textContent = 'Vicino a me';
-    }, function() { btn.textContent = 'Vicino a me'; alert('Non riesco a trovare la tua posizione.'); });
+        icon: L.divIcon({
+          className: 'marker-utente',
+          html: '<span class="marker-utente-alone" aria-hidden="true"></span>' +
+                '<span class="marker-utente-anello" aria-hidden="true"></span>' +
+                '<span class="marker-utente-centro" aria-hidden="true"></span>',
+          iconSize: [26, 26], iconAnchor: [13, 13]
+        }),
+        zIndexOffset: 1000,
+        interactive: false,
+        keyboard: false,
+        title: 'La tua posizione'
+      }).addTo(map);
+      btn.textContent = '📍 Vicino a me';
+      btn.classList.add('attivo');
+      btn.setAttribute('aria-pressed', 'true');
+      btn.removeAttribute('aria-busy');
+      aggiornaNotaFiltri();
+      applicaFiltri();
+    }, function() {
+      btn.textContent = '📍 Vicino a me';
+      btn.removeAttribute('aria-busy');
+      alert('Non riesco a trovare la tua posizione.');
+    });
   }
 
   // ===================== BANNER PUBBLICITARI (dinamico da GAS) =====================
@@ -3735,7 +4549,9 @@
       caricaBanner();
       aggiornaDatiStrutturati(tuttiEventi);
 
-      var idNellUrl = new URLSearchParams(window.location.search).get('id');
+      // Deep link: sia ?evento=<id> sia ?id=<id> aprono il pannello completo.
+      var paramsIniziali = new URLSearchParams(window.location.search);
+      var idNellUrl = paramsIniziali.get('evento') || paramsIniziali.get('id');
       if (idNellUrl) {
         var ev = tuttiEventi.find(function(e) { return e.id === idNellUrl; });
         if (ev) apriDettaglio(ev);
