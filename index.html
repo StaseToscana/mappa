@@ -449,6 +449,8 @@
     .card-cat { display: inline-block; align-self: flex-start; font-size: 0.64rem; font-weight: 700; padding: 2px 7px; border-radius: 20px; margin-bottom: 5px; }
     .card-data { font-size: 0.72rem; color: #555; font-weight: 600; display: block; margin-bottom: 2px; }
     .card-luogo { font-size: 0.7rem; color: var(--grigio-testo); display: block; }
+    /* Distanza dalla posizione dell'utente: compare solo con "Vicino a me" attivo. */
+    .card-distanza { color: var(--rosso-scuro); font-weight: 800; }
 
     #stato-vuoto { grid-column: 1 / -1; padding: 40px 24px; text-align: center; color: var(--grigio-testo); font-size: 0.9rem; display: none; }
 
@@ -643,7 +645,13 @@
     /* La scheda evento sale dal basso e scorre al suo interno. */
     #dettaglio-panel {
       position: fixed; left: 0; right: 0; bottom: 0; margin: 0 auto;
-      width: 100%; max-width: 560px; height: auto; max-height: 92vh;
+      width: 100%; max-width: 560px; height: auto;
+      /* Su iPhone l'altezza visibile cambia con la barra del browser e in alto
+         c'e' la tacca: il pannello resta sotto la tacca e lascia 32px liberi,
+         cosi' la maniglia si raggiunge e si puo' trascinare per chiudere.
+         dvh segue la barra che si nasconde; vh resta come ripiego. */
+      max-height: min(92vh, calc(100vh - env(safe-area-inset-top, 0px) - 32px));
+      max-height: min(92dvh, calc(100dvh - env(safe-area-inset-top, 0px) - 32px));
       background: var(--crema-card); z-index: 1001; overflow-y: auto;
       border-radius: 20px 20px 0 0;
       box-shadow: 0 -10px 34px rgba(0,0,0,0.25);
@@ -2557,7 +2565,8 @@
       '<div class="card-nome">' + escapeHtml_(ev.nome || 'Evento senza nome') + '</div>' +
       '<span class="card-cat" style="background:' + cat.bg + '20;color:' + cat.bg + '">' + cat.emoji + ' ' + escapeHtml_(ev.categoria) + '</span>' +
       '<div class="card-data">&#128197; ' + escapeHtml_(ev.riepilogoDate || '') + (ev.dateIndicative ? ' <span style="font-size:0.72rem;opacity:0.75;" title="Date da confermare: verifica presso l\'organizzatore">· date indicative</span>' : '') + '</div>' +
-      '<div class="card-luogo">&#128205; ' + escapeHtml_([ev.comune, ev.provincia ? '(' + ev.provincia + ')' : ''].filter(Boolean).join(' ')) + '</div>' +
+      '<div class="card-luogo">&#128205; ' + escapeHtml_([ev.comune, ev.provincia ? '(' + ev.provincia + ')' : ''].filter(Boolean).join(' ')) +
+        (testoDistanza_(ev) ? ' <span class="card-distanza">· ' + escapeHtml_(testoDistanza_(ev)) + '</span>' : '') + '</div>' +
       '</div>';
     var btnSalva = card.querySelector('.card-salva');
     if (btnSalva) {
@@ -2837,6 +2846,19 @@
     var fine = ev.dataFine ? parseData(ev.dataFine) : inizio;
     if (!fine) fine = inizio;
     return inizio <= giorno && fine >= giorno;
+  }
+
+  // Testo della distanza a fasce, senza numeri precisi: "a meno di 1 km",
+  // "a meno di 10 km" e cosi' via. Le coordinate di molti eventi sono quelle
+  // del centro del comune, quindi un numero esatto sarebbe una promessa falsa.
+  function testoDistanza_(ev) {
+    var km = distanzaKm_(ev);
+    if (km == null) return '';
+    var fasce = [1, 5, 10, 25, 50, 100];
+    for (var i = 0; i < fasce.length; i++) {
+      if (km < fasce[i]) return 'a meno di ' + fasce[i] + ' km';
+    }
+    return 'a più di 100 km';
   }
 
   // Distanza in km tra un evento e la posizione dell'utente (null se mancano i dati).
@@ -3226,7 +3248,9 @@
     document.getElementById('dettaglio-badge-vt').style.display = ev.fonte === 'visittuscany' ? 'inline-flex' : 'none';
 
     document.getElementById('dett-data').textContent = ev.riepilogoDate || '';
-    document.getElementById('dett-luogo').textContent = ev.indirizzo || [ev.comune, ev.provincia].filter(Boolean).join(', ');
+    var testoLuogoDett = ev.indirizzo || [ev.comune, ev.provincia].filter(Boolean).join(', ');
+    var distDett = testoDistanza_(ev);
+    document.getElementById('dett-luogo').textContent = testoLuogoDett + (distDett ? ' · ' + distDett : '');
 
     var descBox = document.getElementById('dettaglio-descrizione');
     if (ev.descrizione) { descBox.textContent = ev.descrizione; descBox.style.display = 'block'; }
@@ -3497,6 +3521,8 @@
     var boxLuogo = document.getElementById('scheda-pin-luogo');
     boxData.innerHTML = testoData ? '<span aria-hidden="true">&#128197;</span><span>' + escapeHtml_(testoData) + '</span>' : '';
     boxData.style.display = testoData ? 'flex' : 'none';
+    var distScheda = testoDistanza_(ev);
+    if (testoLuogo && distScheda) testoLuogo += ' · ' + distScheda;
     boxLuogo.innerHTML = testoLuogo ? '<span aria-hidden="true">&#128205;</span><span>' + escapeHtml_(testoLuogo) + '</span>' : '';
     boxLuogo.style.display = testoLuogo ? 'flex' : 'none';
 
