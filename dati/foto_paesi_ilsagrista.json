@@ -1,0 +1,562 @@
+{
+ "arezzo": {
+  "comune": "Arezzo",
+  "file": "paese-arezzo-1p47ekx.jpg",
+  "titolo": "Arezzo",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:ArezzoPanorama3.jpg",
+  "verificato": "2026-12-12"
+ },
+ "empoli": {
+  "comune": "Empoli",
+  "file": "paese-empoli-1hrfu62.jpg",
+  "titolo": "Empoli",
+  "autore": "Federico Lotti",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:P.zza_Farinata_degli_Uberti.jpg",
+  "verificato": "2026-12-12"
+ },
+ "montecatini terme": {
+  "comune": "Montecatini Terme",
+  "file": "paese-montecatini-terme-1issvxa.jpg",
+  "titolo": "Montecatini Terme",
+  "autore": "Lucarelli",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Montecatini_Alto.jpg",
+  "verificato": "2026-12-12"
+ },
+ "firenze": {
+  "comune": "Firenze",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "pietrasanta": {
+  "comune": "Pietrasanta",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "scandicci": {
+  "comune": "Scandicci",
+  "file": "paese-scandicci-3wfofr.jpg",
+  "titolo": "Scandicci",
+  "autore": "Autore non indicato",
+  "licenza": "CC BY 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_del_Vecchio_Comune_2007_Scandicci.jpg",
+  "verificato": "2026-12-12"
+ },
+ "montepulciano": {
+  "comune": "Montepulciano",
+  "file": "paese-montepulciano-h4353o.jpg",
+  "titolo": "Montepulciano",
+  "autore": "Autore non indicato",
+  "licenza": "CC BY-SA 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Montepulciano02.jpg",
+  "verificato": "2026-12-12"
+ },
+ "livorno": {
+  "comune": "Livorno",
+  "file": "paese-livorno-fghi89.jpg",
+  "titolo": "Livorno",
+  "autore": "Anna.Massini",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Livorno_-_Vista_da_Montenero.jpg",
+  "verificato": "2026-12-12"
+ },
+ "pontremoli": {
+  "comune": "Pontremoli",
+  "file": "paese-pontremoli-9847rr.jpg",
+  "titolo": "Pontremoli",
+  "autore": "Andrek02",
+  "licenza": "CC0",
+  "licenzaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Panorama_di_Pontremoli.jpg",
+  "verificato": "2026-12-12"
+ },
+ "pisa": {
+  "comune": "Pisa",
+  "file": "paese-pisa-d7ux3j.jpg",
+  "titolo": "Pisa",
+  "autore": "Arne Müseler",
+  "licenza": "CC BY-SA 3.0 de",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa.jpg",
+  "verificato": "2026-12-12"
+ },
+ "abetone cutigliano": {
+  "comune": "Abetone Cutigliano",
+  "file": "paese-abetone-cutigliano-1h3nol4.jpg",
+  "titolo": "Abetone Cutigliano",
+  "autore": "Stefano Pallicca",
+  "licenza": "CC BY-SA 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:PassoAbetone.jpg",
+  "verificato": "2026-12-12"
+ },
+ "forte dei marmi": {
+  "comune": "Forte dei Marmi",
+  "file": "paese-forte-dei-marmi-zfflru.jpg",
+  "titolo": "Forte dei Marmi",
+  "autore": "Alerove",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Forte_dei_Marmi.jpg",
+  "verificato": "2026-12-12"
+ },
+ "castelfiorentino": {
+  "comune": "Castelfiorentino",
+  "file": "paese-castelfiorentino-cmfco1.jpg",
+  "titolo": "Castelfiorentino",
+  "autore": "sailko",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castelfiorentino%2C_veduta.JPG",
+  "verificato": "2026-12-12"
+ },
+ "pistoia": {
+  "comune": "Pistoia",
+  "file": "paese-pistoia-1ltw53q.jpg",
+  "titolo": "Pistoia",
+  "autore": "Photo2023",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Campanile_Pistoia.jpg",
+  "verificato": "2026-12-12"
+ },
+ "montevarchi": {
+  "comune": "Montevarchi",
+  "file": "paese-montevarchi-vtyb94.jpg",
+  "titolo": "Montevarchi",
+  "autore": "Elio Rossi",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Panoramamontevarchi5.jpg",
+  "verificato": "2026-12-12"
+ },
+ "cortona": {
+  "comune": "Cortona",
+  "file": "paese-cortona-1ehdegv.jpg",
+  "titolo": "Cortona",
+  "autore": "Patrick Denker",
+  "licenza": "CC BY 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Cortona-vista01.jpg",
+  "verificato": "2026-12-12"
+ },
+ "borgo a mozzano": {
+  "comune": "Borgo a Mozzano",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "arcidosso": {
+  "comune": "Arcidosso",
+  "file": "paese-arcidosso-tfridm.jpg",
+  "titolo": "Arcidosso",
+  "autore": "LigaDue",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:ArcidossoPanorama.JPG",
+  "verificato": "2026-12-12"
+ },
+ "santa fiora": {
+  "comune": "Santa Fiora",
+  "file": "paese-santa-fiora-le63f3.jpg",
+  "titolo": "Santa Fiora",
+  "autore": "sailko",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Santa_fiora%2C_veduta_01.JPG",
+  "verificato": "2026-12-12"
+ },
+ "poggibonsi": {
+  "comune": "Poggibonsi",
+  "file": "paese-poggibonsi-1vnkaw8.jpg",
+  "titolo": "Poggibonsi",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:PoggibonsiPanorama4.jpg",
+  "verificato": "2026-12-12"
+ },
+ "capoliveri": {
+  "comune": "Capoliveri",
+  "file": "paese-capoliveri-tcj6rw.jpg",
+  "titolo": "Capoliveri",
+  "autore": "Gregory Zeier",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Capoliveri_Elbe_Elba.JPG",
+  "verificato": "2026-12-12"
+ },
+ "sansepolcro": {
+  "comune": "Sansepolcro",
+  "file": "paese-sansepolcro-15gfcw2.jpg",
+  "titolo": "Sansepolcro",
+  "autore": "Alessandro.puleri",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Sansepolcro_veduta_aerea.jpg",
+  "verificato": "2026-12-12"
+ },
+ "massa marittima": {
+  "comune": "Massa Marittima",
+  "file": "paese-massa-marittima-td8ejk.jpg",
+  "titolo": "Massa Marittima",
+  "autore": "Markus Bernet",
+  "licenza": "CC BY-SA 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Massa_Marittima_001.jpg",
+  "verificato": "2026-12-12"
+ },
+ "mulazzo": {
+  "comune": "Mulazzo",
+  "file": "paese-mulazzo-12s152s.jpg",
+  "titolo": "Mulazzo",
+  "autore": "Salvatore Lombardi",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Mulazzo_(Massa-Carrara).jpg",
+  "verificato": "2026-12-12"
+ },
+ "campi bisenzio": {
+  "comune": "Campi Bisenzio",
+  "file": "paese-campi-bisenzio-1xow9mc.jpg",
+  "titolo": "Campi Bisenzio",
+  "autore": "Francesco da Campi",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:PIAZZA_RISTORO.jpg",
+  "verificato": "2026-12-12"
+ },
+ "castiglion fiorentino": {
+  "comune": "Castiglion Fiorentino",
+  "file": "paese-castiglion-fiorentino-to08jx.jpg",
+  "titolo": "Castiglion Fiorentino",
+  "autore": "PMM",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:CastiglionFiorentinoPanorama.JPG",
+  "verificato": "2026-12-12"
+ },
+ "capannori": {
+  "comune": "Capannori",
+  "file": "paese-capannori-30p9ru.jpg",
+  "titolo": "Capannori",
+  "autore": "Lucarelli",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Santi_Quirico_e_Giulitta%2C_Capannori.jpg",
+  "verificato": "2026-12-12"
+ },
+ "siena": {
+  "comune": "Siena",
+  "file": "paese-siena-euzzb7.jpg",
+  "titolo": "Siena",
+  "autore": "Superchilum",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Siena_08.JPG",
+  "verificato": "2026-12-12"
+ },
+ "vinci": {
+  "comune": "Vinci",
+  "file": "paese-vinci-1u7my52.jpg",
+  "titolo": "Vinci",
+  "autore": "Holger Uwe Schmitt",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:%22Geburtsort_des_Universalgenies_Leonardo_da_Vinci%22._03.jpg",
+  "verificato": "2026-12-12"
+ },
+ "san gimignano": {
+  "comune": "San Gimignano",
+  "file": "paese-san-gimignano-11se2l8.jpg",
+  "titolo": "San Gimignano",
+  "autore": "WikiRomaWiki",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Panorama_San_Gimignano.jpg",
+  "verificato": "2026-12-12"
+ },
+ "massa": {
+  "comune": "Massa",
+  "file": "paese-massa-b9rhl3.jpg",
+  "titolo": "Massa (Italia)",
+  "autore": "Sgado walter",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Massa_-_Comune_di_Massa_-_2023-09-10_12-00-37_001.jpg",
+  "verificato": "2026-12-12"
+ },
+ "rosignano marittimo": {
+  "comune": "Rosignano Marittimo",
+  "file": "paese-rosignano-marittimo-15t5ycc.jpg",
+  "titolo": "Rosignano Marittimo",
+  "autore": "sailko",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castello_di_rosignano_marittimo_02.JPG",
+  "verificato": "2026-12-12"
+ },
+ "massarosa": {
+  "comune": "Massarosa",
+  "file": "paese-massarosa-9q6xao.jpg",
+  "titolo": "Massarosa",
+  "autore": "sailko",
+  "licenza": "CC BY 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Comune_di_massarosa.JPG",
+  "verificato": "2026-12-12"
+ },
+ "fucecchio": {
+  "comune": "Fucecchio",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "prato": {
+  "comune": "Prato",
+  "file": "paese-prato-1hbhv4f.jpg",
+  "titolo": "Prato (Italia)",
+  "autore": "Sailko",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Prato%2C_palazzo_pretorio%2C_terrazza_superiore%2C_vedute_02_le_carceri_e_castello.jpg",
+  "verificato": "2026-12-12"
+ },
+ "marliana": {
+  "comune": "Marliana",
+  "file": "paese-marliana-cz1rzh.jpg",
+  "titolo": "Marliana",
+  "autore": "Mongolo1984",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Marliana%2C_veduta_del_centro_storico_01.jpg",
+  "verificato": "2026-12-12"
+ },
+ "pomarance": {
+  "comune": "Pomarance",
+  "file": "paese-pomarance-k9pmw1.jpg",
+  "titolo": "Pomarance",
+  "autore": "LigaDue",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:PomarancePiazzaDeLarderelCampanileSGiovanniBattista.JPG",
+  "verificato": "2026-12-12"
+ },
+ "grosseto": {
+  "comune": "Grosseto",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "castiglione di garfagnana": {
+  "comune": "Castiglione di Garfagnana",
+  "file": "paese-castiglione-di-garfagnana-1d9h07t.jpg",
+  "titolo": "Castiglione di Garfagnana",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:CastiglioneDiGarfagnanaPanorama1.jpg",
+  "verificato": "2026-12-12"
+ },
+ "scarperia e san piero": {
+  "comune": "Scarperia e San Piero",
+  "file": "paese-scarperia-e-san-piero-1ch99gc.jpg",
+  "titolo": "Scarperia e San Piero",
+  "autore": "Anna.Massini",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Scarperia_e_San_Piero_-_Palazzo_dei_Vicari_-_2024-09-01_08-03-51_001.jpg",
+  "verificato": "2026-12-12"
+ },
+ "greve in chianti": {
+  "comune": "Greve in Chianti",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "bibbiena": {
+  "comune": "Bibbiena",
+  "file": "paese-bibbiena-16g39xu.jpg",
+  "titolo": "Bibbiena",
+  "autore": "Mongolo1984",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Veduta_panoramica_di_Bibbiena_(Ar)_02.jpg",
+  "verificato": "2026-12-12"
+ },
+ "licciana nardi": {
+  "comune": "Licciana Nardi",
+  "file": "paese-licciana-nardi-1y7fa7q.jpg",
+  "titolo": "Licciana Nardi",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:LiccianaNardiPanorama1.jpg",
+  "verificato": "2026-12-12"
+ },
+ "palazzuolo sul senio": {
+  "comune": "Palazzuolo sul Senio",
+  "file": "paese-palazzuolo-sul-senio-9g8sy1.jpg",
+  "titolo": "Palazzuolo sul Senio",
+  "autore": "Mrgenty",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Palazzuolo_sul_Senio_-_Lungofiume_(Senio).jpg",
+  "verificato": "2026-12-12"
+ },
+ "montopoli in val d arno": {
+  "comune": "Montopoli in Val d'Arno",
+  "file": "paese-montopoli-in-val-d-arno-1s93juu.jpg",
+  "titolo": "Montopoli in Val d'Arno",
+  "autore": "Ganimede1984",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Veduta_aerea_di_Montopoli.jpg",
+  "verificato": "2026-12-12"
+ },
+ "certaldo": {
+  "comune": "Certaldo",
+  "file": "paese-certaldo-11hwbhv.jpg",
+  "titolo": "Certaldo",
+  "autore": "Davide Papalini",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Certaldo-panorama_da_Certaldo_Alto5.jpg",
+  "verificato": "2026-12-12"
+ },
+ "cecina": {
+  "comune": "Cecina",
+  "file": "paese-cecina-1gvzgby.jpg",
+  "titolo": "Cecina (comune)",
+  "autore": "Sailko",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Cecina%2C_ex-villa_ginori_04.jpg",
+  "verificato": "2026-12-12"
+ },
+ "gavorrano": {
+  "comune": "Gavorrano",
+  "file": "paese-gavorrano-zbgslf.jpg",
+  "titolo": "Gavorrano",
+  "autore": "Christihan",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:SAM_0784_Panorama_Gavorrano.JPG",
+  "verificato": "2026-12-12"
+ },
+ "barga": {
+  "comune": "Barga",
+  "file": "paese-barga-1lpbjvl.jpg",
+  "titolo": "Barga",
+  "autore": "Hpschaefer www.reserv-a-rt.de",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Barga-berg-170509.jpg",
+  "verificato": "2026-12-12"
+ },
+ "filattiera": {
+  "comune": "Filattiera",
+  "file": "paese-filattiera-18xsk3x.jpg",
+  "titolo": "Filattiera",
+  "autore": "sailko",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Filattiera%2C_veduta.JPG",
+  "verificato": "2026-12-12"
+ },
+ "rignano sull arno": {
+  "comune": "Rignano sull'Arno",
+  "file": "paese-rignano-sull-arno-1y5nsi8.jpg",
+  "titolo": "Rignano sull'Arno",
+  "autore": "Andtrap",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Rignano_panorama.JPG",
+  "verificato": "2026-12-12"
+ },
+ "reggello": {
+  "comune": "Reggello",
+  "file": "paese-reggello-1w3jqgr.jpg",
+  "titolo": "Reggello",
+  "autore": "Kweedado2",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:S.pietro_cascia_1.jpg",
+  "verificato": "2026-12-12"
+ },
+ "palaia": {
+  "comune": "Palaia",
+  "file": "paese-palaia-1vulhvm.jpg",
+  "titolo": "Palaia",
+  "autore": "Sailko",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Palaia%2C_rocca%2C_vista_02.JPG",
+  "verificato": "2026-12-12"
+ },
+ "altopascio": {
+  "comune": "Altopascio",
+  "file": "paese-altopascio-1ivsb22.jpg",
+  "titolo": "Altopascio",
+  "autore": "Serendip at it.wikipedia",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Altopascio_panorama_e_porta.JPG",
+  "verificato": "2026-12-12"
+ },
+ "ponte buggianese": {
+  "comune": "Ponte Buggianese",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "casola in lunigiana": {
+  "comune": "Casola in Lunigiana",
+  "file": "paese-casola-in-lunigiana-vnw5lu.jpg",
+  "titolo": "Casola in Lunigiana",
+  "autore": "Davide Papalini",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Casola_in_Lunigiana-panorama2.jpg",
+  "verificato": "2026-12-12"
+ },
+ "vernio": {
+  "comune": "Vernio",
+  "assente": true,
+  "verificato": "2026-12-12"
+ },
+ "borgo san lorenzo": {
+  "comune": "Borgo San Lorenzo",
+  "file": "paese-borgo-san-lorenzo-rn7vs7.jpg",
+  "titolo": "Borgo San Lorenzo",
+  "autore": "Vladimir Menkov",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Borgo-San-Lorenzo-biblioteca-1192.jpg",
+  "verificato": "2026-12-12"
+ },
+ "buggiano": {
+  "comune": "Buggiano",
+  "file": "paese-buggiano-n32jrq.jpg",
+  "titolo": "Buggiano",
+  "autore": "Betta.1",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Buggiano_Castello.JPG",
+  "verificato": "2026-12-12"
+ },
+ "vaglia": {
+  "comune": "Vaglia",
+  "file": "paese-vaglia-1u3nv85.jpg",
+  "titolo": "Vaglia (Italia)",
+  "autore": "Sailko",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Vaglia%2C_pieve_di_san_pietro%2C_ext._01.JPG",
+  "verificato": "2026-12-12"
+ }
+}
