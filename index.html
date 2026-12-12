@@ -3296,14 +3296,13 @@
 
     var gInfo = [];
     // Fonti senza descrizione (Terre di Pisa, Sagre Autentiche): scorciatoia su Google.
-    if ((ev.fonte === 'terredipisa' || ev.fonte === 'sagreautentiche') && ev.nome) {
+    if ((ev.fonte === 'terredipisa' || ev.fonte === 'sagreautentiche' || ev.fonte === 'ilsagrista') && ev.nome) {
       var annoEv = ev.dataSort ? String(ev.dataSort).slice(0, 4) : '';
       var qGoogle = [ev.nome, ev.comune, annoEv].filter(Boolean).join(' ');
       gInfo.push(voceAzione('🔎', 'Cerca di più su Google', { href: 'https://www.google.com/search?q=' + encodeURIComponent(qGoogle), esterno: true }));
     }
     var urlFonteOk = urlSicuro_(ev.url);
     if (ev.fonte === 'firenze' && urlFonteOk) gInfo.push(voceAzione('🏙️', 'Vedi su FeelFlorence', { href: escapeHtml_(urlFonteOk), esterno: true }));
-    if (ev.fonte === 'ilsagrista' && urlFonteOk) gInfo.push(voceAzione('🍽️', 'Vedi su Il Sagrista', { href: escapeHtml_(urlFonteOk), esterno: true }));
     if (ev.fonte === 'visittuscany' && urlFonteOk) gInfo.push(voceAzione('🏛️', 'Vedi su VisitTuscany', { href: escapeHtml_(urlFonteOk), esterno: true }));
     var instaOk = urlSicuro_(ev.instagram);
     if (instaOk) gInfo.push(voceAzione('📸', 'Vedi su Instagram', { href: escapeHtml_(instaOk), esterno: true }));
