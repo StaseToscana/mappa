@@ -558,5 +558,65 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Vaglia%2C_pieve_di_san_pietro%2C_ext._01.JPG",
   "verificato": "2026-12-12"
+ },
+ "tresana": {
+  "comune": "Tresana",
+  "file": "paese-tresana-uhdo4l.jpg",
+  "titolo": "Tresana",
+  "autore": "Francesco Bini",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Tresana%2C_castello_malaspina%2C_01.jpg",
+  "verificato": "2026-12-13"
+ },
+ "murlo": {
+  "comune": "Murlo",
+  "file": "paese-murlo-zja6t8.jpg",
+  "titolo": "Murlo",
+  "autore": "LigaDue",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:MurloCastelloPanorama3.JPG",
+  "verificato": "2026-12-13"
+ },
+ "colle di val d elsa": {
+  "comune": "Colle di Val d'Elsa",
+  "assente": true,
+  "verificato": "2026-12-13"
+ },
+ "fivizzano": {
+  "comune": "Fivizzano",
+  "file": "paese-fivizzano-1sjhvxd.jpg",
+  "titolo": "Fivizzano",
+  "autore": "Davide Papalini",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Fivizzano-panorama_da_SS_63.jpg",
+  "verificato": "2026-12-13"
+ },
+ "casole d elsa": {
+  "comune": "Casole d'Elsa",
+  "file": "paese-casole-d-elsa-uxr52w.jpg",
+  "titolo": "Casole d'Elsa",
+  "autore": "Zyance",
+  "licenza": "CC BY-SA 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Casole_d'Elsa_z05.JPG",
+  "verificato": "2026-12-13"
+ },
+ "monterchi": {
+  "comune": "Monterchi",
+  "file": "paese-monterchi-66taqi.jpg",
+  "titolo": "Monterchi",
+  "autore": "Luca Aless",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Monterchi_visto_da_Citerna.jpg",
+  "verificato": "2026-12-13"
+ },
+ "rio": {
+  "comune": "Rio",
+  "assente": true,
+  "verificato": "2026-12-13"
  }
 }
