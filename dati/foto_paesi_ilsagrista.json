@@ -618,5 +618,85 @@
   "comune": "Rio",
   "assente": true,
   "verificato": "2026-12-13"
+ },
+ "lucca": {
+  "comune": "Lucca",
+  "file": "paese-lucca-q63iiv.jpg",
+  "titolo": "Lucca",
+  "autore": "Arne Müseler",
+  "licenza": "CC BY-SA 3.0 de",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Italy_-_Lucca_-_2.jpg",
+  "verificato": "2026-12-14"
+ },
+ "sesto fiorentino": {
+  "comune": "Sesto Fiorentino",
+  "file": "paese-sesto-fiorentino-1sa8jbb.jpg",
+  "titolo": "Sesto Fiorentino",
+  "autore": "Sailko",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Sesto%2C_comune_in_piazza_vittorio_veneto_01.JPG",
+  "verificato": "2026-12-14"
+ },
+ "follonica": {
+  "comune": "Follonica",
+  "file": "paese-follonica-qjc82t.jpg",
+  "titolo": "Follonica",
+  "autore": "Detective5",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Follonica_panoramica.jpg",
+  "verificato": "2026-12-14"
+ },
+ "castiglione della pescaia": {
+  "comune": "Castiglione della Pescaia",
+  "file": "paese-castiglione-della-pescaia-11nbe0x.jpg",
+  "titolo": "Castiglione della Pescaia",
+  "autore": "Johannes Gilger from Aachen, Deutschland",
+  "licenza": "CC BY-SA 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castiglione_della_Pescaia_-_Province_of_Grosseto_-_Tuscany%2C_Italy_-_19_June_2013.jpg",
+  "verificato": "2026-12-14"
+ },
+ "castellina marittima": {
+  "comune": "Castellina Marittima",
+  "file": "paese-castellina-marittima-13q741p.jpg",
+  "titolo": "Castellina Marittima",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:CastellinaMarittimaPanorama2.jpg",
+  "verificato": "2026-12-14"
+ },
+ "bucine": {
+  "comune": "Bucine",
+  "file": "paese-bucine-1qz0v3q.jpg",
+  "titolo": "Bucine",
+  "autore": "Deblu68",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Bucine_Municipio.JPG",
+  "verificato": "2026-12-14"
+ },
+ "marciana": {
+  "comune": "Marciana",
+  "file": "paese-marciana-hfmr4n.jpg",
+  "titolo": "Marciana (Italia)",
+  "autore": "Sailko",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Marciana%2C_veduta_02_chiese_dei_ss._sebastiano_e_di_s._caterina.jpg",
+  "verificato": "2026-12-14"
+ },
+ "montemurlo": {
+  "comune": "Montemurlo",
+  "file": "paese-montemurlo-h6a82x.jpg",
+  "titolo": "Montemurlo",
+  "autore": "Tuscanycalling",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Rocca_di_montemurlo_1.jpg",
+  "verificato": "2026-12-14"
  }
 }
