@@ -2,12 +2,12 @@
  "chianni pi|chianni": {
   "luogo": "Chianni, PI",
   "assente": true,
-  "verificato": "2026-11-15"
+  "verificato": "2026-12-16"
  },
  "riparbella pi|riparbella": {
   "luogo": "Riparbella, PI",
   "assente": true,
-  "verificato": "2026-11-15"
+  "verificato": "2026-12-16"
  },
  "loro ciuffenna ar|loro ciuffenna": {
   "luogo": "Loro Ciuffenna, AR",
@@ -562,17 +562,22 @@
  "cortona ar|cortona": {
   "luogo": "Cortona, AR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "corezzo ar|corezzo": {
   "luogo": "Corezzo, AR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "roccalbegna gr|roccalbegna": {
   "luogo": "Roccalbegna, GR",
-  "assente": true,
-  "verificato": "2026-11-16"
+  "file": "roccalbegna-gr-1iq7xa1.jpg",
+  "titolo": "Roccalbegna",
+  "autore": "sailko",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Roccalbegna%2C_veduta_01.JPG",
+  "verificato": "2026-12-16"
  },
  "trassilico lu|trassilico": {
   "luogo": "Trassilico, LU",
@@ -597,17 +602,17 @@
  "massa ms|massa": {
   "luogo": "Massa, MS",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "orbetello gr|orbetello": {
   "luogo": "Orbetello, GR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "san casciano dei bagni si|san casciano dei bagni": {
   "luogo": "San Casciano dei Bagni, SI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "le macchie gr|le macchie": {
   "luogo": "Le Macchie, GR",
@@ -622,77 +627,77 @@
  "badia al pino ar|badia al pino": {
   "luogo": "Badia Al Pino, AR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "montecarlo lu|montecarlo": {
   "luogo": "Montecarlo, LU",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "vaglia fi|vaglia": {
   "luogo": "Vaglia, FI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "paganico gr|paganico": {
   "luogo": "Paganico, GR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "pienza si|pienza": {
   "luogo": "Pienza, SI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "monte sopra rondine ar|monte sopra rondine": {
   "luogo": "Monte Sopra Rondine, AR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "girone fiesole fi|girone": {
   "luogo": "Girone, Fiesole FI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "pitigliano gr|pitigliano": {
   "luogo": "Pitigliano, GR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "bacchereto carmignano po|bacchereto": {
   "luogo": "Bacchereto, Carmignano PO",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "marcignana fi|marcignana": {
   "luogo": "Marcignana, FI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "badia a pacciana pistoia pt|badia a pacciana": {
   "luogo": "Badia a Pacciana, Pistoia PT",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "pieve al toppo ar|pieve al toppo": {
   "luogo": "Pieve al Toppo, AR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "capalbio gr|capalbio": {
   "luogo": "Capalbio, GR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "greve in chianti fi|greve in chianti": {
   "luogo": "Greve in Chianti, FI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "la rotta pi|la rotta": {
   "luogo": "La Rotta, PI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "poggio alla malva po|poggio alla malva": {
   "luogo": "Poggio Alla Malva, PO",
@@ -707,7 +712,7 @@
  "montagnano monte san savino ar|montagnano": {
   "luogo": "Montagnano, Monte San Savino AR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "montepulciano stazione si|montepulciano stazione": {
   "luogo": "Montepulciano Stazione, SI",
@@ -722,22 +727,22 @@
  "bivigliano fi|bivigliano": {
   "luogo": "Bivigliano, FI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "scansano gr|scansano": {
   "luogo": "Scansano, GR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "chiusi si|chiusi": {
   "luogo": "Chiusi, SI",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "cinigiano gr|cinigiano": {
   "luogo": "Cinigiano, GR",
   "assente": true,
-  "verificato": "2026-11-16"
+  "verificato": "2026-12-16"
  },
  "montorsaio gr|montorsaio": {
   "luogo": "Montorsaio, GR",
