@@ -756,8 +756,13 @@
  },
  "balconevisi pi|balconevisi": {
   "luogo": "Balconevisi, PI",
-  "assente": true,
-  "verificato": "2026-11-17"
+  "file": "balconevisi-pi-ew60c6.jpg",
+  "titolo": "Balconevisi",
+  "autore": "sailko",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Balconevisi%2C_villa_di_montebicchieri_01.JPG",
+  "verificato": "2026-12-17"
  },
  "vivo d orcia si|vivo d orcia": {
   "luogo": "Vivo D'orcia, SI",
