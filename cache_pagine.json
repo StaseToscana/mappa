@@ -1,8 +1,8 @@
 {
  "https://www.terredipisa.it/events/": {
   "ko": true,
-  "lastmod": "2026-12-16T11:52:32+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T10:41:32+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/%f0%9d%90%8d%f0%9d%90%a8%f0%9d%90%ad%f0%9d%90%ad%f0%9d%90%9e-%f0%9d%90%9d%f0%9d%90%a2-%f0%9d%90%a5%f0%9d%90%ae%f0%9d%90%a7%f0%9d%90%9a-%f0%9d%90%9d%f0%9d%90%a2-%f0%9d%90%ac%f0%9d%90%a8%f0%9d%90%a0/": {
   "email": "",
@@ -49,19 +49,15 @@
  "https://www.terredipisa.it/events/11-lune-inverno-2/": {
   "email": "info@fondarte.peccioli.net",
   "fine": "2027-01-06",
-  "hash": "b7a587bc724a6bee4fc9ec03470894de88eb3b21",
+  "hash": "4ddaa148fe12ec196754fdedb96263fff83e5c8a",
   "inizio": "2026-12-26",
-  "lastmod": "2026-11-25T10:36:46+00:00",
-  "letta": "2026-11-30",
+  "lastmod": "2026-12-18T08:16:02+00:00",
+  "letta": "2026-12-18",
   "luogo": "Peccioli, centro storico, Peccioli",
   "orario": "15:00–19:00",
   "periodi": [
    [
     "2026-12-26",
-    "2026-12-26"
-   ],
-   [
-    "2027-01-06",
     "2027-01-06"
    ]
   ],
@@ -69,7 +65,7 @@
   "telefono": "0587.672158",
   "titolo": "Undici Lune d’Inverno a Peccioli",
   "v": 4,
-  "verifica": false
+  "verifica": true
  },
  "https://www.terredipisa.it/events/1984-2024-la-galleria-dei-cetacei-del-museo-di-storia-naturale-delluniversita-di-pisa-calci/": {
   "email": "info@msn.unipi.it",
@@ -496,27 +492,6 @@
   "v": 4,
   "verifica": false
  },
- "https://www.terredipisa.it/events/anteprima-ed-inaugurazione-presepe-artistico-di-san-romano/": {
-  "email": "",
-  "fine": "2026-12-06",
-  "hash": "81d83beb26e140fe8d6bfaea00bba55fcf7d8a29",
-  "inizio": "2026-12-06",
-  "lastmod": "2026-12-01T09:54:07+00:00",
-  "letta": "2026-12-01",
-  "luogo": "Parrocchia San Romano, Piazza Santa Chiara, San Romano",
-  "orario": "15:00",
-  "periodi": [
-   [
-    "2026-12-06",
-    "2026-12-06"
-   ]
-  ],
-  "sito": "",
-  "telefono": "",
-  "titolo": "Anteprima ed inaugurazione Presepe Artistico di San Romano",
-  "v": 4,
-  "verifica": false
- },
  "https://www.terredipisa.it/events/anteprima-teatro-santa-maria-a-monte/": {
   "email": "",
   "fine": "2026-09-27",
@@ -909,19 +884,15 @@
  "https://www.terredipisa.it/events/aria-di-natale-castelfranco-di-sotto/": {
   "email": "",
   "fine": "2026-12-20",
-  "hash": "d3e85e991b6920782784b4adaf488b78f4080321",
-  "inizio": "2026-12-12",
-  "lastmod": "2026-12-02T07:58:35+00:00",
-  "letta": "2026-12-11",
+  "hash": "6f2c65e78063da786b97f0112c4a2d4fc25a061a",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-18T08:19:46+00:00",
+  "letta": "2026-12-18",
   "luogo": "Centro storico Castelfranco di Sotto, Corso Remo Bertoncini, Castelfranco di Sotto",
-  "orario": "10:00–19:00",
+  "orario": "",
   "periodi": [
    [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   [
-    "2026-12-20",
+    "2026-12-19",
     "2026-12-20"
    ]
   ],
@@ -1833,27 +1804,6 @@
   "titolo": "Bruno Pontecorvo. Da Pisa a Mosca un viaggio tra storia e scienza",
   "v": 4,
   "verifica": true
- },
- "https://www.terredipisa.it/events/buon-natale-capanne/": {
-  "email": "",
-  "fine": "2026-12-06",
-  "hash": "a6e0508f8fd9dcce3fd639ca1da5eabb6faa213e",
-  "inizio": "2026-12-06",
-  "lastmod": "2026-11-24T11:12:45+00:00",
-  "letta": "2026-11-30",
-  "luogo": "Capanne, Piazza Vittorio Veneto, Capanne",
-  "orario": "10:00–18:00",
-  "periodi": [
-   [
-    "2026-12-06",
-    "2026-12-06"
-   ]
-  ],
-  "sito": "",
-  "telefono": "",
-  "titolo": "Buon Natale Capanne",
-  "v": 4,
-  "verifica": false
  },
  "https://www.terredipisa.it/events/buti-manga-festival/": {
   "email": "associazionegaribaldi.buti@gmail.com",
@@ -2783,13 +2733,13 @@
  },
  "https://www.terredipisa.it/events/categories/apertura-straordinaria/": {
   "ko": true,
-  "lastmod": "2026-12-15T08:30:54+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T09:14:19+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/artigianato/": {
   "ko": true,
-  "lastmod": "2026-12-16T10:30:34+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T09:13:38+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/benessere/": {
   "ko": true,
@@ -2798,8 +2748,8 @@
  },
  "https://www.terredipisa.it/events/categories/cinema-spettacoli/": {
   "ko": true,
-  "lastmod": "2026-12-04T10:34:34+00:00",
-  "letta": "2026-12-10"
+  "lastmod": "2026-12-18T08:16:02+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/convegni-e-congressi/": {
   "ko": true,
@@ -2818,13 +2768,13 @@
  },
  "https://www.terredipisa.it/events/categories/folklore/": {
   "ko": true,
-  "lastmod": "2026-12-15T08:24:59+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T09:25:19+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/mostre/": {
   "ko": true,
-  "lastmod": "2026-12-16T10:41:50+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T09:12:00+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/musica/": {
   "ko": true,
@@ -2838,8 +2788,8 @@
  },
  "https://www.terredipisa.it/events/categories/pubblico/": {
   "ko": true,
-  "lastmod": "2026-12-16T10:41:50+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T10:41:32+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/rassegne-festival-e-mostre-in-corso/": {
   "ko": true,
@@ -2848,13 +2798,13 @@
  },
  "https://www.terredipisa.it/events/categories/sagra-fiere-mercati/": {
   "ko": true,
-  "lastmod": "2026-12-16T10:30:34+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T09:13:38+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/spettacoli/": {
   "ko": true,
-  "lastmod": "2026-12-16T10:23:47+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T10:41:32+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/sport/": {
   "ko": true,
@@ -2863,13 +2813,13 @@
  },
  "https://www.terredipisa.it/events/categories/teatro/": {
   "ko": true,
-  "lastmod": "2026-12-16T10:23:47+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T10:41:32+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/categories/visita-guidata/": {
   "ko": true,
-  "lastmod": "2026-12-16T10:41:50+00:00",
-  "letta": "2026-12-16"
+  "lastmod": "2026-12-18T09:14:19+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/caveland-concorso-fotografico-vicopisano/": {
   "email": "info@speleofotocontest.com",
@@ -9729,27 +9679,6 @@
   "v": 4,
   "verifica": false
  },
- "https://www.terredipisa.it/events/inaugurazione-presepe-artistico-di-montopoli/": {
-  "email": "",
-  "fine": "2026-12-08",
-  "hash": "1e6077f18070ea32cbfc3d21783a863236d2dced",
-  "inizio": "2026-12-08",
-  "lastmod": "2026-12-01T15:59:05+00:00",
-  "letta": "2026-12-01",
-  "luogo": "Montopoli in Valdarno, Piazza San Matteo, Montopoli in Valdarno",
-  "orario": "11:00–12:30",
-  "periodi": [
-   [
-    "2026-12-08",
-    "2026-12-08"
-   ]
-  ],
-  "sito": "",
-  "telefono": "",
-  "titolo": "Inaugurazione Presepe Artistico di Montopoli",
-  "v": 4,
-  "verifica": false
- },
  "https://www.terredipisa.it/events/incantaborgo-santa-maria-a-monte/": {
   "email": "",
   "fine": "2026-05-23",
@@ -10803,27 +10732,6 @@
   "v": 4,
   "verifica": false
  },
- "https://www.terredipisa.it/events/marcia-dei-babbi-natale/": {
-  "email": "",
-  "fine": "2026-12-06",
-  "hash": "913abfb07a04433711f2dd0bb56ad37b10f30c73",
-  "inizio": "2026-12-06",
-  "lastmod": "2026-11-26T12:19:31+00:00",
-  "letta": "2026-11-30",
-  "luogo": "Capanne, Piazza Vittorio Veneto, Capanne",
-  "orario": "15:00",
-  "periodi": [
-   [
-    "2026-12-06",
-    "2026-12-06"
-   ]
-  ],
-  "sito": "",
-  "telefono": "3312442709",
-  "titolo": "Marcia dei Babbi Natale",
-  "v": 4,
-  "verifica": false
- },
  "https://www.terredipisa.it/events/marconi-music-nights-a-coltano-pisa/": {
   "email": "",
   "fine": "2026-07-31",
@@ -11220,19 +11128,14 @@
  },
  "https://www.terredipisa.it/events/mercatino-antiquariato-artigianato-san-miniato/": {
   "email": "segreteria@sanminiatopromozione.it",
-  "fine": "2026-12-06",
-  "hash": "90c93bd04707fa02b3cee13b78bbc34fc7d6e93a",
-  "inizio": "2026-12-06",
-  "lastmod": "2026-11-06T13:05:18+00:00",
-  "letta": "2026-12-02",
+  "fine": "2027-12-05",
+  "hash": "b6ac978d8781a7a4799b677ce2f5ec0c5d845893",
+  "inizio": "2027-01-03",
+  "lastmod": "2026-12-18T09:13:38+00:00",
+  "letta": "2026-12-18",
   "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
   "orario": "09:00–19:00",
-  "periodi": [
-   [
-    "2026-12-06",
-    "2026-12-06"
-   ]
-  ],
+  "periodi": [],
   "sito": "",
   "telefono": "0571 42745",
   "titolo": "Mercatino del piccolo antiquariato e dell’ artigianato | San Miniato",
@@ -12358,17 +12261,17 @@
   "verifica": false
  },
  "https://www.terredipisa.it/events/mostra-guerra-senza-eroi-jacques-courtois-detto-il-borgognone-e-la-pittura-di-battaglia-tra-sei-e-settecento/": {
-  "email": "",
+  "email": "info.fondazionepontedera@gmail.com",
   "fine": "2027-04-04",
-  "hash": "fb8ec9711b1481e6268d652c3751b21e03381de6",
-  "inizio": "2026-12-05",
-  "lastmod": "2026-11-18T10:41:59+00:00",
-  "letta": "2026-12-01",
+  "hash": "fb4470045221141907ea0c38c6699a037bba841e",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-18T09:12:00+00:00",
+  "letta": "2026-12-18",
   "luogo": "",
-  "orario": "",
+  "orario": "10:00–19:00",
   "periodi": [],
   "sito": "",
-  "telefono": "0587 981870",
+  "telefono": "",
   "titolo": "Mostra “Guerra senza eroi. Jacques Courtois detto il Borgognone e la pittura di battaglia tra Sei e Settecento”",
   "v": 4,
   "verifica": false
@@ -14160,17 +14063,13 @@
  "https://www.terredipisa.it/events/natale-a-cenaia-crespina-lorenzana/": {
   "email": "odeporicaets@gmail.com",
   "fine": "2026-12-20",
-  "hash": "5e8b6a3ce36a4f4b1f34f8386c59718029083ef9",
-  "inizio": "2026-12-06",
-  "lastmod": "2026-12-03T17:10:12+00:00",
-  "letta": "2026-12-11",
+  "hash": "0f9c68d4ef1a58029696772485012c1ec4b99e8b",
+  "inizio": "2026-12-20",
+  "lastmod": "2026-12-18T08:27:57+00:00",
+  "letta": "2026-12-18",
   "luogo": "VEcchio San Michele, Via Silvestro Lega, 1, Crespina",
-  "orario": "10:30–18:00",
+  "orario": "15:00–21:00",
   "periodi": [
-   [
-    "2026-12-06",
-    "2026-12-06"
-   ],
    [
     "2026-12-20",
     "2026-12-20"
@@ -14539,10 +14438,10 @@
  "https://www.terredipisa.it/events/natale-e-capodanno-a-volterra/": {
   "email": "",
   "fine": "2027-01-06",
-  "hash": "2df01063342e759aab56df41bd930d6c091d1ea3",
+  "hash": "bc1ea6b19526fd5f02dbfdeec03a144d3594326e",
   "inizio": "2026-12-05",
-  "lastmod": "2026-12-14T14:01:29+00:00",
-  "letta": "2026-12-14",
+  "lastmod": "2026-12-18T07:33:34+00:00",
+  "letta": "2026-12-18",
   "luogo": "centro storico Volterra, centro storico, Volterra",
   "orario": "12:00–19:00",
   "periodi": [
@@ -16935,6 +16834,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/presepe-meccanico-di-osvaldo-coli-a-san-martino-ad-ulmiano/": {
+  "email": "",
+  "fine": "2027-01-06",
+  "hash": "4914994ab56c666d24d8a7bdd8feb31eacbb8dba",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-18T08:39:36+00:00",
+  "letta": "2026-12-18",
+  "luogo": "Chiesa di San Martino a Ulmiano, Via Garcia Lorca, 4, San Martino a Ulmiano",
+  "orario": "15:00–18:00",
+  "periodi": [
+   [
+    "2026-12-13",
+    "2027-01-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Presepe meccanico di Osvaldo Coli a San Martino ad Ulmiano",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/presepe-nella-badia-di-san-savino-cascina/": {
   "email": "parrocchiadibadiasansavino@gmail.com",
   "fine": "2027-01-03",
@@ -17085,15 +17005,15 @@
  "https://www.terredipisa.it/events/presepio-artistico-in-san-romano-montopoli-in-val-darno/": {
   "email": "parrocolamadonnasr@gmail.com",
   "fine": "2027-01-10",
-  "hash": "b5c270a4f5888fe503105182ad4fea6967f2a0c4",
-  "inizio": "2026-12-08",
-  "lastmod": "2026-12-01T09:55:43+00:00",
-  "letta": "2026-12-01",
+  "hash": "1c481d92d2c56f1c2904d7d83d5c4769fad1822c",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-18T09:25:19+00:00",
+  "letta": "2026-12-18",
   "luogo": "santuario di Maria Madre della Divina Grazia, Piazza Santa Chiara, San Romano",
   "orario": "09:00–19:00",
   "periodi": [
    [
-    "2026-12-08",
+    "2026-12-18",
     "2027-01-10"
    ]
   ],
@@ -17101,7 +17021,7 @@
   "telefono": "338.6182422",
   "titolo": "Presepe Artistico di San Romano | Montopoli in Val d’Arno",
   "v": 4,
-  "verifica": false
+  "verifica": true
  },
  "https://www.terredipisa.it/events/prima-mostra-mercato-del-tartufo-bianco-e-dei-prodotti-tipici-montopolesi/": {
   "email": "",
@@ -19724,10 +19644,10 @@
  "https://www.terredipisa.it/events/stagione-al-ballast-officine-creative-pisa/": {
   "email": "ballastofficinecreative@gmail.com",
   "fine": "2027-05-15",
-  "hash": "c16eab8e30996482ab929c7c943bd8de25565ab7",
-  "inizio": "2026-12-11",
-  "lastmod": "2026-12-09T11:46:59+00:00",
-  "letta": "2026-12-10",
+  "hash": "fba4a28db893174e8b25d7e234599378521b6aaf",
+  "inizio": "2026-12-27",
+  "lastmod": "2026-12-18T10:41:32+00:00",
+  "letta": "2026-12-18",
   "luogo": "Ballast Officine Creative, Via Giunta Pisano, 14, Pisa",
   "orario": "21:00–23:00",
   "periodi": [],
@@ -20288,24 +20208,24 @@
  },
  "https://www.terredipisa.it/events/teatro-bambini-baule-sogni-santa-maria-a-monte/": {
   "email": "info@giallomare.it",
-  "fine": "2026-12-06",
-  "hash": "5bdf2661dce8127f4b797da8b7a11aa381036d47",
-  "inizio": "2026-12-06",
-  "lastmod": "2026-12-04T11:35:29+00:00",
-  "letta": "2026-12-10",
-  "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
+  "fine": "2027-01-17",
+  "hash": "e5f8ce68f241ca7b0e154272e59f7f69c8ce4297",
+  "inizio": "2027-01-06",
+  "lastmod": "2026-12-18T09:22:32+00:00",
+  "letta": "2026-12-18",
+  "luogo": "Teatro Verdi, Via Verdi, 16, Santa Croce sull'Arno",
   "orario": "17:00–18:30",
   "periodi": [
    [
-    "2026-12-06",
-    "2026-12-06"
+    "2027-01-06",
+    "2027-01-17"
    ]
   ],
   "sito": "",
   "telefono": "0571-81629",
   "titolo": "“Il baule dei sogni” rassegna teatrale per bambini",
   "v": 4,
-  "verifica": false
+  "verifica": true
  },
  "https://www.terredipisa.it/events/teatro-comico-san-miniato/": {
   "email": "comunicazione@teatrinodeifondi.it",
@@ -20338,45 +20258,24 @@
  },
  "https://www.terredipisa.it/events/teatro-dei-coraggiosi-a-pomarance/": {
   "email": "info@officinepapage.it",
-  "fine": "2026-03-16",
-  "hash": "ea0e0f9171f7243a250b07443949334e631b2af7",
-  "inizio": "2026-03-16",
-  "lastmod": "2026-11-19T08:48:31+00:00",
-  "letta": "2026-12-01",
+  "fine": "2027-04-01",
+  "hash": "18941ad518e171d86d6d2a4e3065ecf605f9b867",
+  "inizio": "2027-01-17",
+  "lastmod": "2026-12-18T07:36:45+00:00",
+  "letta": "2026-12-18",
   "luogo": "Teatro dei Coraggiosi, Via Gramsci, 19, Pomarance",
   "orario": "21:00–23:00",
-  "periodi": [
-   [
-    "2026-03-16",
-    "2026-03-16"
-   ]
-  ],
+  "periodi": [],
   "sito": "",
   "telefono": "",
-  "titolo": "Teatro dei Coraggiosi a Pomarance",
+  "titolo": "Stagione al Teatro dei Coraggiosi a Pomarance",
   "v": 4,
   "verifica": false
  },
  "https://www.terredipisa.it/events/teatro-di-vino-di-terricciola/": {
-  "email": "info@teatrodibo.it",
-  "fine": "2024-06-02",
-  "hash": "f7bee76362274aba837e67ac9651c8200af4e89b",
-  "inizio": "2024-06-02",
-  "lastmod": "2024-10-08T20:21:37+00:00",
-  "letta": "2026-12-09",
-  "luogo": "",
-  "orario": "21:00–23:00",
-  "periodi": [
-   [
-    "2024-06-02",
-    "2024-06-02"
-   ]
-  ],
-  "sito": "",
-  "telefono": "351.5944009",
-  "titolo": "Teatro “Di Vino” di Terricciola",
-  "v": 4,
-  "verifica": false
+  "ko": true,
+  "lastmod": "2026-12-18T07:45:03+00:00",
+  "letta": "2026-12-18"
  },
  "https://www.terredipisa.it/events/teatro-in-galera-al-castello-di-lari/": {
   "email": "info@castellodilari.it",
@@ -22524,14 +22423,19 @@
  },
  "https://www.terredipisa.it/events/visite-pontedera-museo-piaggio/": {
   "email": "museo@museopiaggio.it",
-  "fine": "2027-01-30",
-  "hash": "227cb2a92826186929aaa28bcc4ae7a165eefb39",
-  "inizio": "2026-12-15",
-  "lastmod": "2026-12-15T08:05:25+00:00",
-  "letta": "2026-12-16",
+  "fine": "2026-12-31",
+  "hash": "569f696d1b4a794d7e034f478552034ed02f9d81",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-18T08:24:21+00:00",
+  "letta": "2026-12-18",
   "luogo": "Museo Piaggio, Via Rinaldo Piaggio, Pontedera",
   "orario": "09:30–17:30",
-  "periodi": [],
+  "periodi": [
+   [
+    "2026-12-18",
+    "2026-12-31"
+   ]
+  ],
   "sito": "",
   "telefono": "0587.27171",
   "titolo": "Visite libere e guidate al Museo Piaggio | Pontedera",
@@ -22541,15 +22445,15 @@
  "https://www.terredipisa.it/events/visite-tempio-minerva-medica-montefoscoli/": {
   "email": "",
   "fine": "2026-12-20",
-  "hash": "7d89fd19ae4c0a683d4eeba0e8abebaf6bae52e6",
-  "inizio": "2026-12-05",
-  "lastmod": "2026-12-04T10:43:46+00:00",
-  "letta": "2026-12-10",
+  "hash": "5213ed77b1423eea5b22b03e2e45f1cc7b5bd0b8",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-18T09:14:19+00:00",
+  "letta": "2026-12-18",
   "luogo": "Tempio Di Minerva Medica, Montefoscoli, Palaia",
   "orario": "",
   "periodi": [
    [
-    "2026-12-05",
+    "2026-12-19",
     "2026-12-20"
    ]
   ],
