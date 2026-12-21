@@ -848,5 +848,20 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Fossato_cantagallo_toscana.jpg",
   "verificato": "2026-12-19"
+ },
+ "montecarlo": {
+  "comune": "Montecarlo",
+  "assente": true,
+  "verificato": "2026-12-21"
+ },
+ "manciano": {
+  "comune": "Manciano",
+  "file": "paese-manciano-owi9ve.jpg",
+  "titolo": "Manciano",
+  "autore": "LigaDue",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:MancianoPanorama1.JPG",
+  "verificato": "2026-12-21"
  }
 }
