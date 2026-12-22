@@ -1,8 +1,8 @@
 {
  "https://www.terredipisa.it/events/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:42:10+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T11:35:09+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/%f0%9d%90%8d%f0%9d%90%a8%f0%9d%90%ad%f0%9d%90%ad%f0%9d%90%9e-%f0%9d%90%9d%f0%9d%90%a2-%f0%9d%90%a5%f0%9d%90%ae%f0%9d%90%a7%f0%9d%90%9a-%f0%9d%90%9d%f0%9d%90%a2-%f0%9d%90%ac%f0%9d%90%a8%f0%9d%90%a0/": {
   "email": "",
@@ -662,17 +662,22 @@
  },
  "https://www.terredipisa.it/events/apertura-invernale-dei-musei-di-santa-maria-a-monte/": {
   "email": "musei@comune.santamariaamonte.pi.it",
-  "fine": "2027-03-31",
-  "hash": "ea3c1c55cf751f0aceb7df0eb3bbd8933c76325d",
-  "inizio": "2026-12-18",
-  "lastmod": "2026-12-21T11:19:03+00:00",
-  "letta": "2026-12-21",
+  "fine": "2027-01-05",
+  "hash": "ea6bab2754483f41dc5640c6e9649c9a73279bd3",
+  "inizio": "2026-12-28",
+  "lastmod": "2026-12-22T11:35:09+00:00",
+  "letta": "2026-12-22",
   "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
-  "orario": "15:00–18:00",
-  "periodi": [],
+  "orario": "08:30–12:30",
+  "periodi": [
+   [
+    "2026-12-28",
+    "2027-01-05"
+   ]
+  ],
   "sito": "",
   "telefono": "0587 261650",
-  "titolo": "Aperture e visite guidate ai musei a Santa Maria a Monte",
+  "titolo": "Tutti i colori della chiocciola ai musei di Santa Maria a Monte",
   "v": 4,
   "verifica": false
  },
@@ -2762,18 +2767,18 @@
  },
  "https://www.terredipisa.it/events/categories/apertura-straordinaria/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:42:10+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T11:35:09+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/artigianato/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:41:29+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T11:22:02+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/benessere/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:25:03+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T08:11:16+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/cinema-spettacoli/": {
   "ko": true,
@@ -2792,23 +2797,23 @@
  },
  "https://www.terredipisa.it/events/categories/festival/": {
   "ko": true,
-  "lastmod": "2026-12-21T08:59:38+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T08:24:02+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/folklore/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:41:29+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T11:22:02+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/mostre/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:19:03+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T11:35:09+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/musica/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:36:17+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T08:24:02+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/notte-bianca/": {
   "ko": true,
@@ -2817,8 +2822,8 @@
  },
  "https://www.terredipisa.it/events/categories/pubblico/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:42:10+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T11:35:09+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/rassegne-festival-e-mostre-in-corso/": {
   "ko": true,
@@ -2827,13 +2832,13 @@
  },
  "https://www.terredipisa.it/events/categories/sagra-fiere-mercati/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:37:10+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T10:13:56+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/spettacoli/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:36:17+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T08:33:38+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/categories/sport/": {
   "ko": true,
@@ -2847,8 +2852,8 @@
  },
  "https://www.terredipisa.it/events/categories/visita-guidata/": {
   "ko": true,
-  "lastmod": "2026-12-21T11:42:10+00:00",
-  "letta": "2026-12-21"
+  "lastmod": "2026-12-22T11:35:09+00:00",
+  "letta": "2026-12-22"
  },
  "https://www.terredipisa.it/events/caveland-concorso-fotografico-vicopisano/": {
   "email": "info@speleofotocontest.com",
@@ -2957,17 +2962,17 @@
  },
  "https://www.terredipisa.it/events/cena-itinerante-buti/": {
   "email": "info@paliodibuti.eu",
-  "fine": "2027-01-23",
-  "hash": "a7efe10f935cb9f15ad2ac6a3acff0e500e2cfc2",
-  "inizio": "2027-01-23",
-  "lastmod": "2026-10-13T07:27:02+00:00",
-  "letta": "2026-12-03",
+  "fine": "2027-01-09",
+  "hash": "ea60d120b19e7cbd32cadb8e5b3cdb95cd1ee523",
+  "inizio": "2027-01-09",
+  "lastmod": "2026-12-22T10:13:56+00:00",
+  "letta": "2026-12-22",
   "luogo": "Piazza Garibaldi, Buti",
   "orario": "19:30–23:45",
   "periodi": [
    [
-    "2027-01-23",
-    "2027-01-23"
+    "2027-01-09",
+    "2027-01-09"
    ]
   ],
   "sito": "",
@@ -3341,12 +3346,12 @@
  "https://www.terredipisa.it/events/cimitero-ebraico-sinagoga-pisa/": {
   "email": "sinagoga.pisa@coopculture.it",
   "fine": "2027-03-31",
-  "hash": "c4064e773142640489b85a73d17dff8e23e51e02",
-  "inizio": "2026-12-18",
-  "lastmod": "2026-12-15T08:08:26+00:00",
-  "letta": "2026-12-16",
+  "hash": "447ab96e2b3ad2416fca954cb828173c5096b646",
+  "inizio": "2026-12-25",
+  "lastmod": "2026-12-22T08:27:33+00:00",
+  "letta": "2026-12-22",
   "luogo": "Cimitero Ebraico, Via Cammeo, Pisa",
-  "orario": "10:00–16:00",
+  "orario": "10:00–18:00",
   "periodi": [],
   "sito": "https://www.coopculture.it/it/poi/sinagoga-e-cimitero-ebraico-di-pisa/",
   "telefono": "06.39967138",
@@ -9698,22 +9703,22 @@
  },
  "https://www.terredipisa.it/events/inaugurazione-del-museo-di-storia-antica-di-bientina/": {
   "email": "",
-  "fine": "2026-11-20",
-  "hash": "c44fe4bce9ede58c931438b12c3cdef63f1a1d36",
-  "inizio": "2026-11-20",
-  "lastmod": "2026-11-16T09:33:07+00:00",
-  "letta": "2026-12-01",
+  "fine": "2026-12-28",
+  "hash": "898c1d86bf54cd05791a23cf86bd65919d3fcb8c",
+  "inizio": "2026-12-22",
+  "lastmod": "2026-12-22T08:38:19+00:00",
+  "letta": "2026-12-22",
   "luogo": "Museo di Storia Antica di Bientina, Piazzetta dell'Angiolo , Bientina",
-  "orario": "17:00–19:00",
+  "orario": "11:00–18:00",
   "periodi": [
    [
-    "2026-11-20",
-    "2026-11-20"
+    "2026-12-22",
+    "2026-12-28"
    ]
   ],
   "sito": "",
   "telefono": "",
-  "titolo": "Inaugurazione del Museo di Storia Antica di Bientina",
+  "titolo": "Attività e visite guidate al Museo di Storia Antica di Bientina",
   "v": 4,
   "verifica": false
  },
@@ -10392,10 +10397,10 @@
  "https://www.terredipisa.it/events/leggiamo-in-circolo-bibliolandia/": {
   "email": "museicivicisanminiato@coopculture.it",
   "fine": "2026-12-29",
-  "hash": "14e188265c635e6f15ff59efd759d756aeed10db",
+  "hash": "d3e8b1d1ca2233dd2a654e5c6e4dfd3335c6c34c",
   "inizio": "2026-12-22",
-  "lastmod": "2026-12-21T08:59:38+00:00",
-  "letta": "2026-12-21",
+  "lastmod": "2026-12-22T08:24:02+00:00",
+  "letta": "2026-12-22",
   "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
   "orario": "10:00–18:00",
   "periodi": [
@@ -10406,7 +10411,7 @@
   ],
   "sito": "",
   "telefono": "345.3038991",
-  "titolo": "Dicembre ai Musei Civici di San Miniato",
+  "titolo": "Dicembre ai Musei Civici (e non) di San Miniato",
   "v": 4,
   "verifica": false
  },
@@ -11183,15 +11188,15 @@
  "https://www.terredipisa.it/events/mercatino-collezionismo-vicopisano/": {
   "email": "",
   "fine": "2027-01-10",
-  "hash": "84f35a1279587bda3b478d12aab38328d385dade",
-  "inizio": "2027-01-10",
-  "lastmod": "2026-12-21T09:39:25+00:00",
-  "letta": "2026-12-21",
+  "hash": "46c90e2a76126a13e6c63839da8c9c12db549099",
+  "inizio": "2026-12-27",
+  "lastmod": "2026-12-22T08:42:37+00:00",
+  "letta": "2026-12-22",
   "luogo": "Centro storico Vicopisano, centro, piazze e luoghi limitrofi, Vicopisano",
   "orario": "09:00–17:00",
   "periodi": [
    [
-    "2027-01-10",
+    "2026-12-27",
     "2027-01-10"
    ]
   ],
@@ -11199,7 +11204,7 @@
   "telefono": "351 3224828",
   "titolo": "Mercatino del collezionismo, antiquariato e hobbismo | Vicopisano e Lugnano",
   "v": 4,
-  "verifica": false
+  "verifica": true
  },
  "https://www.terredipisa.it/events/mercatino-del-forte-nelle-terre-di-pisa/": {
   "email": "",
@@ -14410,19 +14415,40 @@
   "v": 4,
   "verifica": false
  },
- "https://www.terredipisa.it/events/natale-casale-marittimo/": {
+ "https://www.terredipisa.it/events/natale-al-circo-bottoni-eliopoli-calambrone/": {
   "email": "",
-  "fine": "2026-12-08",
-  "hash": "9f12cc3ac400d5049f22a96a27262e19713ad33b",
-  "inizio": "2026-12-08",
-  "lastmod": "2026-12-14T10:06:00+00:00",
-  "letta": "2026-12-14",
-  "luogo": "Montescudaio, centro storico, Montescudaio",
-  "orario": "10:00–20:00",
+  "fine": "2027-01-10",
+  "hash": "8973aa2c7c54fc30d97422c0fb1b086819f0e5dd",
+  "inizio": "2026-12-24",
+  "lastmod": "2026-12-22T07:59:18+00:00",
+  "letta": "2026-12-22",
+  "luogo": "Piazza Antonio Madonna, Calambrone",
+  "orario": "11:00–22:00",
   "periodi": [
    [
-    "2026-12-08",
-    "2026-12-08"
+    "2026-12-18",
+    "2027-01-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale al Circo Bottoni – Eliopoli, Calambrone",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-casale-marittimo/": {
+  "email": "",
+  "fine": "2026-12-28",
+  "hash": "6ffa821327a4d947753f51bb492f6b59f8af20cf",
+  "inizio": "2026-12-28",
+  "lastmod": "2026-12-22T08:48:50+00:00",
+  "letta": "2026-12-22",
+  "luogo": "Montescudaio, centro storico, Montescudaio",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-12-28",
+    "2026-12-28"
    ]
   ],
   "sito": "",
@@ -14434,10 +14460,10 @@
  "https://www.terredipisa.it/events/natale-dolce-e-salato-a-casciana-terme-e-lari/": {
   "email": "",
   "fine": "2027-01-06",
-  "hash": "a13ce0e2191185a0fafa8f47820559267bfbdb1b",
+  "hash": "3120ba43cfc89ff81f03bfd85683915f7f4faf77",
   "inizio": "2026-12-05",
-  "lastmod": "2026-12-01T16:30:48+00:00",
-  "letta": "2026-12-11",
+  "lastmod": "2026-12-22T08:11:16+00:00",
+  "letta": "2026-12-22",
   "luogo": "Centro storico Lari, centro, piazze e luoghi limitrofi, Lari",
   "orario": "",
   "periodi": [
@@ -14576,10 +14602,10 @@
  "https://www.terredipisa.it/events/natale-pontedera/": {
   "email": "",
   "fine": "2027-01-10",
-  "hash": "dae2fceabad9fef31e63bf8a2487605fd6187e2c",
+  "hash": "949f71166c11a8875d45fcbb293120ee3658129e",
   "inizio": "2026-12-12",
-  "lastmod": "2026-12-14T11:17:12+00:00",
-  "letta": "2026-12-14",
+  "lastmod": "2026-12-22T08:33:38+00:00",
+  "letta": "2026-12-22",
   "luogo": "centro Pontedera, Corso Matteotti, Pontedera",
   "orario": "",
   "periodi": [
@@ -14594,6 +14620,22 @@
    [
     "2026-12-19",
     "2026-12-20"
+   ],
+   [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   [
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   [
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   [
+    "2027-01-16",
+    "2027-01-17"
    ]
   ],
   "sito": "",
@@ -14671,22 +14713,22 @@
  },
  "https://www.terredipisa.it/events/nativity-tuscany-a-san-miniato/": {
   "email": "",
-  "fine": "2026-01-18",
-  "hash": "f920dba86bca694c9d68db45eaed152438eaa20f",
-  "inizio": "2026-01-17",
-  "lastmod": "2026-01-13T15:47:57+00:00",
-  "letta": "2026-12-08",
+  "fine": "2026-12-24",
+  "hash": "a413f564a353a1da2a5997443598c0064ba52365",
+  "inizio": "2026-12-24",
+  "lastmod": "2026-12-22T08:19:40+00:00",
+  "letta": "2026-12-22",
   "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
-  "orario": "10:00–19:00",
+  "orario": "15:30–18:30",
   "periodi": [
    [
-    "2026-01-17",
-    "2026-01-18"
+    "2026-12-24",
+    "2026-12-24"
    ]
   ],
   "sito": "",
   "telefono": "0571.42745",
-  "titolo": "Nativity Tuscany: il presepe toscano a San Miniato",
+  "titolo": "Presepe in Arte a San Miniato",
   "v": 4,
   "verifica": false
  },
@@ -15448,17 +15490,17 @@
  },
  "https://www.terredipisa.it/events/palio-delle-contrade-buti/": {
   "email": "info@visitvaldera.eu",
-  "fine": "2027-01-24",
-  "hash": "e14772da6725b72fde76209e1e08aaf2bc279394",
-  "inizio": "2027-01-24",
-  "lastmod": "2026-10-13T07:25:18+00:00",
-  "letta": "2026-12-03",
+  "fine": "2027-01-17",
+  "hash": "2be43dd0fd1442d6f8cbc04392bc5bf4d059408c",
+  "inizio": "2027-01-17",
+  "lastmod": "2026-12-22T10:14:43+00:00",
+  "letta": "2026-12-22",
   "luogo": "centro storico Buti, Piazza Garibaldi, Buti",
-  "orario": "14:30–17:30",
+  "orario": "",
   "periodi": [
    [
-    "2027-01-24",
-    "2027-01-24"
+    "2027-01-17",
+    "2027-01-17"
    ]
   ],
   "sito": "",
@@ -16886,6 +16928,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Presepe meccanico di Osvaldo Coli a San Martino ad Ulmiano",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/presepe-nel-duomo-di-pisa/": {
+  "email": "",
+  "fine": "2027-01-10",
+  "hash": "27ab6082027b4b87f205def85338917a6cb433e2",
+  "inizio": "2026-12-22",
+  "lastmod": "2026-12-22T11:22:02+00:00",
+  "letta": "2026-12-22",
+  "luogo": "Piazza dei Miracoli, Pisa",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2026-12-22",
+    "2027-01-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Presepe e celebrazioni liturgiche nel Duomo di Pisa",
   "v": 4,
   "verifica": true
  },
@@ -18999,23 +19062,23 @@
   "verifica": false
  },
  "https://www.terredipisa.it/events/san-valentino-ai-musei-di-volterra/": {
-  "email": "info@volterratur.it",
-  "fine": "2026-02-14",
-  "hash": "0ea05ff1bc2fb4b44f65746d0098e97b7e7d9183",
-  "inizio": "2026-02-14",
-  "lastmod": "2026-02-10T09:15:11+00:00",
-  "letta": "2026-12-08",
+  "email": "prenotazionemusei@comune.volterra.pi.it",
+  "fine": "2027-01-06",
+  "hash": "a76b6cdcf6e868ec1a50e7b52d510c14f9e82fc8",
+  "inizio": "2026-12-26",
+  "lastmod": "2026-12-22T11:29:48+00:00",
+  "letta": "2026-12-22",
   "luogo": "centro storico Volterra, centro storico, Volterra",
-  "orario": "10:00–18:30",
+  "orario": "12:00–17:00",
   "periodi": [
    [
-    "2026-02-14",
-    "2026-02-14"
+    "2026-12-26",
+    "2027-01-06"
    ]
   ],
   "sito": "",
-  "telefono": "0588.86099",
-  "titolo": "San Valentino ai Musei e alle aree archeologiche di Volterra",
+  "telefono": "0588 87580",
+  "titolo": "Natale ai Musei e alle aree archeologiche di Volterra",
   "v": 4,
   "verifica": false
  },
