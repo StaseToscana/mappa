@@ -863,5 +863,30 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:MancianoPanorama1.JPG",
   "verificato": "2026-12-21"
+ },
+ "abbadia san salvatore": {
+  "comune": "Abbadia San Salvatore",
+  "assente": true,
+  "verificato": "2026-12-22"
+ },
+ "castelfranco piandisco": {
+  "comune": "Castelfranco Piandiscò",
+  "file": "paese-castelfranco-piandisco-1ruuxo.jpg",
+  "titolo": "Castelfranco Piandiscò",
+  "autore": "Sailko",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castelfranco_di_sopra%2C_porta_campana%2C_o_torre_di_arnolfo_02.JPG",
+  "verificato": "2026-12-22"
+ },
+ "villa collemandina": {
+  "comune": "Villa Collemandina",
+  "file": "paese-villa-collemandina-9gkc4.jpg",
+  "titolo": "Villa Collemandina",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:VillaCollemandinaPanorama2.jpg",
+  "verificato": "2026-12-22"
  }
 }
