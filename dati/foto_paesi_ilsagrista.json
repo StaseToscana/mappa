@@ -888,5 +888,20 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:VillaCollemandinaPanorama2.jpg",
   "verificato": "2026-12-22"
+ },
+ "figline e incisa valdarno": {
+  "comune": "Figline e Incisa Valdarno",
+  "file": "paese-figline-e-incisa-valdarno-agjn8v.jpg",
+  "titolo": "Figline e Incisa Valdarno",
+  "autore": "LigaDue",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:FiglineValdarnoMura1.JPG",
+  "verificato": "2026-12-23"
+ },
+ "collesalvetti": {
+  "comune": "Collesalvetti",
+  "assente": true,
+  "verificato": "2026-12-23"
  }
 }
