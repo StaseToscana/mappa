@@ -393,5 +393,35 @@
   "luogo": "Mura di Pisa, Piazza dei Miracoli",
   "assente": true,
   "verificato": "2026-12-11"
+ },
+ "museo storia naturale via roma|calci": {
+  "luogo": "Museo Storia Naturale, Via Roma",
+  "file": "museo-storia-naturale-via-roma-9w2ufb.jpg",
+  "titolo": "Museo di storia naturale dell'Università di Pisa",
+  "autore": "Stefano Puzzuoli",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Veduta_del_Museo_di_Storia_Naturale_dell'Universit%C3%A0_di_Pisa_dal_cortile_d'onore.jpg",
+  "verificato": "2026-12-24"
+ },
+ "museo civico via guicciardini 55|montopoli in val d arno": {
+  "luogo": "Museo Civico, Via Guicciardini, 55",
+  "file": "museo-civico-via-guicciardini-55-ya1aoa.jpg",
+  "titolo": "Museo civico di palazzo Guicciardini",
+  "autore": "Mongolo1984",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Ingresso_museo_civico_palazzo_Guicciardini%2C_Montopoli_in_Val_d'Arno.jpg",
+  "verificato": "2026-12-24"
+ },
+ "marina di pisa piazza sardegna marina di pisa|pisa": {
+  "luogo": "Marina di Pisa, Piazza Sardegna, Marina di Pisa",
+  "assente": true,
+  "verificato": "2026-12-24"
+ },
+ "hotel galilei via darsena 1|pisa": {
+  "luogo": "Hotel Galilei, Via darsena, 1",
+  "assente": true,
+  "verificato": "2026-12-24"
  }
 }

@@ -198,6 +198,10 @@
  "Domus Mazziniana, Via D'azeglio, Pisa": null,
  "Ex Manicomio di Volterra, Borgo San Lazzaro, Volterra": null,
  "Galleria dei Giganti, Via cavour, Peccioli": null,
+ "Hotel Galilei, Via darsena, Pisa": [
+  43.7019411,
+  10.3865928
+ ],
  "La Gualda Vecchia, Via castagnetana, Monteverdi Marittimo": null,
  "Largo Cocco Griffi, Pisa": [
   43.7237622,
@@ -210,6 +214,10 @@
  "MARTI, Piazza Fantozzi, Montopoli in Val d'Arno": [
   43.6493332,
   10.7441267
+ ],
+ "Marina di Pisa, Piazza Sardegna, Pisa": [
+  43.6633053,
+  10.2784686
  ],
  "Molina di Quosa, San Giuliano Terme": [
   43.7951371,
@@ -225,6 +233,10 @@
   10.3929138
  ],
  "Musei Villa Baciocchi, Via del Castello, Capannoli": null,
+ "Museo Civico, Via Guicciardini, Montopoli in Val d'Arno": [
+  43.6692268,
+  10.7607597
+ ],
  "Museo Kienerk, Piazza Trento e Trieste, Fauglia": null,
  "Museo Nazionale San Matteo, Piazza San Matteo in Soarta, Pisa": [
   43.7147201,
@@ -235,6 +247,10 @@
   10.3969905
  ],
  "Museo Piaggio, Via Rinaldo Piaggio, Pontedera": null,
+ "Museo Storia Naturale, Via Roma, Calci": [
+  43.7221587,
+  10.5227771
+ ],
  "Museo degli Strumenti di Fisica-Ludoteca Scientifica, Largo Padre Renzo Spadoni, Pisa": null,
  "Museo degli Strumenti per il Calcolo, Largo Padre Renzo Spadoni, Pisa": null,
  "Museo della Ceramica Coccapani, Via Aurelio Saffi, Calcinaia": [
@@ -340,6 +356,7 @@
   10.6308287
  ],
  "Pontasserchio, Parco della pace Terzani, San Giuliano Terme": null,
+ "Ponte a Egola, Piazza Guido Rossa, San Miniato": null,
  "Pontedera": [
   43.6634536,
   10.6354851
@@ -380,6 +397,7 @@
  "Stazione Leopolda, Piazza Guerrazzi, Pisa": null,
  "Teatro Comunale di Fauglia, Piazza Trento e Trieste, Fauglia": null,
  "Teatro Comunale di Lari, Via Dante, Casciana Terme Lari": null,
+ "Teatro Comunale di Terricciola, Via Pozzuolo, Terricciola": null,
  "Teatro Era, Via Indipendenza, Pontedera": [
   43.6645325,
   10.6482048
