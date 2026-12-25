@@ -20,6 +20,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/11-lune-inverno-2/": {
+  "email": "info@fondarte.peccioli.net",
+  "fine": "2027-01-06",
+  "hash": "4ddaa148fe12ec196754fdedb96263fff83e5c8a",
+  "inizio": "2026-12-26",
+  "lastmod": "2026-12-18T08:16:02+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Peccioli, centro storico, Peccioli",
+  "orario": "15:00–19:00",
+  "periodi": [
+   [
+    "2026-12-26",
+    "2027-01-06"
+   ]
+  ],
+  "sito": "http://www.fondarte.peccioli.net",
+  "telefono": "0587.672158",
+  "titolo": "Undici Lune d’Inverno a Peccioli",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/alla-scoperta-della-pisa-islamica-e-orientale/": {
+  "email": "fanny.weitel@yahoo.fr",
+  "fine": "2026-12-04",
+  "hash": "60555c6d9ff85093fe5c2879d53b4afada10669c",
+  "inizio": "2026-12-04",
+  "lastmod": "2026-12-04T09:15:02+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "16:00–18:00",
+  "periodi": [
+   [
+    "2026-12-04",
+    "2026-12-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Alla scoperta della Pisa islamica e orientale",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/apertura-invernale-dei-musei-di-santa-maria-a-monte/": {
   "email": "musei@comune.santamariaamonte.pi.it",
   "fine": "2027-01-05",
@@ -86,6 +128,132 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/aperture-gratuite-al-castello-di-buti/": {
+  "email": "",
+  "fine": "2026-12-20",
+  "hash": "5fea9a47388a0f5dae67ea3b518f9dfeac2aa891",
+  "inizio": "2026-12-20",
+  "lastmod": "2026-12-04T10:49:45+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Castel Tonini, Via Marianini, 37, Buti",
+  "orario": "15:30–17:30",
+  "periodi": [
+   [
+    "2026-12-20",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Aperture ed eventi al Castello di Buti",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/archi-lab-visita-guidata-allarchivio-storico-di-vicopisano/": {
+  "email": "",
+  "fine": "2026-11-28",
+  "hash": "3d237c97ba104548b5b3103fd00d92c427520fbf",
+  "inizio": "2026-11-28",
+  "lastmod": "2026-11-24T09:39:34+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Palazzo Pretorio Vicopisano, Via del Pretorio, Vicopisano",
+  "orario": "10:00–12:00",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-11-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "ARchi-Lab: visita guidata all’Archivio Storico di Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/aria-di-natale-castelfranco-di-sotto/": {
+  "email": "",
+  "fine": "2026-12-20",
+  "hash": "6f2c65e78063da786b97f0112c4a2d4fc25a061a",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-18T08:19:46+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Castelfranco di Sotto, Corso Remo Bertoncini, Castelfranco di Sotto",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Castelfranco di Sotto",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/arte-vinile-mostra-a-san-miniato/": {
+  "email": "",
+  "fine": "2026-11-29",
+  "hash": "ca6022614fb8f19b2172d00431e3bd4e45b2a6d3",
+  "inizio": "2026-11-28",
+  "lastmod": "2026-11-24T10:44:04+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Officina Culturale San Miniato, Via Augusto Conti, 48, San Miniato",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Arte Vinile” a San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/attivita-nella-riserva-naturale-lipu-di-santa-luce/": {
+  "email": "riserva.santaluce@lipu.it",
+  "fine": "2026-11-29",
+  "hash": "fa05488b91c98faca60b87d2d41763640fc226a7",
+  "inizio": "2026-11-29",
+  "lastmod": "2026-11-24T11:01:01+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Riserva naturale Santa Luce, Via Rosignanina, Santa Luce",
+  "orario": "10:15–13:00",
+  "periodi": [
+   [
+    "2026-11-29",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visite guidate nella Riserva Naturale “Lago Santa Luce”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/autunno-al-teatro-della-valgraziosa-calci/": {
+  "email": "",
+  "fine": "2026-12-13",
+  "hash": "6c791f209f5d493a9f8f09900aa63fca181a987e",
+  "inizio": "2026-12-11",
+  "lastmod": "2026-12-04T09:33:44+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Calci, Piazza Garibaldi, Calci",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-11",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 959311",
+  "titolo": "“Tra parole, storie e teatro” a Calci",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/bansky-e-la-street-art-agli-arsenali-repubblicani-di-pisa/": {
   "email": "",
   "fine": "2027-05-16",
@@ -99,6 +267,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "“Banksy e la street art” agli Arsenali Repubblicani di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/befana-a-ripafratta/": {
+  "email": "",
+  "fine": "2027-01-05",
+  "hash": "9fef81df59ce1ab433382e28f6f2d8963847f5f8",
+  "inizio": "2027-01-05",
+  "lastmod": "2026-12-09T16:34:02+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Villa Danielli Stefanini, Via Statale Abetone, 344, Ripafratta",
+  "orario": "17:00–19:00",
+  "periodi": [
+   [
+    "2027-01-05",
+    "2027-01-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Arriva la Befana a Ripafratta",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/bicentenario-di-pinocchio-a-pontedera/": {
+  "email": "cultura@comune.pontedera.pi.it",
+  "fine": "2026-11-28",
+  "hash": "cbf75c9beaf3dfb693226a59a5d08c51650a5b0a",
+  "inizio": "2026-11-28",
+  "lastmod": "2026-11-24T10:50:14+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Biblioteca Comunale, Viale Rinaldo Piaggio, 9/F, Pontedera",
+  "orario": "16:30–21:00",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-11-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Bicentenario di Pinocchio a Pontedera",
   "v": 4,
   "verifica": false
  },
@@ -123,6 +333,134 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/cantine-aperte-a-san-martino/": {
+  "email": "segreteria@movimentoturismovino.it",
+  "fine": "2026-11-15",
+  "hash": "6b9b622a9f2a5a021be0b4f94540214c28343603",
+  "inizio": "2026-11-07",
+  "lastmod": "2026-11-17T11:44:48+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Terricciola, centro, piazze e luoghi limitrofi, Terricciola",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-11-07",
+    "2026-11-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "391.1723369",
+  "titolo": "Cantine aperte a San Martino | Terre di Pisa",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/carnevale-dei-bambini-orentano/": {
+  "email": "info@carnevaleorentano.net",
+  "fine": "2027-02-14",
+  "hash": "bbda3b825b88d0567511997027c9ae2ae26dcdb3",
+  "inizio": "2027-01-24",
+  "lastmod": "2026-11-30T10:01:11+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Orentano, Orentano",
+  "orario": "14:30–20:00",
+  "periodi": [
+   [
+    "2027-01-24",
+    "2027-01-24"
+   ],
+   [
+    "2027-01-31",
+    "2027-01-31"
+   ],
+   [
+    "2027-02-07",
+    "2027-02-07"
+   ],
+   [
+    "2027-02-09",
+    "2027-02-09"
+   ],
+   [
+    "2027-02-14",
+    "2027-02-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Carnevale dei Bambini di Orentano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/carnevale-sanromanese-montopoli-in-val-darno/": {
+  "email": "carnevalesanromanese@alice.it",
+  "fine": "2027-02-07",
+  "hash": "b3666c6cc622cdcdf42789a23e3f1d45177770d0",
+  "inizio": "2027-01-24",
+  "lastmod": "2026-11-25T15:08:49+00:00",
+  "letta": "2026-12-25",
+  "luogo": "San Romano, Via Tosco Romagnola, San Romano",
+  "orario": "15:00–18:00",
+  "periodi": [
+   [
+    "2027-01-24",
+    "2027-01-24"
+   ],
+   [
+    "2027-01-31",
+    "2027-01-31"
+   ],
+   [
+    "2027-02-07",
+    "2027-02-07"
+   ],
+   [
+    "2027-02-14",
+    "2027-02-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Carnevale Sanromanese",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/carnevale-santacrocese-santa-croce-sullarno/": {
+  "email": "carnevaledautore@gmail.com",
+  "fine": "2027-02-21",
+  "hash": "bcbd861c8b9bb765eb7b6495bc18c8d0b596f61b",
+  "inizio": "2027-02-07",
+  "lastmod": "2026-12-01T07:38:48+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico santa Croce sull’Arno, Piazza Garibaldi, Santa Croce sull'Arno",
+  "orario": "",
+  "periodi": [
+   [
+    "2027-02-07",
+    "2027-02-07"
+   ],
+   [
+    "2027-02-09",
+    "2027-02-09"
+   ],
+   [
+    "2027-02-14",
+    "2027-02-14"
+   ],
+   [
+    "2027-02-21",
+    "2027-02-21"
+   ],
+   [
+    "2027-02-28",
+    "2027-02-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "358448526",
+  "titolo": "Carnevale d’Autore | Santa Croce sull’Arno",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/categories/apertura-straordinaria/": {
   "ko": true,
   "lastmod": "2026-12-24T11:45:02+00:00",
@@ -137,6 +475,11 @@
   "ko": true,
   "lastmod": "2026-12-24T11:03:00+00:00",
   "letta": "2026-12-24"
+ },
+ "https://www.terredipisa.it/events/categories/cinema-spettacoli/": {
+  "ko": true,
+  "lastmod": "2026-12-18T08:16:02+00:00",
+  "letta": "2026-12-25"
  },
  "https://www.terredipisa.it/events/categories/convegni-e-congressi/": {
   "ko": true,
@@ -308,6 +651,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/collezione-pepi-visite-in-villa-crespina/": {
+  "email": "casamuseocarlopepi@gmail.com",
+  "fine": "2026-11-28",
+  "hash": "2812450af167f2fbe361667efdf12ae983440a5c",
+  "inizio": "2026-11-28",
+  "lastmod": "2026-11-24T11:03:20+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Comune di Crespina Lorenzana, Piazza Cesare Battisti, Crespina",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-11-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "334.9700806",
+  "titolo": "Visite guidate alla Casa Museo Carlo Pepi | Crespina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/collezioni-egitto-musei-di-ateneo-pisa/": {
+  "email": "info.collezioni-egittologiche@sma.unipi.it",
+  "fine": "2026-12-19",
+  "hash": "5ad9b702fc1247a493b39d8e31723f4c3bf67660",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-04T12:43:27+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Collezioni Egittologiche, Via San Frediano, 12, Pisa",
+  "orario": "15:30–17:00",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-19"
+   ]
+  ],
+  "sito": "http://www.egitto.sma.unipi.it/",
+  "telefono": "050.598647",
+  "titolo": "Visite guidate alle Collezioni Egittologiche | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/concerti-della-normale/": {
   "email": "concerti@sns.it",
   "fine": "2027-06-06",
@@ -321,6 +706,69 @@
   "sito": "",
   "telefono": "050.941188",
   "titolo": "I Concerti della Normale | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/concerto-di-capodanno-pisa-teatro-verdi/": {
+  "email": "",
+  "fine": "2027-01-01",
+  "hash": "cd9d78a1f8d299a0d060317f1b00e365f49b822f",
+  "inizio": "2027-01-01",
+  "lastmod": "2026-12-14T09:51:59+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Verdi, Via Palestro, 40, Pisa",
+  "orario": "18:00–20:00",
+  "periodi": [
+   [
+    "2027-01-01",
+    "2027-01-01"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Concerto di Capodanno al Teatro Verdi di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/concerto-di-natale-a-peccioli/": {
+  "email": "info@fondarte.peccioli.net",
+  "fine": "2026-11-30",
+  "hash": "5b9e54752774b0342b42d740013665107a07bc00",
+  "inizio": "2026-11-30",
+  "lastmod": "2026-11-24T07:39:29+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Galleria dei Giganti, Via cavour, 3, Peccioli",
+  "orario": "21:00–22:30",
+  "periodi": [
+   [
+    "2026-11-30",
+    "2026-11-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 672158",
+  "titolo": "Concerti alla Galleria dei Giganti di Peccioli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/concerto-di-natale-pisa-2/": {
+  "email": "",
+  "fine": "2026-12-18",
+  "hash": "793555374fe993b99c989d88a708f46465908f71",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-14T10:37:13+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza Duomo, Pisa",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-12-18",
+    "2026-12-18"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Concerto di Natale in Cattedrale | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -361,6 +809,127 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/driin-days-arte-e-liberta-a-pisa-il-19-e-20-dicembre-il-circo-contemporaneo-anima-la-stazione-leopolda/": {
+  "email": "",
+  "fine": "2026-12-20",
+  "hash": "776a3ba6c6562705d0941792299e819cbcceff27",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-10T12:29:56+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "14:30–19:00",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Driin Days – Arte e Libertà a Pisa: il 19 e 20 dicembre il circo contemporaneo anima la Stazione Leopolda",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/eco-eva-festival-san-miniato/": {
+  "email": "",
+  "fine": "2026-11-25",
+  "hash": "9dddcea5ff4d0cec59382b981e284591c701b11a",
+  "inizio": "2026-11-25",
+  "lastmod": "2026-11-19T13:10:54+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "17:30–21:30",
+  "periodi": [
+   [
+    "2026-11-25",
+    "2026-11-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Degustando l’arte | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/escape-giants-caccia-al-tesoro-nel-triangolo-verde-di-legoli/": {
+  "email": "prenotazioni@belvedere.peccioli.net",
+  "fine": "2027-12-19",
+  "hash": "af8defa2088847705a315e9f31ae409ccfded9a8",
+  "inizio": "2027-01-17",
+  "lastmod": "2026-12-24T11:49:17+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Legoli, centro storico, Legoli",
+  "orario": "10:30–17:00",
+  "periodi": [],
+  "sito": "",
+  "telefono": "0587 672073",
+  "titolo": "Caccia al Tesoro tra i Giganti nel Triangolo Verde di Legoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/escursioni-bientina-cerbaie-sibolla/": {
+  "email": "",
+  "fine": "2026-11-28",
+  "hash": "3aa9ccfc7949a9110282377851676bb623065817",
+  "inizio": "2026-11-28",
+  "lastmod": "2026-11-24T07:49:40+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Padule di Bientina, Bosco Tanali, Bientina",
+  "orario": "09:00–12:30",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-11-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "331 3395036",
+  "titolo": "Escursioni nelle Aree Protette Cerbaie e Bientina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/escursioni-guidate-gratuite-a-piedi-o-in-bici-tra-crespina-e-lorenzana/": {
+  "email": "odeporicaets@gmail.com",
+  "fine": "2026-12-12",
+  "hash": "2899d3bc2a3c32b1b7d31ecbdcf0d3685047b64b",
+  "inizio": "2026-11-21",
+  "lastmod": "2026-11-24T10:42:07+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza del Comune, Crespina",
+  "orario": "09:00–13:00",
+  "periodi": [
+   [
+    "2026-11-21",
+    "2026-12-12"
+   ]
+  ],
+  "sito": "https://odeporica.wordpress.com/",
+  "telefono": "",
+  "titolo": "Passeggiate e non solo tra Crespina e Lorenzana: edizione autunno-inverno",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/eventi-a-casa-concia-san-miniato/": {
+  "email": "info@pellealvegetale.it",
+  "fine": "2026-12-12",
+  "hash": "283b48ee110ff2f8f5b0544cfac7b4b9d6849aa7",
+  "inizio": "2026-12-04",
+  "lastmod": "2026-12-04T11:24:25+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Casaconcia, Via 1° Maggio 82-84, Ponte a Egola",
+  "orario": "10:00–18:30",
+  "periodi": [
+   [
+    "2026-12-04",
+    "2026-12-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571485158",
+  "titolo": "Mostre allo spazio espositivo Casa Concia | Ponte a Egola",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/eventi-teatro-marchionneschi-guardistallo/": {
   "email": "teatromarchionneschi@hotmail.com",
   "fine": "2026-12-31",
@@ -379,6 +948,48 @@
   "sito": "",
   "telefono": "324 9587563",
   "titolo": "Capodanno al Teatro Marchionneschi di Guardistallo",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-dellamaretto-santacrocese-santa-croce-sullarno/": {
+  "email": "",
+  "fine": "2026-12-08",
+  "hash": "afe72f54d2dbaa2618b93a9446a230a05020e583",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-12-02T07:42:29+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico santa Croce sull’Arno, Piazza Garibaldi, Santa Croce sull'Arno",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa dell’amaretto santacrocese | Santa Croce sull’Arno",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-dellolio-di-oliva-calci/": {
+  "email": "",
+  "fine": "2026-11-29",
+  "hash": "5ed2e58aac27f69dd90e1703ddb83f3c4605559b",
+  "inizio": "2026-11-29",
+  "lastmod": "2026-11-24T11:01:32+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Calci, Piazza Garibaldi, Calci",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-11-29",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa dell’Olio a Calci",
   "v": 4,
   "verifica": false
  },
@@ -402,6 +1013,153 @@
   "titolo": "Natale a Montopoli",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/festival-lettura-castelfranco-di-sotto/": {
+  "email": "biblioteca@comune.castelfranco.pi.it",
+  "fine": "2026-11-28",
+  "hash": "1af9b49ed6ecfd5fb1c5b102f49ede0dca8439b8",
+  "inizio": "2026-11-25",
+  "lastmod": "2026-11-25T14:10:14+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Biblioteca Comunale, Piazza XX Settembre, 7, Castelfranco di Sotto",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-11-25",
+    "2026-11-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571 487260",
+  "titolo": "“Castelibro, Festival della Lettura” | Castelfranco di Sotto",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festival-p-arte-da-noi/": {
+  "email": "info@officinepapage.it",
+  "fine": "2026-12-18",
+  "hash": "692c364ce57b92e8419a178f33de2bf71ee21210",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-15T08:13:11+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pomarance, centro, piazze e luoghi limitrofi, Pomarance",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-12-18",
+    "2026-12-18"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festival “P.Arte da Noi”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/fiera-di-san-severo-castelfranco-di-sotto/": {
+  "email": "",
+  "fine": "2026-11-18",
+  "hash": "99ee91ec1b3afcd1657ed93e7171c36ddd2a5938",
+  "inizio": "2026-11-18",
+  "lastmod": "2026-11-18T14:58:05+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Castelfranco di Sotto, Corso Remo Bertoncini, Castelfranco di Sotto",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-11-18",
+    "2026-11-18"
+   ]
+  ],
+  "sito": "https://www.comune.castelfranco.pi.it/home.html",
+  "telefono": "0571.487250",
+  "titolo": "Fiera di San Severo | Castelfranco di Sotto",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/gipsoteca-pisa/": {
+  "email": "",
+  "fine": "2026-12-16",
+  "hash": "cfbffd529bc525ad00e8534de453af6c4e3b62ec",
+  "inizio": "2026-12-16",
+  "lastmod": "2026-12-16T10:41:50+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Chiesa San Paolo all’Orto, Piazza San Paolo all'Orto, Pisa",
+  "orario": "19:00–21:00",
+  "periodi": [
+   [
+    "2026-12-16",
+    "2026-12-16"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visite guidate ed eventi alla Gipsoteca di Arte Antica e Antiquarium",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/gospel-in-certosa-calci/": {
+  "email": "",
+  "fine": "2026-12-13",
+  "hash": "931fb4b2afccd370c736173c021a059e4a473308",
+  "inizio": "2026-12-13",
+  "lastmod": "2026-11-23T12:54:43+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Certosa di Pisa, Via Roma, Calci",
+  "orario": "15:30–19:00",
+  "periodi": [
+   [
+    "2026-12-13",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale Gospel in Certosa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/gran-ballo-a-casa-quarantotti-pisa/": {
+  "email": "balloquarantotti@gmail.com",
+  "fine": "2026-11-29",
+  "hash": "7dd3208aa1dc695ad398edd4d367f7563ee724ce",
+  "inizio": "2026-11-29",
+  "lastmod": "2026-11-18T10:19:31+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Casa Quarantotti, Via Tavoleria, 11, Pisa",
+  "orario": "16:00–20:00",
+  "periodi": [
+   [
+    "2026-11-29",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Gran Ballo a Casa Quarantotti | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/il-futuro-ha-una-grande-memoria-dai-cray-ai-prossimi-supercomputer-per-lintelligenza-artificiale/": {
+  "email": "",
+  "fine": "2026-12-16",
+  "hash": "81493d487af227552cc2f24a927782f00d6c2d44",
+  "inizio": "2026-12-16",
+  "lastmod": "2026-12-10T10:51:13+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo degli Strumenti per il Calcolo, Largo Padre Renzo Spadoni, Pisa",
+  "orario": "17:00–19:00",
+  "periodi": [
+   [
+    "2026-12-16",
+    "2026-12-16"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Il futuro ha una grande memoria. Dai Cray ai prossimi supercomputer per l’intelligenza artificiale",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/il-natale-e-nellaria-a-castelnuovo-val-di-cecina/": {
   "email": "utc@comune.castelnuovo.pi.it",
@@ -466,6 +1224,69 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/incontri-con-la-scienza-al-museo-piaggio-pontedera/": {
+  "email": "",
+  "fine": "2027-01-19",
+  "hash": "d6ae905c8a5603e7282dd66a5f39fbfa352f127f",
+  "inizio": "2027-01-19",
+  "lastmod": "2026-12-04T10:26:45+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Era, Via Indipendenza, Pontedera",
+  "orario": "21:15–22:45",
+  "periodi": [
+   [
+    "2027-01-19",
+    "2027-01-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Eco Incontri | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/la-fabbrica-di-babbo-natale-agli-arsenali-repubblicani-di-pisa/": {
+  "email": "",
+  "fine": "2026-12-13",
+  "hash": "5985fc093845ca1ba41f651f5c385f25e603184a",
+  "inizio": "2026-12-04",
+  "lastmod": "2026-12-02T09:06:42+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Arsenali Repubblicani, Via Bonanno, Pisa",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "La Fabbrica di Babbo Natale | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/la-nunziatina-pisa/": {
+  "email": "info@lanunziatina.com",
+  "fine": "2026-11-21",
+  "hash": "c35593f5276881ee50f10ebe9742b1aa442299c6",
+  "inizio": "2026-11-18",
+  "lastmod": "2026-11-19T13:14:29+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Scuola Superiore Sant’Anna, Piazza Martiri della Libertà , Pisa",
+  "orario": "15:30–20:00",
+  "periodi": [
+   [
+    "2026-11-18",
+    "2026-11-21"
+   ]
+  ],
+  "sito": "https://lanunziatina.com/",
+  "telefono": "347 4827878",
+  "titolo": "“Universo Corto”, Festival internazionale del cortometraggio",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/leggiamo-in-circolo-bibliolandia/": {
   "email": "museicivicisanminiato@coopculture.it",
   "fine": "2027-01-01",
@@ -487,6 +1308,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/leonardo-fibonacci-pisa/": {
+  "email": "fibonacci.pisa2026@gmail.com",
+  "fine": "2026-11-27",
+  "hash": "5a7ae1205bd00a15a0083381c44f0232e4cdcaf3",
+  "inizio": "2026-11-25",
+  "lastmod": "2026-11-25T14:09:09+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-11-25",
+    "2026-11-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "+39 050 550100",
+  "titolo": "Pisa | Le Giornate di Leonardo Fibonacci",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/libri-in-liberta-dentro-le-storie-a-cascina/": {
   "email": "",
   "fine": "2027-06-03",
@@ -500,6 +1342,69 @@
   "sito": "",
   "telefono": "",
   "titolo": "“Libri in libertà – Dentro le storie” a Cascina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/libri-per-te-peccioli/": {
+  "email": "",
+  "fine": "2026-12-06",
+  "hash": "f8e7bf128b249ccca01e7091bdd67d0cbf5aa8a5",
+  "inizio": "2026-12-04",
+  "lastmod": "2026-11-30T10:14:40+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Palazzo Senza Tempo, Via Carraia, 13, Peccioli",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-04",
+    "2026-12-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.672158",
+  "titolo": "A Natale libri per te | Peccioli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mad-scientist-attivita-per-famiglie/": {
+  "email": "",
+  "fine": "2026-12-18",
+  "hash": "f38314245e0865a43371616ced573269132c1919",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-10T09:35:55+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo degli Strumenti di Fisica-Ludoteca Scientifica, Largo Padre Renzo Spadoni, Pisa",
+  "orario": "16:30–19:15",
+  "periodi": [
+   [
+    "2026-12-18",
+    "2026-12-18"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mad Scientist | Attività per famiglie al Museo degli strumenti di Fisica",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/maratona-pisa/": {
+  "email": "segreteria@maratonadipisa.com",
+  "fine": "2026-12-20",
+  "hash": "4c72220c3e2abfe7c9b667efda9eee9a367bc2b9",
+  "inizio": "2026-12-20",
+  "lastmod": "2026-12-02T11:18:45+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Largo Cocco Griffi, Pisa",
+  "orario": "08:00–14:00",
+  "periodi": [
+   [
+    "2026-12-20",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "https://www.cetilarmaratonadipisa.com/",
+  "telefono": "",
+  "titolo": "Maratona di Pisa",
   "v": 4,
   "verifica": false
  },
@@ -521,6 +1426,111 @@
   "sito": "",
   "telefono": "345.5057128",
   "titolo": "Marti in Fiera | Montopoli in Val d’Arno",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/masaccio-al-san-matteo-convegno-internazionale/": {
+  "email": "",
+  "fine": "2026-12-11",
+  "hash": "ecd62971b14d36f345c085a0c1ba24b5aa11aabf",
+  "inizio": "2026-12-10",
+  "lastmod": "2026-12-10T12:20:27+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "10:30–13:00",
+  "periodi": [
+   [
+    "2026-12-10",
+    "2026-12-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Masaccio, al San Matteo convegno internazionale",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mattinate-fai-invernali/": {
+  "email": "prenotazioni.pisa@delegazionefai.fondoambiente.it",
+  "fine": "2026-11-25",
+  "hash": "138cee93ecee646054c6eb85a47fe9ea99f63af0",
+  "inizio": "2026-11-25",
+  "lastmod": "2026-11-25T14:13:26+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Terre di Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-11-25",
+    "2026-11-25"
+   ]
+  ],
+  "sito": "https://fondoambiente.it/il-fai/grandi-campagne/giornate-fai-per-le-scuole/",
+  "telefono": "",
+  "titolo": "Giornate FAI per le scuole | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/me-ne-curo-festival-calci/": {
+  "email": "",
+  "fine": "2026-11-21",
+  "hash": "ad09af81473be6e1a903fc7bba8b97587564bbae",
+  "inizio": "2026-11-20",
+  "lastmod": "2026-11-19T11:57:40+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Pieve di Calci, Piazza della Chiesa, Calci",
+  "orario": "21:00–22:30",
+  "periodi": [
+   [
+    "2026-11-20",
+    "2026-11-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Concerto per Santa Cecilia a Calci",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mercantico-cascina/": {
+  "email": "prolococascina@gmail.com",
+  "fine": "2026-12-06",
+  "hash": "f0af9ec059223740004ece34db4a586d1d424299",
+  "inizio": "2026-12-06",
+  "lastmod": "2026-12-03T08:11:59+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Cascina, Corso Matteotti, Cascina",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2026-12-06",
+    "2026-12-06"
+   ]
+  ],
+  "sito": "https://www.prolococascina.it/mobilemercantico.html",
+  "telefono": "351 9535415",
+  "titolo": "Mercantico | Cascina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mercatale-san-miniato/": {
+  "email": "ufficioturismo@sanminiatopromozione.it",
+  "fine": "2027-01-17",
+  "hash": "08ee319d03a4d501128a4f67ecbb4e1fce9b44fe",
+  "inizio": "2027-01-17",
+  "lastmod": "2026-12-24T11:51:31+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza Dante, San MIniato",
+  "orario": "08:30–13:00",
+  "periodi": [
+   [
+    "2027-01-17",
+    "2027-01-17"
+   ]
+  ],
+  "sito": "https://sanminiatopromozione.it/",
+  "telefono": "335.6010684",
+  "titolo": "Mercato della terra a San Miniato",
   "v": 4,
   "verifica": false
  },
@@ -561,6 +1571,69 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/mercatino-di-natale-a-montecatini-val-di-cecina/": {
+  "email": "prolocomontecatinivc@gmail.com",
+  "fine": "2026-12-06",
+  "hash": "34ef2c55b0c7bf07361ce4a214b2a6f5690a5ec4",
+  "inizio": "2026-12-06",
+  "lastmod": "2026-11-30T07:49:28+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Castello Ginori di Querceto, Via del Borgo, Ponteginori",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2026-12-06",
+    "2026-12-06"
+   ]
+  ],
+  "sito": "https://volterratur.it/evento/?idevent=94478",
+  "telefono": "366 3378359",
+  "titolo": "Natale a Montecatini Val di Cecina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mercatino-di-natale-nel-parco-di-san-rossore/": {
+  "email": "",
+  "fine": "2026-12-20",
+  "hash": "d96ea04ac3a5727ae543cc72a7f9581d6ea8f723",
+  "inizio": "2026-12-20",
+  "lastmod": "2026-12-16T11:52:32+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Tenuta di San Rossore, Località Cascine Vecchie, Pisa",
+  "orario": "10:00–18:30",
+  "periodi": [
+   [
+    "2026-12-20",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.539111",
+  "titolo": "Mercatini di Natale con i prodotti del Parco di San Rossore",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mercatino-natale-artigianato-calci/": {
+  "email": "",
+  "fine": "2026-12-20",
+  "hash": "87de555419fda0a09037f1cd30d3851ca3c6529a",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-09T11:22:39+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Pieve di Calci, Piazza della Chiesa, Calci",
+  "orario": "21:15–23:00",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 939511",
+  "titolo": "Natale a Calci",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mercato-marina-di-pisa-tirrenia-estate/": {
   "email": "",
   "fine": "2026-12-23",
@@ -582,6 +1655,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mezza-maratona-di-san-miniato/": {
+  "email": "",
+  "fine": "2026-12-08",
+  "hash": "b5e54f4d9f01447908fae84bedb64bd1559a9f5c",
+  "inizio": "2026-12-08",
+  "lastmod": "2026-12-03T16:38:18+00:00",
+  "letta": "2026-12-25",
+  "luogo": "San MIniato Basso, Via Tosco Romagnola, San MIniato Basso",
+  "orario": "09:00–13:00",
+  "periodi": [
+   [
+    "2026-12-08",
+    "2026-12-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mezza Maratona di San Miniato",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/molina-mon-amour/": {
   "email": "associazionemolinamonamour@gmail.com",
   "fine": "2027-05-27",
@@ -598,6 +1692,64 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/momenti-musicali-alla-scoperta-della-musica-classica/": {
+  "email": "",
+  "fine": "2027-05-04",
+  "hash": "d374e05705bad407c6a2af215b81535e2d08060d",
+  "inizio": "2027-01-23",
+  "lastmod": "2026-12-04T10:12:47+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Palazzo Blu, Lungarno Gambacorti, 9, Pisa",
+  "orario": "10:00–11:00",
+  "periodi": [],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Momenti musicali: alla scoperta della musica classica",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/montescudaio-film-fest/": {
+  "email": "",
+  "fine": "2026-12-05",
+  "hash": "0716de42b228b985040545578673a23a46a12237",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-12-04T10:34:34+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Montescudaio, centro storico, Montescudaio",
+  "orario": "18:00–21:00",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "348.4706748",
+  "titolo": "Montescudaio Film Fest",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-a-pisa-collezionismo-e-spiritualismo-nel-900-per-lviii-centenario-di-san-francesco/": {
+  "email": "francesca.cagianelli@gmail.com",
+  "fine": "2026-12-05",
+  "hash": "45a35eff3d85c94013f1755b6e022308da3747c3",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-11-26T11:30:32+00:00",
+  "letta": "2026-12-25",
+  "luogo": "viale delle cascine, viale delle Cascine, Pisa",
+  "orario": "17:00–19:00",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-05"
+   ]
+  ],
+  "sito": "https://centrocagianelliperil900.wordpress.com/",
+  "telefono": "392 6025703",
+  "titolo": "Celebrazioni a Pisa per l’VIII Centenario di San Francesco al Centro Cagianelli per il Novecento",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-autunnale-edward-hopper-a-palazzo-blu-pisa/": {
   "email": "info@palazzoblu.it",
   "fine": "2027-03-07",
@@ -611,6 +1763,22 @@
   "sito": "",
   "telefono": "050 916950",
   "titolo": "Mostra autunnale “Edward Hopper” a Palazzo Blu | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-dalle-macerie-al-futuro-al-museo-nazionale-di-san-matteo/": {
+  "email": "",
+  "fine": "2027-01-10",
+  "hash": "6d6ff7b07a58da608d016aef4f6fba4514ce8570",
+  "inizio": "2026-11-13",
+  "lastmod": "2026-11-25T09:32:15+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo Nazionale San Matteo, Piazza San Matteo in Soarta, Pisa",
+  "orario": "",
+  "periodi": [],
+  "sito": "https://museinazionalipisa.cultura.gov.it/musei/museo-nazionale-di-san-matteo/",
+  "telefono": "+39 050 541865",
+  "titolo": "Mostra “Dalle macerie al futuro” al Museo Nazionale di San Matteo",
   "v": 4,
   "verifica": false
  },
@@ -656,6 +1824,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-grandi-scienziate-del-900-al-museo-degli-strumenti-di-fisica/": {
+  "email": "info.msf@sma.unipi.it",
+  "fine": "2026-12-15",
+  "hash": "97e30b00b22e3058d095a96fd140b31c1388e0e3",
+  "inizio": "2026-12-04",
+  "lastmod": "2026-12-04T13:02:10+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo degli Strumenti di Fisica-Ludoteca Scientifica, Largo Padre Renzo Spadoni, Pisa",
+  "orario": "09:00–13:00",
+  "periodi": [
+   [
+    "2026-12-04",
+    "2026-12-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "+39 050 2214861",
+  "titolo": "Grandi scienziate del ’900: la mostra al Museo degli Strumenti di Fisica e il ricordo di Rita Levi Montalcini",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-guerra-senza-eroi-jacques-courtois-detto-il-borgognone-e-la-pittura-di-battaglia-tra-sei-e-settecento/": {
   "email": "info.fondazionepontedera@gmail.com",
   "fine": "2027-04-04",
@@ -685,6 +1874,195 @@
   "sito": "",
   "telefono": "",
   "titolo": "Mostra “I segni di un viaggio straordinario. Guido Strazza tra Perù e Brasile” al Museo della Grafica",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-la-torre-della-fame-dante-alighieri-ugolino-della-gherardesca-e-i-luoghi-di-un-mito/": {
+  "email": "",
+  "fine": "2026-12-20",
+  "hash": "116c264231813ed8c8b368cf9ea5fe7e90ec25dc",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-15T08:30:54+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza dei Cavalieri, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 509111",
+  "titolo": "Visita gli edifici della Scuola Normale Superiore: Biblioteca, Torre della Fame, Chiesa di Santo Stefano, Palazzo dei Dodici",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-leonardo-da-vinci-e-il-foglio-del-teatro-a-palazzo-grifoni/": {
+  "email": "segreteria@fondazionecrsm.it",
+  "fine": "2026-11-29",
+  "hash": "c7361053181e32b34df0388d05e14509545db3ad",
+  "inizio": "2026-11-13",
+  "lastmod": "2026-11-23T10:30:43+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Palazzo Grifoni, Piazza Grifoni, 12, San Miniato",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2026-11-06",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571 546790",
+  "titolo": "Mostra “Leonardo da Vinci e il Foglio del Teatro” a Palazzo Grifoni",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-mazzini-domus-mazziniana-pisa/": {
+  "email": "info@domusmazziniana.it",
+  "fine": "2026-12-13",
+  "hash": "5112b1a0e0a004f28f3a2e2e8d7b2b51c1af613b",
+  "inizio": "2026-12-06",
+  "lastmod": "2026-11-30T09:39:43+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Domus Mazziniana, Via D'azeglio, Pisa",
+  "orario": "16:00–19:00",
+  "periodi": [
+   [
+    "2026-12-06",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "http://www.domusmazziniana.it/lultimo-ritratto-di-mazzini/",
+  "telefono": "050.24174",
+  "titolo": "Visite guidate e attività alla Domus Mazziniana – Pisa",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/mostra-mercato-antiquariato-bientina/": {
+  "email": "suap.patrimonio@comune.bientina.pi.it",
+  "fine": "2026-12-27",
+  "hash": "0a93c122349b9961da1403d05f1f7cc03fa9b736",
+  "inizio": "2026-12-27",
+  "lastmod": "2026-12-04T10:27:18+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Bientina, Piazza Martiri della Libertà, Bientina",
+  "orario": "09:00–18:00",
+  "periodi": [
+   [
+    "2026-12-27",
+    "2026-12-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.758434",
+  "titolo": "BientinAntiquaria | Bientina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-mercato-nazionale-del-tartufo-bianco-san-miniato/": {
+  "email": "",
+  "fine": "2026-11-29",
+  "hash": "c5b6b4f46d5927443bd0f9e63109012adf63abbe",
+  "inizio": "2026-11-28",
+  "lastmod": "2026-11-24T10:38:59+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra Mercato Nazionale del Tartufo Bianco | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-muselmamm-al-museo-della-grafica-pisa/": {
+  "email": "museodellagrafica@adm.unipi.it",
+  "fine": "2026-12-18",
+  "hash": "b0a266acfc99842a71158ac1254f000b3da13ea2",
+  "inizio": "2026-12-18",
+  "lastmod": "2026-12-16T10:28:33+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Palazzo Lanfranchi – Museo della Grafica, Lungarno Galilei, 9, Pisa",
+  "orario": "17:00–19:00",
+  "periodi": [
+   [
+    "2026-12-18",
+    "2026-12-18"
+   ]
+  ],
+  "sito": "https://museodellagrafica.sma.unipi.it/2026/01/mostra-muselmann/",
+  "telefono": "050 2216060",
+  "titolo": "Mostre temporanee e attività per famiglie al Museo della Grafica |  Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-quilts-in-movie-e-fu-cinema/": {
+  "email": "efucinema@gmail.com",
+  "fine": "2027-06-26",
+  "hash": "024cec01340242a7c2e028d75ade66914b3d1313",
+  "inizio": "2027-06-24",
+  "lastmod": "2026-11-26T12:23:20+00:00",
+  "letta": "2026-12-25",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2027-06-24",
+    "2027-06-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "“E fu cinema”, Mostra “Quilts in Movie”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-tavole-di-rilievo-a-palazzo-grifoni/": {
+  "email": "",
+  "fine": "2026-12-14",
+  "hash": "7616b7fa8c211837104c068f56be0cef70835c3c",
+  "inizio": "2026-12-11",
+  "lastmod": "2026-12-05T10:14:39+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Palazzo Grifoni, Piazza Grifoni, 12, San Miniato",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2026-12-11",
+    "2026-12-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Geografia della presenza” a Palazzo Grifoni",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra/": {
+  "email": "lbarletta@comune.cascina.pi.it",
+  "fine": "2026-12-30",
+  "hash": "c61168103481de53a52cb37304783e1eef2571e0",
+  "inizio": "2026-12-30",
+  "lastmod": "2026-12-24T12:07:07+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Cascina, Corso Matteotti, Cascina",
+  "orario": "16:30–18:30",
+  "periodi": [
+   [
+    "2026-12-30",
+    "2026-12-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050. 179252",
+  "titolo": "Arte dentro e fuori le Mura | Cascina",
   "v": 4,
   "verifica": false
  },
@@ -804,6 +2182,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/musicastrada-festival/": {
+  "email": "",
+  "fine": "2027-08-01",
+  "hash": "4d7cb7adebe9b8a883fa972d9fda24ed9ca86b0e",
+  "inizio": "2027-07-09",
+  "lastmod": "2026-12-03T07:31:21+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Terre di Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "19:00–23:45",
+  "periodi": [
+   [
+    "2027-07-09",
+    "2027-08-01"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Musicastrada Festival",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/natale-a-bientina/": {
   "email": "info@prolocobientina.it",
   "fine": "2027-01-06",
@@ -822,6 +2221,27 @@
   "sito": "",
   "telefono": "329.4785357",
   "titolo": "Natale a Bientina",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/natale-a-buti/": {
+  "email": "",
+  "fine": "2027-01-07",
+  "hash": "cd8de0d2b1cc8ea6f51ec96de859c7e2c4002476",
+  "inizio": "2026-12-17",
+  "lastmod": "2026-12-14T10:04:44+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Buti, Piazza Garibaldi, Buti",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-17",
+    "2027-01-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Buti",
   "v": 4,
   "verifica": true
  },
@@ -846,6 +2266,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/natale-a-cascina/": {
+  "email": "",
+  "fine": "2027-01-06",
+  "hash": "0a9ae7cc691d430dc0b7897787b2dd5bb7b1279e",
+  "inizio": "2026-12-04",
+  "lastmod": "2026-12-10T13:50:30+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Cascina, centro storico Cascina, Cascina",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-04",
+    "2027-01-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Cascina",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/natale-a-castellina-marittima/": {
   "email": "prolococastellinamarittima@gmail.com",
   "fine": "2027-01-03",
@@ -864,6 +2305,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Natale a Castellina Marittima",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-a-cenaia-crespina-lorenzana/": {
+  "email": "odeporicaets@gmail.com",
+  "fine": "2026-12-20",
+  "hash": "0f9c68d4ef1a58029696772485012c1ec4b99e8b",
+  "inizio": "2026-12-20",
+  "lastmod": "2026-12-18T08:27:57+00:00",
+  "letta": "2026-12-25",
+  "luogo": "VEcchio San Michele, Via Silvestro Lega, 1, Crespina",
+  "orario": "15:00–21:00",
+  "periodi": [
+   [
+    "2026-12-20",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Crespina e Lorenzana",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-a-lajatico/": {
+  "email": "",
+  "fine": "2026-12-13",
+  "hash": "2d3b21d90d0570944f1a3b19ad8871f264950e4e",
+  "inizio": "2026-12-13",
+  "lastmod": "2026-12-09T11:28:15+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Lajatico, Piazza Vittorio Veneto, Lajatico",
+  "orario": "10:00–20:00",
+  "periodi": [
+   [
+    "2026-12-13",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Lajatico",
   "v": 4,
   "verifica": false
  },
@@ -955,6 +2438,172 @@
   "lastmod": "2026-12-24T10:29:38+00:00",
   "letta": "2026-12-24"
  },
+ "https://www.terredipisa.it/events/natale-a-ponsacco/": {
+  "email": "",
+  "fine": "2026-12-12",
+  "hash": "28442641c6b05225508b8a48a5c0c1bc16bb5f5f",
+  "inizio": "2026-12-06",
+  "lastmod": "2026-12-03T10:51:35+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza della Repubblica, Ponsacco",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-06",
+    "2026-12-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Ponsacco",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/natale-a-san-giuliano-terme/": {
+  "email": "",
+  "fine": "2026-12-19",
+  "hash": "858d8e2f1935fc55b3d77269c5fa4cf58e2d78b1",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-12-05T10:17:33+00:00",
+  "letta": "2026-12-25",
+  "luogo": "",
+  "orario": "16:30–19:00",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-05"
+   ],
+   [
+    "2026-12-12",
+    "2026-12-12"
+   ],
+   [
+    "2026-12-19",
+    "2026-12-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a San Giuliano Terme",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-a-santa-croce-sullarno/": {
+  "email": "info@prolocosantacroce.it",
+  "fine": "2026-12-12",
+  "hash": "9dab8b7826db0c45b73d6326abfbe9dfb172d58b",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-11-25T14:23:01+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico santa Croce sull’Arno, Piazza Garibaldi, Santa Croce sull'Arno",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571 31101",
+  "titolo": "Amaretto & Magic: Natale a Santa Croce sull’Arno",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/natale-a-santa-luce/": {
+  "email": "info@comune.santaluce.pi.it",
+  "fine": "2026-12-19",
+  "hash": "34970c582dfd6295f0de10159bc59cd6bbb0105b",
+  "inizio": "2026-12-08",
+  "lastmod": "2026-12-04T12:15:39+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Santa Luce, Piazza Rimembranza, Santa Luce",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-08",
+    "2026-12-08"
+   ],
+   [
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   [
+    "2026-12-17",
+    "2026-12-17"
+   ],
+   [
+    "2026-12-19",
+    "2026-12-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 684920",
+  "titolo": "Natale a Santa Luce",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-a-vecchiano/": {
+  "email": "infoprolocovecchiano@gmail.com",
+  "fine": "2026-11-29",
+  "hash": "75c6f5f3b79fc46d59a91147380de2e173aa85e0",
+  "inizio": "2026-11-29",
+  "lastmod": "2026-11-24T09:40:15+00:00",
+  "letta": "2026-12-25",
+  "luogo": "",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2026-11-29",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "335.5484396",
+  "titolo": "Natale a Vecchiano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-a-vicopisano/": {
+  "email": "biblioteca@comune.vicopisano.pi.it",
+  "fine": "2027-01-11",
+  "hash": "55691de954dac651c641145a762c371c9219ac2a",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-12-02T09:13:31+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Vicopisano, centro, piazze e luoghi limitrofi, Vicopisano",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   [
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   [
+    "2027-01-09",
+    "2027-01-10"
+   ]
+  ],
+  "sito": "https://www.comune.vicopisano.pi.it/",
+  "telefono": "050 796581",
+  "titolo": "Natale a Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/natale-al-circo-bottoni-eliopoli-calambrone/": {
   "email": "",
   "fine": "2027-01-10",
@@ -1026,6 +2675,35 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/natale-e-befana-a-fauglia/": {
+  "email": "",
+  "fine": "2027-01-06",
+  "hash": "c63a82bf76005eafaadac6d0c77c483053aee455",
+  "inizio": "2026-12-06",
+  "lastmod": "2026-12-01T07:13:27+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Comunale di Fauglia, Piazza Trento e Trieste, 1, Fauglia",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-06",
+    "2026-12-06"
+   ],
+   [
+    "2026-12-08",
+    "2026-12-08"
+   ],
+   [
+    "2027-01-06",
+    "2027-01-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Fauglia",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/natale-e-capodanno-a-volterra/": {
   "email": "",
   "fine": "2027-01-06",
@@ -1044,6 +2722,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Natale e Capodanno a Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-gospel-a-chianni/": {
+  "email": "prolocochianni@gmail.com",
+  "fine": "2026-12-19",
+  "hash": "b78beb33b7b7a2e7894db8ba9469c28dbdd9718f",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-10T09:39:37+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Chianni, Piazza del Castello, Chianni",
+  "orario": "21:15–22:45",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Chianni",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/natale-palaia/": {
+  "email": "",
+  "fine": "2027-01-09",
+  "hash": "1797fe5e4cb33ea96fb8ed9814e6491bf58509bb",
+  "inizio": "2026-12-08",
+  "lastmod": "2026-12-05T10:24:24+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Palaia, centro storico, Palaia",
+  "orario": "14:30–18:30",
+  "periodi": [
+   [
+    "2026-12-08",
+    "2027-01-09"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 621437",
+  "titolo": "Natale a Palaia",
   "v": 4,
   "verifica": false
  },
@@ -1092,6 +2812,31 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/natale-ripabella/": {
+  "email": "proloco.riparbella@gmail.com",
+  "fine": "2027-01-10",
+  "hash": "f2f0b16e095db11d29987e3f6f0b940f463ef925",
+  "inizio": "2026-12-20",
+  "lastmod": "2026-12-16T10:30:34+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Riparbella, centro storico, Riparbella",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-20",
+    "2026-12-20"
+   ],
+   [
+    "2026-12-26",
+    "2027-01-10"
+   ]
+  ],
+  "sito": "http://prolocoriparbella.it/",
+  "telefono": "339 4797179",
+  "titolo": "Natale a Riparbella",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/natale-san-miniato-basso/": {
   "email": "",
   "fine": "2027-01-08",
@@ -1134,6 +2879,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/nessiah-viaggio-culturale-ebraico-pisa/": {
+  "email": "produzione@festivalnessiah.it",
+  "fine": "2026-12-15",
+  "hash": "0b28f5f1cf85fe5b1999ba8015fbb42c21dbb9eb",
+  "inizio": "2026-12-06",
+  "lastmod": "2026-12-03T16:25:01+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "16:00–23:00",
+  "periodi": [
+   [
+    "2026-12-06",
+    "2026-12-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Nessiah “Elogio della Scoperta”: Viaggio nell’immaginario della cultura ebraica",
+  "v": 4,
+  "verifica": true
+ },
  "https://www.terredipisa.it/events/night-experience-mura-pisa/": {
   "email": "",
   "fine": "2026-12-26",
@@ -1173,6 +2939,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Notte alle Terme ai Bagni di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/ottobre-mese-libro-calcinaia/": {
+  "email": "",
+  "fine": "2026-11-22",
+  "hash": "79a280e21eb4a145f398c788c8e30d54961919e8",
+  "inizio": "2026-11-22",
+  "lastmod": "2026-11-18T11:19:08+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo della Ceramica Coccapani, Via Aurelio Saffi, 8, Calcinaia",
+  "orario": "16:00–18:00",
+  "periodi": [
+   [
+    "2026-11-22",
+    "2026-11-22"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 265408",
+  "titolo": "Incontri col Direttore al Museo della Ceramica di Calcinaia",
   "v": 4,
   "verifica": false
  },
@@ -1260,6 +3047,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/pisa-gospel-festival/": {
+  "email": "",
+  "fine": "2026-12-17",
+  "hash": "727ccaa0daa6a983e630eeb16c3c869b82f941f1",
+  "inizio": "2026-12-17",
+  "lastmod": "2026-11-17T11:42:08+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro di Pisa, Via Palestro, Pisa",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-12-17",
+    "2026-12-17"
+   ]
+  ],
+  "sito": "http://www.voicesofheaven.it/events/",
+  "telefono": "344 1674920",
+  "titolo": "Pisa Gospel Festival",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/piscina-casciana-terme/": {
   "email": "info@termedicasciana.it",
   "fine": "2027-01-06",
@@ -1278,6 +3086,90 @@
   "sito": "https://www.termedicasciana.com/le-piscine/orari-di-apertura/",
   "telefono": "0587.64461",
   "titolo": "Capodanno alla Piscina esterna di Casciana Terme",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/ponsacco-retro-mercatino-dellusato-modernariato-e-collezionismo-a-ponsacco/": {
+  "email": "info@villanicomunicazione.com",
+  "fine": "2026-12-20",
+  "hash": "21a9a2279e13493ab82c2a7a02b84b265aa50097",
+  "inizio": "2026-12-20",
+  "lastmod": "2026-12-15T07:27:58+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Ponsacco, Piazza D'Appiano, Ponsacco",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2026-12-20",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "https://www.comune.ponsacco.pi.it/novita/al-ponsacco-retro",
+  "telefono": "",
+  "titolo": "Ponsacco Retrò: Mercatino dell’Usato, Modernariato e Collezionismo",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/ponte-immacolata-pisa-hopper-laboratorio/": {
+  "email": "",
+  "fine": "2026-12-08",
+  "hash": "5b12f5f7b81765c3de190ecb5d0cc37a522a2c34",
+  "inizio": "2026-12-07",
+  "lastmod": "2026-11-25T16:40:29+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-07",
+    "2026-12-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pisa attraverso l’obiettivo: dalla mostra di Hopper a un laboratorio fotografico in città",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/pontedera-antiqua/": {
+  "email": "",
+  "fine": "2026-12-05",
+  "hash": "cf7e44c955da19f2b3cf8fca95916b515ec18ead",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-12-02T07:51:37+00:00",
+  "letta": "2026-12-25",
+  "luogo": "",
+  "orario": "09:00–17:00",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pontedera Antiqua",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/presepe-animato-riparbella/": {
+  "email": "",
+  "fine": "2027-01-31",
+  "hash": "d1ca925266d35e9e2f9e396e7112cf0f595b1358",
+  "inizio": "2026-12-24",
+  "lastmod": "2026-12-02T11:30:27+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Riparbella, centro storico, Riparbella",
+  "orario": "09:00–20:00",
+  "periodi": [
+   [
+    "2026-12-24",
+    "2027-01-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Presepe animato di Riparbella",
   "v": 4,
   "verifica": true
  },
@@ -1490,6 +3382,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/presepe-vivente-casciana-terme/": {
+  "email": "",
+  "fine": "2026-12-13",
+  "hash": "6c9176f82ea07a894064c7bc20b005771e6ec356",
+  "inizio": "2026-12-13",
+  "lastmod": "2026-12-07T10:51:00+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Casciana, Corte Aquisana, Casciana Terme",
+  "orario": "15:00–18:00",
+  "periodi": [
+   [
+    "2026-12-13",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Presepe Vivente a Casciana Terme",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/presepi-sulla-via-angelica-san-miniato/": {
   "email": "",
   "fine": "2027-01-10",
@@ -1510,6 +3423,27 @@
   "titolo": "La Via dei Presepi a San Miniato",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/presepi-sulla-via-marti-montopoli-in-valdarno/": {
+  "email": "assmartinfiera@gmail.com",
+  "fine": "2026-11-29",
+  "hash": "df6fe655f99f718139627c33d72104a2d20e27f4",
+  "inizio": "2026-11-29",
+  "lastmod": "2026-11-23T11:25:19+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza Fantozzi, Marti",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2026-11-29",
+    "2026-11-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "338 3173798",
+  "titolo": "Natale a Marti | Montopoli in Val d’Arno",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/presepiando-presepi-in-strada-pomarance/": {
   "email": "atp.montegemoli@libero.it",
@@ -1590,6 +3524,69 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/ricordando-rita-levi-montalcini-a-40-anni-dal-nobel/": {
+  "email": "",
+  "fine": "2026-12-15",
+  "hash": "6be14b9b1f14db4bb66b443d518603123e5a6ae0",
+  "inizio": "2026-12-15",
+  "lastmod": "2026-12-10T10:50:17+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Officine Garibaldi, Via Gioberti, Pisa",
+  "orario": "15:30–18:30",
+  "periodi": [
+   [
+    "2026-12-15",
+    "2026-12-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Ricordando Rita-Levi Montalcini a 40 anni dal Nobel",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/riscopriamo-pisa/": {
+  "email": "",
+  "fine": "2026-11-28",
+  "hash": "4b01c770048da2c3d5c11abc4d08ebac85b3cdfa",
+  "inizio": "2026-11-28",
+  "lastmod": "2026-11-29T13:20:26+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "14:30–16:30",
+  "periodi": [
+   [
+    "2026-11-28",
+    "2026-11-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "RiscopriAmo Pisa: visite guidate gratuite per residenti",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sabato-botanico-visita-guidata-mensile/": {
+  "email": "",
+  "fine": "2026-12-19",
+  "hash": "42b91bcda5bff2005131e5829065bb102422939b",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-11-24T10:12:31+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Orto e Museo Botanico, Via Ghini, Pisa",
+  "orario": "15:00–16:30",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Sabato Botanico | Visita guidata mensile",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/san-valentino-ai-musei-di-volterra/": {
   "email": "prenotazionemusei@comune.volterra.pi.it",
   "fine": "2027-01-06",
@@ -1608,6 +3605,27 @@
   "sito": "",
   "telefono": "0588 87580",
   "titolo": "Natale ai Musei e alle aree archeologiche di Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/san-valentino-al-museo-nazionale-di-palazzo-reale-pisa/": {
+  "email": "",
+  "fine": "2026-12-12",
+  "hash": "100e17c0f387e2694f2fed05d0e08aada61d896c",
+  "inizio": "2026-12-12",
+  "lastmod": "2026-12-10T09:32:46+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo Nazionale di Palazzo Reale, Lungarno Pacinotti, 46, Pisa",
+  "orario": "11:00–13:00",
+  "periodi": [
+   [
+    "2026-12-12",
+    "2026-12-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "324.0018050",
+  "titolo": "Visite guidate al Museo Nazionale di Palazzo Reale | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -1648,6 +3666,68 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/stagione-al-teatro-comunale-di-capannoli/": {
+  "email": "info@teatrodicapannoli.it",
+  "fine": "2027-03-07",
+  "hash": "5b8e1eb2797fc9f3844361b1868dd75b644a8bfb",
+  "inizio": "2026-12-30",
+  "lastmod": "2026-12-24T11:54:54+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Comunale di Capannoli, Piazza del Popolo, 8, Capannoli",
+  "orario": "21:30–23:00",
+  "periodi": [],
+  "sito": "",
+  "telefono": "0587 356143",
+  "titolo": "Stagione al Teatro Comunale di Capannoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/stagione-al-teatro-comunale-di-lari/": {
+  "email": "info@teatrodilari.it",
+  "fine": "2026-12-12",
+  "hash": "775ff5be21966902b98952d5555b09e53fc720a9",
+  "inizio": "2026-12-05",
+  "lastmod": "2026-11-30T12:35:07+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Comunale di Lari, Via Dante, Lari",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-12-05",
+    "2026-12-05"
+   ],
+   [
+    "2026-12-12",
+    "2026-12-12"
+   ]
+  ],
+  "sito": "http://www.teatrodilari.it/",
+  "telefono": "0587 090545",
+  "titolo": "Stagione al Teatro Comunale di Lari",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/stagione-al-teatro-comunale-verdi-santa-croce-sullarno/": {
+  "email": "info@giallomare.it",
+  "fine": "2026-11-20",
+  "hash": "e1baa6585278d3dbb08c7722ed53c6ddd9df0d9c",
+  "inizio": "2026-11-20",
+  "lastmod": "2026-11-18T13:40:22+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Verdi, Via Verdi, 16, Santa Croce sull'Arno",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-11-20",
+    "2026-11-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571.389853 /30642",
+  "titolo": "Stasera Pago Io al Teatro Comunale Verdi | Santa Croce sull’Arno",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/stagione-al-teatro-delle-sfide-di-bientina/": {
   "email": "",
   "fine": "2027-04-10",
@@ -1677,6 +3757,27 @@
   "sito": "http://www.teatroera.it",
   "telefono": "0587.213988",
   "titolo": "Stagione al Teatro Era | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/stagione-al-teatro-fauglia/": {
+  "email": "info@teatrodifauglia.it",
+  "fine": "2027-01-26",
+  "hash": "916e060744e4f9b8d2953c8da6f8e3f7d674006c",
+  "inizio": "2027-01-26",
+  "lastmod": "2026-12-07T10:55:22+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Comunale di Fauglia, Piazza Trento e Trieste, 1, Fauglia",
+  "orario": "20:30–22:15",
+  "periodi": [
+   [
+    "2027-01-26",
+    "2027-01-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "375 5615955",
+  "titolo": "Stagione al Teatro Comunale di Fauglia",
   "v": 4,
   "verifica": false
  },
@@ -1728,6 +3829,22 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/stagione-al-teatro-verdi-santa-croce-sullarno/": {
+  "email": "info@giallomare.it",
+  "fine": "2027-03-24",
+  "hash": "2098596ac01d3bb7b4880c7e06d11d1566e6eac9",
+  "inizio": "2027-01-14",
+  "lastmod": "2026-12-03T16:40:16+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Verdi, Via Verdi, 16, Santa Croce sull'Arno",
+  "orario": "21:00–23:00",
+  "periodi": [],
+  "sito": "",
+  "telefono": "0571.389853 /30642",
+  "titolo": "Stagione al Teatro Comunale Verdi | Santa Croce sull’Arno",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/stagione-alla-citta-del-teatro-cascina/": {
   "email": "biglietteria@lacittadelteatro.it",
   "fine": "2027-05-04",
@@ -1760,6 +3877,43 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/stagione-teatro-francesco-di-bartolo-buti/": {
+  "email": "info@butiteatro.it",
+  "fine": "2027-04-27",
+  "hash": "cb3df7235c7d1c346b33341e043f9e9c3ab4e503",
+  "inizio": "2027-01-31",
+  "lastmod": "2026-12-04T09:18:33+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro di Bartolo, Via F.lli Disperati, 4, Buti",
+  "orario": "",
+  "periodi": [],
+  "sito": "",
+  "telefono": "0587 724548",
+  "titolo": "Stagione al Teatro di Buti",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/street-visit/": {
+  "email": "",
+  "fine": "2026-12-11",
+  "hash": "3302779897f2c4a898261ffd13c3f52f7d397da7",
+  "inizio": "2026-12-11",
+  "lastmod": "2026-12-02T07:29:01+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro Sete Sois Sete Luas, Via Rinaldo Piaggio, Pontedera",
+  "orario": "19:00–23:30",
+  "periodi": [
+   [
+    "2026-12-11",
+    "2026-12-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Stagione al Centro Sois Sete Luas di Pontedera",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/sul-cammino-di-san-michele-tra-pisa-e-la-maremma/": {
   "email": "",
   "fine": "2027-04-17",
@@ -1775,6 +3929,27 @@
   "titolo": "Capodanno al Teatro Verdi di Casciana Terme",
   "v": 4,
   "verifica": false
+ },
+ "https://www.terredipisa.it/events/summer-knights-pisa/": {
+  "email": "",
+  "fine": "2027-07-23",
+  "hash": "8ece9341c7fe50b03d287cae8cb32d8bda7875de",
+  "inizio": "2027-07-08",
+  "lastmod": "2026-12-14T10:12:53+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza dei Cavalieri, Pisa",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2027-07-08",
+    "2027-07-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Summer Knights Music Festival in Piazza dei Cavalieri | Pisa",
+  "v": 4,
+  "verifica": true
  },
  "https://www.terredipisa.it/events/teatro-bambini-baule-sogni-santa-maria-a-monte/": {
   "email": "info@giallomare.it",
@@ -1796,6 +3971,22 @@
   "titolo": "“Il baule dei sogni” rassegna teatrale per bambini",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/teatro-dei-coraggiosi-a-pomarance/": {
+  "email": "info@officinepapage.it",
+  "fine": "2027-04-01",
+  "hash": "18941ad518e171d86d6d2a4e3065ecf605f9b867",
+  "inizio": "2027-01-17",
+  "lastmod": "2026-12-18T07:36:45+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro dei Coraggiosi, Via Gramsci, 19, Pomarance",
+  "orario": "21:00–23:00",
+  "periodi": [],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Stagione al Teatro dei Coraggiosi a Pomarance",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/teatro-di-vino-di-terricciola/": {
   "email": "visitterricciola@comune.terricciola.pi.it",
@@ -1822,6 +4013,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/teatro-in-rocca-santa-maria-monte/": {
+  "email": "",
+  "fine": "2026-12-06",
+  "hash": "52ff52d8073712fd65a335cb970e42dab2e0aa2f",
+  "inizio": "2026-12-06",
+  "lastmod": "2026-11-19T10:59:29+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
+  "orario": "17:00–19:00",
+  "periodi": [
+   [
+    "2026-12-06",
+    "2026-12-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Stagione al Teatro Comunale di Santa Maria a Monte",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/teatro-olimpia-vecchiano/": {
   "email": "",
   "fine": "2027-01-09",
@@ -1843,6 +4055,75 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/teatro-quaranthana-di-corazzano-san-miniato/": {
+  "email": "info@teatrinodeifondi.it",
+  "fine": "2027-03-05",
+  "hash": "d062d3f851ffa44a192e2a28701efbd37acd434d",
+  "inizio": "2027-01-10",
+  "lastmod": "2026-12-15T08:17:27+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Quaranthana, Via Zara, San Miniato",
+  "orario": "21:30–23:30",
+  "periodi": [],
+  "sito": "",
+  "telefono": "0571 462825",
+  "titolo": "Stagione al Teatro Quaranthana | Corazzano, San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/teatro-verdi-stagione-di-opera-pisa/": {
+  "email": "",
+  "fine": "2027-04-18",
+  "hash": "09e4529821b97806cd1d8c51d440674ad75f26d3",
+  "inizio": "2027-02-05",
+  "lastmod": "2026-12-15T08:10:25+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Verdi, Via Palestro, 40, Pisa",
+  "orario": "20:30–22:30",
+  "periodi": [],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Stagione di opera lirica al Teatro Verdi di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/teatro-verdi-stagione-di-prosa-pisa/": {
+  "email": "",
+  "fine": "2027-04-04",
+  "hash": "ecc6bacd452815d80030063550a41dfc5d49e772",
+  "inizio": "2027-01-09",
+  "lastmod": "2026-11-24T10:56:47+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Teatro Verdi, Via Palestro, 40, Pisa",
+  "orario": "21:00–23:30",
+  "periodi": [],
+  "sito": "http://www.teatrodipisa.pi.it/calendario-prosa",
+  "telefono": "050 941111",
+  "titolo": "Stagione di prosa al Teatro Verdi di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/tour-experience-volterra/": {
+  "email": "info@volterratur.it",
+  "fine": "2026-10-31",
+  "hash": "f465f77e748baad83063e4347b032c1b8d0d72e0",
+  "inizio": "2026-10-30",
+  "lastmod": "2026-11-18T16:10:01+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Volterra, centro storico, Volterra",
+  "orario": "12:00–19:00",
+  "periodi": [
+   [
+    "2026-10-30",
+    "2026-10-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588 86099",
+  "titolo": "Walking Tour Volterra, passeggiate guidate nel centro storico",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/tour-guidato-gratuito-di-palaia-edizione-di-natale/": {
   "email": "turismo@comune.palaia.pi.it",
   "fine": "2026-12-26",
@@ -1861,6 +4142,27 @@
   "sito": "",
   "telefono": "0587.621437",
   "titolo": "Tour guidato gratuito di Palaia: edizione di Natale",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/tra-sogno-magia-e-benessere-pisa/": {
+  "email": "",
+  "fine": "2027-01-10",
+  "hash": "bbd32b6a346a3498644937c50627b9bc0d241484",
+  "inizio": "2027-01-06",
+  "lastmod": "2026-12-04T12:20:53+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Stazione Leopolda, Piazza Guerrazzi, Pisa",
+  "orario": "10:00–20:00",
+  "periodi": [
+   [
+    "2027-01-06",
+    "2027-01-10"
+   ]
+  ],
+  "sito": "https://www.alteregofiere.com/tra-sogno-magia-benessere/",
+  "telefono": "333.3405845",
+  "titolo": "Tra sogno, magia e benessere | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -1885,6 +4187,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/tutti-allopera-giornata-internazionale-dei-diritti-delle-persone-con-disabilita/": {
+  "email": "",
+  "fine": "2026-12-03",
+  "hash": "39d2114c28189d203e27bed445aa1b4b2a7ff584",
+  "inizio": "2026-12-02",
+  "lastmod": "2026-11-23T08:35:29+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Piazza Duomo, Pisa",
+  "orario": "15:00–19:00",
+  "periodi": [
+   [
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "“Tutti all’Opera” Giornata internazionale dei diritti delle persone con disabilità",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/un-giorno-da-presepe-al-museo-della-civilta-contadina-montefoscoli/": {
   "email": "museoccm@gmail.com",
   "fine": "2027-01-06",
@@ -1903,6 +4226,69 @@
   "sito": "",
   "telefono": "320 0291217",
   "titolo": "Quadri viventi – Un giorno da presepe a Montefoscoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/vagamonti-calci-e-monte-pisano/": {
+  "email": "",
+  "fine": "2026-12-13",
+  "hash": "de9adbf14ed346974916a46c3ae9e59ee52de65f",
+  "inizio": "2026-12-13",
+  "lastmod": "2026-12-04T10:19:28+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Pieve di Calci, Piazza della Chiesa, Calci",
+  "orario": "11:00–17:00",
+  "periodi": [
+   [
+    "2026-12-13",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3386761609",
+  "titolo": "Vagamonti: Camminate sul Monte Pisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/vespa-chi-legge-festival-letterario-al-museo-piaggio/": {
+  "email": "museo@museopiaggio.it",
+  "fine": "2026-12-13",
+  "hash": "d223737da972cdd07ee95606873fb53735ab7076",
+  "inizio": "2026-12-04",
+  "lastmod": "2026-12-01T12:02:13+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo Piaggio, Via Rinaldo Piaggio, Pontedera",
+  "orario": "18:00–20:00",
+  "periodi": [
+   [
+    "2026-12-04",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.27171",
+  "titolo": "“Vespa chi legge” : Festival letterario al Museo Piaggio",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/vico-vitri-arte-calcinaia/": {
+  "email": "",
+  "fine": "2026-12-13",
+  "hash": "4272c58eb81a40e400724f9e6bbf251fedd888d2",
+  "inizio": "2026-12-11",
+  "lastmod": "2026-12-07T11:00:02+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Calcinaia, Via Vittorio Emanuele, Calcinaia",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-11",
+    "2026-12-13"
+   ]
+  ],
+  "sito": "https://www.comune.calcinaia.pi.it/una8099arte-che-unisce/7747?fbclid=IwAR0Zk8XOGglyoOHkI7L9C2xJmzZJMdQT5fAkSSfWEinKd0btV30opms8oto",
+  "telefono": "0587 265425",
+  "titolo": "Natale a Calcinaia",
   "v": 4,
   "verifica": false
  },
@@ -1926,6 +4312,27 @@
   "titolo": "Vie dei Presepi | Casciana Terme",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/visita-guidata-al-museo-storico-delle-aviotruppe-pisa/": {
+  "email": "museocapar@cepara.esercito.difesa.it",
+  "fine": "2026-12-20",
+  "hash": "5f310d7ee9919f02db99fc386fc2e582534affa1",
+  "inizio": "2026-12-07",
+  "lastmod": "2026-12-04T10:45:28+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Caserma Gamerra, Via di Gello 138, Pisa",
+  "orario": "09:30–17:00",
+  "periodi": [
+   [
+    "2026-12-07",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 564509",
+  "titolo": "Visite guidate al Museo Storico delle Aviotruppe | Pisa",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/visita-miniera-rame-montecatini-valdicecina/": {
   "email": "",
@@ -1961,6 +4368,27 @@
   "sito": "",
   "telefono": "050-8057880",
   "titolo": "Aperture Natale e visite guidate al Museo delle Navi Antiche di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visita-tempio-minerva-montefoscoli/": {
+  "email": "grupporosellini@yahoo.it",
+  "fine": "2026-11-24",
+  "hash": "413cc6c509b733a3ae75c9ee00eef9aef7d0c004",
+  "inizio": "2026-11-24",
+  "lastmod": "2026-11-19T09:03:33+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Montefoscoli, Montefoscoli",
+  "orario": "19:30–23:30",
+  "periodi": [
+   [
+    "2026-11-24",
+    "2026-11-24"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.551285",
+  "titolo": "Luna piena al Tempio di Minerva | Montefoscoli",
   "v": 4,
   "verifica": false
  },
@@ -2038,6 +4466,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/visite-guidate-al-museo-nazionale-di-san-matteo/": {
+  "email": "",
+  "fine": "2026-12-11",
+  "hash": "07bb294d961b339fac546a69ab2d41b0742ffafc",
+  "inizio": "2026-12-10",
+  "lastmod": "2026-12-09T11:58:18+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Museo Nazionale San Matteo, Piazza San Matteo in Soarta, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-12-10",
+    "2026-12-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visite guidate ed eventi al Museo Nazionale di San Matteo",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/visite-guidate-allex-manicomio-di-volterra/": {
   "email": "info@manicomiodivolterra.it",
   "fine": "2026-12-27",
@@ -2056,6 +4505,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Visite guidate all’ex manicomio di Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visite-guidate-allinterferometro-virgo/": {
+  "email": "",
+  "fine": "2026-12-02",
+  "hash": "665f4f7407dae21b52c10a8cae1d9f8325d63e35",
+  "inizio": "2026-12-02",
+  "lastmod": "2026-12-04T10:42:10+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Interferometro Virgo, Via E. Amaldi, Santo Stefano a Macerata",
+  "orario": "15:00–17:00",
+  "periodi": [
+   [
+    "2026-12-02",
+    "2026-12-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visite guidate all’interferometro VIRGO: Gravitational Day",
   "v": 4,
   "verifica": false
  },
@@ -2122,6 +4592,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Viaggio nel mondo del sale: la Salina Locatelli | Saline di Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visite-guidate-wwf-bosco-di-cornacchiaia-tenuta-tombolo-pisa/": {
+  "email": "pisa@wwf.it",
+  "fine": "2026-11-21",
+  "hash": "3f2cf1fd69bec2a2bbd43a25ee78aa1a5d6ef04a",
+  "inizio": "2026-11-21",
+  "lastmod": "2026-11-23T08:42:13+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Oasi WWF Bosco Cornacchiaia, Vione dei Porcari, Calambrone",
+  "orario": "10:00–12:30",
+  "periodi": [
+   [
+    "2026-11-21",
+    "2026-11-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visite guidate Oasi WWF Cornacchiaia | Calambrone",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visite-musei-volterra/": {
+  "email": "info@involterra.com",
+  "fine": "2026-12-19",
+  "hash": "604d1dd091968f510c6b66837ad8ca46f3c95d8e",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-15T08:18:06+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Volterra, centro storico, Volterra",
+  "orario": "10:00–13:00",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visite guidate all’Anfiteatro che non c’era | Volterra",
   "v": 4,
   "verifica": false
  },
@@ -2193,6 +4705,48 @@
   "sito": "http://www.museivaldicecina.it/it/guerrieri_artigiani_pomarance.php",
   "telefono": "0588 62089",
   "titolo": "Visite alla mostra permanente dei Principi Guerrieri a Casa Bicocchi | Pomarance",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/walking-tour-a-natale-a-volterra/": {
+  "email": "info@volterratur.it",
+  "fine": "2027-01-06",
+  "hash": "58ae9ff5d0a9ac98cea997f0672522fd7f8631b3",
+  "inizio": "2026-12-24",
+  "lastmod": "2026-12-09T16:55:57+00:00",
+  "letta": "2026-12-25",
+  "luogo": "centro storico Volterra, centro storico, Volterra",
+  "orario": "11:30–12:30",
+  "periodi": [
+   [
+    "2026-12-24",
+    "2027-01-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588 86099",
+  "titolo": "Volterra Walking Tour a Natale",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/wine-fashion-nelle-terre-pisa/": {
+  "email": "",
+  "fine": "2026-12-20",
+  "hash": "02d3c309a0a41d7dadbbe04917d48cf456c81249",
+  "inizio": "2026-12-19",
+  "lastmod": "2026-12-14T10:24:25+00:00",
+  "letta": "2026-12-25",
+  "luogo": "Centro storico Terricciola, centro, piazze e luoghi limitrofi, Terricciola",
+  "orario": "11:00–20:00",
+  "periodi": [
+   [
+    "2026-12-19",
+    "2026-12-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Natale a Terricciola",
   "v": 4,
   "verifica": false
  }
