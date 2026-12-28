@@ -423,5 +423,15 @@
   "luogo": "Hotel Galilei, Via darsena, 1",
   "assente": true,
   "verificato": "2026-12-24"
+ },
+ "piazza monti treggiaia|pontedera": {
+  "luogo": "Piazza Monti, Treggiaia",
+  "file": "piazza-monti-treggiaia-xmz0ab.jpg",
+  "titolo": "Treggiaia",
+  "autore": "Nuada",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Teggiaia04.JPG",
+  "verificato": "2026-12-28"
  }
 }
