@@ -903,5 +903,160 @@
   "comune": "Collesalvetti",
   "assente": true,
   "verificato": "2026-12-23"
+ },
+ "san miniato": {
+  "comune": "San Miniato",
+  "assente": true,
+  "verificato": "2026-12-28"
+ },
+ "montespertoli": {
+  "comune": "Montespertoli",
+  "file": "paese-montespertoli-1ytem16.jpg",
+  "titolo": "Montespertoli",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:MontespertoliPanorama2.jpg",
+  "verificato": "2026-12-28"
+ },
+ "scansano": {
+  "comune": "Scansano",
+  "file": "paese-scansano-1n2ddxo.jpg",
+  "titolo": "Scansano",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:ScansanoPanorama3.jpg",
+  "verificato": "2026-12-28"
+ },
+ "cerreto guidi": {
+  "comune": "Cerreto Guidi",
+  "file": "paese-cerreto-guidi-4hior3.jpg",
+  "titolo": "Cerreto Guidi",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:CerretoGuidiPanorama3_(retouched).JPG",
+  "verificato": "2026-12-28"
+ },
+ "castelnuovo di garfagnana": {
+  "comune": "Castelnuovo di Garfagnana",
+  "file": "paese-castelnuovo-di-garfagnana-d10wty.jpg",
+  "titolo": "Castelnuovo di Garfagnana",
+  "autore": "sailko",
+  "licenza": "CC BY 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Rocca_aroistesca%2C_esterno_03.JPG",
+  "verificato": "2026-12-28"
+ },
+ "pieve fosciana": {
+  "comune": "Pieve Fosciana",
+  "file": "paese-pieve-fosciana-1tzqecz.jpg",
+  "titolo": "Pieve Fosciana",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:PieveFoscianaPanorama3.jpg",
+  "verificato": "2026-12-28"
+ },
+ "riparbella": {
+  "comune": "Riparbella",
+  "file": "paese-riparbella-2srac.jpg",
+  "titolo": "Riparbella",
+  "autore": "Tyrrhenus",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Comune_Riparbella_Pisa.jpg",
+  "verificato": "2026-12-28"
+ },
+ "radicofani": {
+  "comune": "Radicofani",
+  "file": "paese-radicofani-16q07dz.jpg",
+  "titolo": "Radicofani",
+  "autore": "Vinattieri Matteo",
+  "licenza": "CC BY 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Panorama_da_Castell'Azzara_(GR).JPG",
+  "verificato": "2026-12-28"
+ },
+ "pitigliano": {
+  "comune": "Pitigliano",
+  "file": "paese-pitigliano-115j579.jpg",
+  "titolo": "Pitigliano",
+  "autore": "Clemens M. Brandstetter, Buers",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Pitigliano_Cmb.JPG",
+  "verificato": "2026-12-28"
+ },
+ "scarlino": {
+  "comune": "Scarlino",
+  "file": "paese-scarlino-lcex5q.jpg",
+  "titolo": "Scarlino",
+  "autore": "LigaDue",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:ScarlinoPanorama.JPG",
+  "verificato": "2026-12-28"
+ },
+ "peccioli": {
+  "comune": "Peccioli",
+  "file": "paese-peccioli-1rjw9st.jpg",
+  "titolo": "Peccioli",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:PeccioliPanorama2.jpg",
+  "verificato": "2026-12-28"
+ },
+ "castel del piano": {
+  "comune": "Castel del Piano",
+  "file": "paese-castel-del-piano-1dsnugy.jpg",
+  "titolo": "Castel del Piano",
+  "autore": "User:Alienautic",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castel_del_Piano_veduta.JPG",
+  "verificato": "2026-12-28"
+ },
+ "castagneto carducci": {
+  "comune": "Castagneto Carducci",
+  "file": "paese-castagneto-carducci-1fmsxpw.jpg",
+  "titolo": "Castagneto Carducci",
+  "autore": "Cassanma at Italian Wikipedia",
+  "licenza": "Public domain",
+  "licenzaUrl": "",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castagneto_008.jpg",
+  "verificato": "2026-12-28"
+ },
+ "magliano in toscana": {
+  "comune": "Magliano in Toscana",
+  "file": "paese-magliano-in-toscana-a14hfg.jpg",
+  "titolo": "Magliano in Toscana",
+  "autore": "LigaDue",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:MaglianoInToscanaPanorama1.JPG",
+  "verificato": "2026-12-28"
+ },
+ "pieve a nievole": {
+  "comune": "Pieve a Nievole",
+  "file": "paese-pieve-a-nievole-xgdi86.jpg",
+  "titolo": "Pieve a Nievole",
+  "autore": "User:Fluctuat",
+  "licenza": "CC BY 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Veduta_Pieve_a_Nievole.jpg",
+  "verificato": "2026-12-28"
+ },
+ "marciana marina": {
+  "comune": "Marciana Marina",
+  "file": "paese-marciana-marina-1rxvs6y.jpg",
+  "titolo": "Marciana Marina",
+  "autore": "Sailko",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Marciana_marina%2C_veduta_da_marciana.jpg",
+  "verificato": "2026-12-28"
  }
 }
