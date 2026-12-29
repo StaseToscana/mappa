@@ -1058,5 +1058,20 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "paginaUrl": "https://commons.wikimedia.org/wiki/File:Marciana_marina%2C_veduta_da_marciana.jpg",
   "verificato": "2026-12-28"
+ },
+ "anghiari": {
+  "comune": "Anghiari",
+  "file": "paese-anghiari-vfik8e.jpg",
+  "titolo": "Anghiari",
+  "autore": "Luca Aless",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Anghiari_-_Veduta_04.jpg",
+  "verificato": "2026-12-29"
+ },
+ "orbetello": {
+  "comune": "Orbetello",
+  "assente": true,
+  "verificato": "2026-12-29"
  }
 }
