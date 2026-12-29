@@ -41,6 +41,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/2-birra-in-borgo-montescudaio/": {
+  "email": "info@borghipiubelliditalia.it",
+  "fine": "2026-06-20",
+  "hash": "d94b5d92d1bb0463093369167c095f98ef326c31",
+  "inizio": "2026-06-20",
+  "lastmod": "2026-06-12T04:58:34+00:00",
+  "letta": "2026-12-29",
+  "luogo": "casale marittimo, Strada Provinciale Camminata, 5, 56040 , Casale Marittimo PI",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2026-06-20",
+    "2026-06-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Notte Romantica a Casale Marittimo",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/40esima-sagra-della-castagna/": {
   "email": "",
   "fine": "2026-10-18",
@@ -59,6 +80,69 @@
   "sito": "",
   "telefono": "",
   "titolo": "Sagra della Castagna | Calci",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/56033-festival-musical-teatrale-a-capannoli/": {
+  "email": "",
+  "fine": "2026-08-05",
+  "hash": "572b8467d2a99eecdd06a374b03ae300a999b0af",
+  "inizio": "2026-08-05",
+  "lastmod": "2026-08-05T08:11:46+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza della repubblica, Piazza della Repubblica, Capannoli",
+  "orario": "20:30–23:30",
+  "periodi": [
+   [
+    "2026-08-05",
+    "2026-08-05"
+   ]
+  ],
+  "sito": "https://vivicapannoli.it/",
+  "telefono": "",
+  "titolo": "56033 Aperishow Festival a Capannoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/69254/": {
+  "email": "",
+  "fine": "2026-07-11",
+  "hash": "17233b09c63f6187319bed3fffd77a027bc18c04",
+  "inizio": "2026-07-07",
+  "lastmod": "2026-07-07T07:34:51+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Peccioli, centro storico, Peccioli",
+  "orario": "19:00–23:30",
+  "periodi": [
+   [
+    "2026-07-07",
+    "2026-07-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Jazz Peccioli – The New Orleans Experience",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/71735/": {
+  "email": "",
+  "fine": "2026-07-24",
+  "hash": "4640a19a00c20161942ac81696268af76c8abd6d",
+  "inizio": "2026-07-24",
+  "lastmod": "2026-07-21T09:03:20+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza dei Miracoli, Pisa",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-24",
+    "2026-07-24"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Accordo di Stelle in Piazza dei Miracoli: danza con Roberto Bolle e musica con Giovanni Allevi",
   "v": 4,
   "verifica": false
  },
@@ -101,6 +185,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Ecofestival A piedi nudi | Santa Luce",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/agrifiera-fiera-dei-cavalli-riparbella/": {
+  "email": "",
+  "fine": "2026-08-03",
+  "hash": "fbc768abc5ad756537cf75b0f31bc59d6f3b409e",
+  "inizio": "2026-08-03",
+  "lastmod": "2026-08-03T07:49:59+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Riparbella, centro storico, Riparbella",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-08-03",
+    "2026-08-03"
+   ]
+  ],
+  "sito": "https://www.prolocoriparbella.it/",
+  "telefono": "",
+  "titolo": "Agrifiera | Riparbella",
   "v": 4,
   "verifica": false
  },
@@ -464,6 +569,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/aperture-visite-guidate-badia-di-san-savino-cascina/": {
+  "email": "",
+  "fine": "2026-07-11",
+  "hash": "2250b951e91edb0d0db49c4311a19d7658d8147f",
+  "inizio": "2026-07-11",
+  "lastmod": "2026-07-10T09:07:33+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Montione Badia, Via Tosco Romagnola, Montione Badia",
+  "orario": "19:30–23:00",
+  "periodi": [
+   [
+    "2026-07-11",
+    "2026-07-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Cena in bianco alla Badia di San Savino | Montione",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/archi-lab-visita-guidata-allarchivio-storico-di-vicopisano/": {
   "email": "",
   "fine": "2026-11-28",
@@ -566,6 +692,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Mostra “Arte Vinile” a San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/artinsolite-ciclo-di-mostre-arte-lajatico/": {
+  "email": "info@teatrodelsilenzio.it",
+  "fine": "2026-07-14",
+  "hash": "333b3e524b2544c8510b7fbdd31837cec6b7d660",
+  "inizio": "2026-07-14",
+  "lastmod": "2026-07-11T15:19:51+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Lajatico, Piazza Vittorio Veneto, Lajatico",
+  "orario": "21:15–22:30",
+  "periodi": [
+   [
+    "2026-07-14",
+    "2026-07-14"
+   ]
+  ],
+  "sito": "https://www.teatrodelsilenzio.it/artinsolite-il-progetto/",
+  "telefono": "",
+  "titolo": "“Artinsolite” arte contemporanea | Lajatico",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/aspettando-la-battaglia-cascina-ad-1364-cascina/": {
+  "email": "",
+  "fine": "2025-07-06",
+  "hash": "fbf7ece2b06382287b2c926117a88edcc9d7a92a",
+  "inizio": "2025-07-04",
+  "lastmod": "2026-06-18T15:24:18+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Cascina, Corso Matteotti, Cascina",
+  "orario": "",
+  "periodi": [
+   [
+    "2025-07-04",
+    "2025-07-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 719291",
+  "titolo": "Cascina AD 1364: Aspettando la Battaglia – ANNULLATA NEL 2026",
   "v": 4,
   "verifica": false
  },
@@ -750,6 +918,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "“Banksy e la street art” agli Arsenali Repubblicani di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/beeriver-primavera-pisa/": {
+  "email": "info@leopolda.it",
+  "fine": "2026-06-13",
+  "hash": "a39cdff4a9fa42d496410046d38c586dd82b1f3b",
+  "inizio": "2026-06-12",
+  "lastmod": "2026-06-10T10:47:13+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Calci, Piazza Garibaldi, Calci",
+  "orario": "19:00–23:59",
+  "periodi": [
+   [
+    "2026-06-12",
+    "2026-06-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.21531",
+  "titolo": "Beeriver on tour | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -963,6 +1152,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/calci-stelle-terricciola/": {
+  "email": "",
+  "fine": "2026-08-02",
+  "hash": "9f8f9ff4b49b9b6c8395922f0007fae1fa44617d",
+  "inizio": "2026-08-02",
+  "lastmod": "2026-08-02T07:59:42+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Terricciola, centro, piazze e luoghi limitrofi, Terricciola",
+  "orario": "18:00–23:45",
+  "periodi": [
+   [
+    "2026-08-02",
+    "2026-08-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.65651",
+  "titolo": "Le Notti del Vino | Terricciola",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/calici-di-etruria-a-volterra/": {
   "email": "",
   "fine": "2026-09-12",
@@ -981,6 +1191,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Calici di Etruria a Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/cambia-menti-festival-del-pensare/": {
+  "email": "info@pensiamoinsieme.org",
+  "fine": "2026-07-26",
+  "hash": "d629675df325d1a256f0fd8386f08ca4761e55ba",
+  "inizio": "2026-07-26",
+  "lastmod": "2026-07-26T08:16:54+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico, Piazzale Belvedere, Montescudaio",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-26",
+    "2026-07-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0586 652412 – 338",
+  "titolo": "Festival del pensare | Casale Marittimo e Montescudaio",
   "v": 4,
   "verifica": false
  },
@@ -1068,6 +1299,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/cantina-jazz-le-mille-e-una-note-pisa/": {
+  "email": "",
+  "fine": "2026-07-08",
+  "hash": "b981be253d561684fb0693fd14c5da60722ead99",
+  "inizio": "2026-07-08",
+  "lastmod": "2026-06-11T07:07:46+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Cinema Arsenale, Via San Martino, angolo Via Scaramucci, Pisa",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-08",
+    "2026-07-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "320 8787288",
+  "titolo": "Cantina Jazz – Mercoledì di Emozioni",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/cantina-jazz/": {
   "email": "",
   "fine": "2026-10-10",
@@ -1149,6 +1401,27 @@
   "sito": "",
   "telefono": "0587.65651",
   "titolo": "In Cantina a Terricciola",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/cantine-in-musica-a-terricciola/": {
+  "email": "visitterricciola@comune.terricciola.pi.it",
+  "fine": "2026-09-19",
+  "hash": "5b2d75470865c14663a68aa456f8636019c91649",
+  "inizio": "2026-09-19",
+  "lastmod": "2026-08-09T04:58:21+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Soiana, Via degli Olivi, Terricciola",
+  "orario": "17:30–19:30",
+  "periodi": [
+   [
+    "2026-09-19",
+    "2026-09-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Cantine in Musica a Terricciola",
   "v": 4,
   "verifica": false
  },
@@ -1322,6 +1595,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/caseifici-aperti/": {
+  "email": "comunicazione@caseificiobusti.it",
+  "fine": "2026-05-30",
+  "hash": "eae06726e50d17c33e3138e97feffd06ceb63f37",
+  "inizio": "2026-05-30",
+  "lastmod": "2026-07-20T08:51:01+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Caseificio Busti, Via Marconi, 10, Acciaiolo di Fauglia",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-05-30",
+    "2026-05-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "349 6057457",
+  "titolo": "Caseifici aperti | Terre di Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/castagnalandia-castelnuovo-val-di-cecina/": {
   "email": "utc@comune.castelnuovo.pi.it",
   "fine": "2026-10-25",
@@ -1340,6 +1634,27 @@
   "sito": "",
   "telefono": "329 6503747",
   "titolo": "Castagnalandia, sagra della Castagna a Castelnuovo Val di Cecina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/castelfranco-in-gioco/": {
+  "email": "ass.ediati@gmail.com",
+  "fine": "2026-07-11",
+  "hash": "af7fb6db6f8daaa779e73106f7f4ea2b3151fae3",
+  "inizio": "2026-07-10",
+  "lastmod": "2026-07-21T08:12:21+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Castelfranco di Sotto, Corso Remo Bertoncini, Castelfranco di Sotto",
+  "orario": "19:00–22:30",
+  "periodi": [
+   [
+    "2026-07-10",
+    "2026-07-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Let’s Monday a Castelfranco",
   "v": 4,
   "verifica": false
  },
@@ -1432,6 +1747,48 @@
   "ko": true,
   "lastmod": "2026-12-24T11:45:02+00:00",
   "letta": "2026-12-24"
+ },
+ "https://www.terredipisa.it/events/cena-in-bianco-peccioli/": {
+  "email": "",
+  "fine": "2025-07-26",
+  "hash": "d7b640829760641597351fe1696a7b1256d85bbd",
+  "inizio": "2025-07-26",
+  "lastmod": "2026-07-10T11:23:14+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Peccioli, Via Roma, Peccioli",
+  "orario": "19:00–23:30",
+  "periodi": [
+   [
+    "2025-07-26",
+    "2025-07-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Cena in bianco | Peccioli – ANNULLATA NEL 2026",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/cena-in-bianco-pisa/": {
+  "email": "cenainbiancopisa@gmail.com",
+  "fine": "2026-07-04",
+  "hash": "65d1b31bf2ebf42dce75e0df26d21a91486b290d",
+  "inizio": "2026-07-04",
+  "lastmod": "2026-06-20T09:01:07+00:00",
+  "letta": "2026-12-29",
+  "luogo": "PIazza delle Baleari, Marina di Pisa",
+  "orario": "20:30–23:30",
+  "periodi": [
+   [
+    "2026-07-04",
+    "2026-07-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Cena in bianco | Marina di Pisa",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/cena-in-borgo-e-cena-in-bianco-marti/": {
   "email": "prolocom@gmail.com",
@@ -1698,6 +2055,27 @@
   "sito": "http://www.egitto.sma.unipi.it/",
   "telefono": "050.598647",
   "titolo": "Visite guidate alle Collezioni Egittologiche | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/collinarea-festival-casciana-terme-lari/": {
+  "email": "info@collinarea.it",
+  "fine": "2026-08-01",
+  "hash": "08d0e7d6c4f8ee9363ad541a923f274dd1569cdb",
+  "inizio": "2026-08-01",
+  "lastmod": "2026-08-01T06:20:29+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Lari, centro, piazze e luoghi limitrofi, Lari",
+  "orario": "20:00–23:00",
+  "periodi": [
+   [
+    "2026-08-01",
+    "2026-08-01"
+   ]
+  ],
+  "sito": "https://www.collinarea.it/",
+  "telefono": "0587.090545",
+  "titolo": "Collinarea Festival | Lari",
   "v": 4,
   "verifica": false
  },
@@ -2095,6 +2473,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/divino-calice-pomarance/": {
+  "email": "propomarance@gmail.com",
+  "fine": "2026-08-06",
+  "hash": "a3b2936c1fa216d74c1125bf9046c674f39ab7d4",
+  "inizio": "2026-08-06",
+  "lastmod": "2026-07-22T06:08:01+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pomarance, centro, piazze e luoghi limitrofi, Pomarance",
+  "orario": "18:00–23:30",
+  "periodi": [
+   [
+    "2026-08-06",
+    "2026-08-06"
+   ]
+  ],
+  "sito": "https://prolocopomarance.it/",
+  "telefono": "3493754219",
+  "titolo": "Divino Calice | Pomarance",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/domenica-a-teatro-cascina/": {
   "email": "info@lacittadelteatro.it",
   "fine": "2027-03-21",
@@ -2196,6 +2595,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Estate a Terricciola",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/eclissi-parziale-di-sole-a-peccioli/": {
+  "email": "",
+  "fine": "2026-08-12",
+  "hash": "6574dd5cb2a654870cf475fa5e7dd6e29c309501",
+  "inizio": "2026-08-12",
+  "lastmod": "2026-08-05T10:14:52+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Palazzo Senza Tempo, Via Carraia, 13, Peccioli",
+  "orario": "18:00–20:30",
+  "periodi": [
+   [
+    "2026-08-12",
+    "2026-08-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Eclissi parziale di sole nelle Terre di Pisa",
   "v": 4,
   "verifica": false
  },
@@ -2551,6 +2971,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/estate-a-ponsacco/": {
+  "email": "",
+  "fine": "2026-07-16",
+  "hash": "a2454ab9f6d92cfc9f2031f6133ae35d1e693ca4",
+  "inizio": "2026-07-16",
+  "lastmod": "2026-07-10T08:37:00+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Ponsacco, Piazza D'Appiano, Ponsacco",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-16",
+    "2026-07-16"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Estate a Ponsacco",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/estate-a-pontedera/": {
   "email": "info@visitvaldera.eu",
   "fine": "2026-09-30",
@@ -2693,6 +3134,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/estate-amaranto-montecastello/": {
+  "email": "info@montecastelloinfesta.it",
+  "fine": "2026-08-10",
+  "hash": "3979cf6802dc0a2bbdcab2ecc61a32be59c774d5",
+  "inizio": "2026-08-10",
+  "lastmod": "2026-07-29T08:12:17+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Montecastello, Piazza Malaspina, 6, 56025 Montecastello PI, Montecastello",
+  "orario": "20:00–23:30",
+  "periodi": [
+   [
+    "2026-08-10",
+    "2026-08-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Cena in bianco sotto le stelle a Montecastello",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/estate-bientina/": {
   "email": "ufficiostampa@comune.bientina.pi.it",
   "fine": "2026-09-27",
@@ -2753,6 +3215,43 @@
   "sito": "",
   "telefono": "0586 1880769",
   "titolo": "Estate a Casale Marittimo",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/estate-casciana-terme/": {
+  "email": "",
+  "fine": "2026-06-27",
+  "hash": "6530ed8763c2bc1f4d436bddbcc3eb979d1e24e9",
+  "inizio": "2026-06-13",
+  "lastmod": "2026-06-18T06:28:54+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza Garibaldi, Casciana Terme",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-06-06",
+    "2026-06-06"
+   ],
+   [
+    "2026-06-13",
+    "2026-06-13"
+   ],
+   [
+    "2026-06-20",
+    "2026-06-20"
+   ],
+   [
+    "2026-06-27",
+    "2026-06-27"
+   ],
+   [
+    "2026-07-04",
+    "2026-07-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.646258",
+  "titolo": "Giugno e luglio a Casciana Terme e Lari",
   "v": 4,
   "verifica": false
  },
@@ -2860,6 +3359,48 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/estate-in-musica-a-palazzo-blu-pisa/": {
+  "email": "",
+  "fine": "2026-09-12",
+  "hash": "977dbee887fdca0a99bcceb3cf71c23b52b2171b",
+  "inizio": "2026-09-12",
+  "lastmod": "2026-07-10T07:41:04+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Palazzo Blu, Lungarno Gambacorti, 9, Pisa",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-09-12",
+    "2026-09-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Estate in Musica a Palazzo Blu | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/estate-montecatini-val-di-cecina/": {
+  "email": "prolocomontecatinivc@gmail.com",
+  "fine": "2025-08-08",
+  "hash": "9ff1543e934bc12bcffbc01e449475d6cf7915de",
+  "inizio": "2025-08-08",
+  "lastmod": "2026-08-06T05:52:14+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Montecatini Val di Cecina, Piazza della Repubblica, Montecatini Val di Cecina",
+  "orario": "18:00–23:55",
+  "periodi": [
+   [
+    "2025-08-08",
+    "2025-08-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3485228825",
+  "titolo": "Borgo Incantando, festival degli artisti di strada | Montecatini Val di Cecina – ANNULLATO NEL 2026",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/estate-pomarance/": {
   "email": "ufficioturistico@comune.pomarance.pi.it",
   "fine": "2026-09-27",
@@ -2965,6 +3506,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/estival-sete-sois-sete-luas-pontedera-e-calcinaia/": {
+  "email": "festivalsssl@gmail.com",
+  "fine": "2026-07-21",
+  "hash": "1204d2d2d182e80620e151a84a4b4bcbe7f05ef1",
+  "inizio": "2026-07-21",
+  "lastmod": "2026-07-21T06:45:31+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Pontedera, Corso Matteotti, Pontedera",
+  "orario": "19:00–21:00",
+  "periodi": [
+   [
+    "2026-07-21",
+    "2026-07-21"
+   ]
+  ],
+  "sito": "https://festival7sois.eu/festival-2026/pontedera-5",
+  "telefono": "",
+  "titolo": "Festival Sete Sóis Sete Luas | Pontedera e Calcinaia",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/etrusco-ciclostorica-monteverdi-marittimo-pomarance/": {
   "email": "%20info@atcommunication.it",
   "fine": "2027-06-06",
@@ -3044,6 +3606,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/eventi-rocca-ripafratta/": {
+  "email": "info@ripafratta.it",
+  "fine": "2026-07-04",
+  "hash": "a873031b04e9ac1f5f8d6f04d45701a73a198d50",
+  "inizio": "2026-07-04",
+  "lastmod": "2026-06-30T15:33:59+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Rocca di Ripafratta, Via della Rocca, Ripafratta",
+  "orario": "18:00–22:00",
+  "periodi": [
+   [
+    "2026-07-04",
+    "2026-07-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Aperiveglie sul Monte Pisano a Ripafratta",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/eventi-teatro-marchionneschi-guardistallo/": {
   "email": "teatromarchionneschi@hotmail.com",
   "fine": "2026-12-31",
@@ -3112,6 +3695,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festa-bruschetta-lajatico/": {
+  "email": "info@lajaticotoscana.it",
+  "fine": "2026-06-21",
+  "hash": "a9e7165403c2d5734ea887860c383afe4888d06d",
+  "inizio": "2026-06-19",
+  "lastmod": "2026-06-11T06:54:30+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Lajatico, Piazza Vittorio Veneto, Lajatico",
+  "orario": "19:30–23:30",
+  "periodi": [
+   [
+    "2026-06-19",
+    "2026-06-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.643121",
+  "titolo": "Festa della bruschetta | Lajatico",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festa-carretto-latignano-cascina/": {
   "email": "",
   "fine": "2026-09-06",
@@ -3175,6 +3779,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festa-contadina-villa-campanile/": {
+  "email": "info@prolocovillacampanile.it",
+  "fine": "2026-08-02",
+  "hash": "b849079948c9be4ac8d17b288ee3c765a3bf65e1",
+  "inizio": "2026-08-02",
+  "lastmod": "2026-08-02T08:14:36+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Villa Campanile, Via Dori, 10, Villa Campanile",
+  "orario": "19:30–23:30",
+  "periodi": [
+   [
+    "2026-08-02",
+    "2026-08-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "349.7730948",
+  "titolo": "Festa contadina di Villa Campanile",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-dei-commercianti-bientina/": {
+  "email": "ilovebientina@gmail.com",
+  "fine": "2026-06-19",
+  "hash": "b4714a1c7aa1365cc15f8b74f752e4452297f306",
+  "inizio": "2026-06-19",
+  "lastmod": "2026-06-10T10:16:21+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Bientina, Piazza Martiri della Libertà, Bientina",
+  "orario": "18:00–23:30",
+  "periodi": [
+   [
+    "2026-06-19",
+    "2026-06-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa dei Commercianti  | Bientina",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festa-dei-primi-vicopisano/": {
   "email": "ortaccio@gmail.com",
   "fine": "2026-08-29",
@@ -3193,6 +3839,27 @@
   "sito": "",
   "telefono": "050.799165",
   "titolo": "Festa dei primi | Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-dei-ramai-montecatini-val-di-cecina/": {
+  "email": "prolocomontecatinivc@gmail.com",
+  "fine": "2026-07-05",
+  "hash": "b68b3fc16e24eeead7f6d53767ac20f8596061c2",
+  "inizio": "2026-07-05",
+  "lastmod": "2026-07-03T13:01:20+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Miniera di Camporciano, Via delle Miniere, Montecatini Val di Cecina",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-05",
+    "2026-07-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa dei Ramai | Montecatini Val di Cecina",
   "v": 4,
   "verifica": false
  },
@@ -3259,6 +3926,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festa-del-patrono-san-lorenzo-e-palio-guardistallo/": {
+  "email": "",
+  "fine": "2026-08-10",
+  "hash": "2d0088f001cba5df161437aeb45161186b8ba2d4",
+  "inizio": "2026-08-09",
+  "lastmod": "2026-08-13T12:46:11+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Guardistallo, Piazza del Castello, Guardistallo",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-08-09",
+    "2026-08-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0586.650375",
+  "titolo": "Festa di San Lorenzo | Guardistallo",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festa-del-pesce-uliveto-terme/": {
   "email": "",
   "fine": "2026-08-23",
@@ -3280,6 +3968,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festa-del-solstizio-medievale-montecatini-val-di-cecina/": {
+  "email": "",
+  "fine": "2026-06-21",
+  "hash": "4e6295ad22e8d4c7d33102cfaa4e8715a532e1f3",
+  "inizio": "2026-06-20",
+  "lastmod": "2026-06-18T12:44:08+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Montecatini Val di Cecina, Piazza della Repubblica, Montecatini Val di Cecina",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-06-20",
+    "2026-06-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa del Solstizio Medievale | Montecatini Val di Cecina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-del-teatro-san-miniato/": {
+  "email": "",
+  "fine": "2026-07-30",
+  "hash": "8a18f2fbb66992eff40bc774ca09153c5bb7df3b",
+  "inizio": "2026-07-30",
+  "lastmod": "2026-07-30T09:14:26+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-30",
+    "2026-07-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa del Teatro “Dramma Popolare” | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festa-del-vino-montescudaio/": {
   "email": "info@consorziovinomontescudaiodoc.it",
   "fine": "2026-10-04",
@@ -3298,6 +4028,27 @@
   "sito": "http://www.consorziovinomontescudaiodoc.it/",
   "telefono": "0586 651631",
   "titolo": "Festa del Vino Montescudaio DOC",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-della-birra-artigianale-vicopisano/": {
+  "email": "",
+  "fine": "2026-07-05",
+  "hash": "e6d708278cfd688cd2d5b9aff5a0a7369bb4fa81",
+  "inizio": "2026-07-03",
+  "lastmod": "2026-06-19T06:24:37+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Vicopisano, centro, piazze e luoghi limitrofi, Vicopisano",
+  "orario": "18:00–23:30",
+  "periodi": [
+   [
+    "2026-07-03",
+    "2026-07-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 799175",
+  "titolo": "Festa della birra artigianale | Vicopisano",
   "v": 4,
   "verifica": false
  },
@@ -3611,6 +4362,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festa-maiale-birra-latignano-cascina/": {
+  "email": "",
+  "fine": "2026-07-19",
+  "hash": "1774d7bc5bd76cc00997b4223dd19b984897dc67",
+  "inizio": "2026-07-18",
+  "lastmod": "2026-07-18T11:02:20+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Spazio Fiere, Via Ciro Menotti, Latignano",
+  "orario": "19:30–23:30",
+  "periodi": [
+   [
+    "2026-07-18",
+    "2026-07-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa del maiale e della birra | Latignano di Cascina",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festa-medievale-vicopisano/": {
   "email": "info@festamedievalevicopisano.it",
   "fine": "2026-09-06",
@@ -3692,6 +4464,32 @@
   "sito": "",
   "telefono": "050.788079",
   "titolo": "Festa dell’olio novo | Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-paesana-di-orciano-pisano/": {
+  "ko": true,
+  "lastmod": "2026-08-09T15:21:33+00:00",
+  "letta": "2026-12-29"
+ },
+ "https://www.terredipisa.it/events/festa-san-jacopo-vicopisano/": {
+  "email": "",
+  "fine": "2026-07-26",
+  "hash": "f76580873c9d5ca449a143dab36ba77ba236964c",
+  "inizio": "2026-07-26",
+  "lastmod": "2026-07-26T07:48:46+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Chiesa San Jacopo in Lupeta, Chiesa di San Jacopo, San Jacopo in Lupeta",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-26",
+    "2026-07-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa di San Jacopo | Vicopisano",
   "v": 4,
   "verifica": false
  },
@@ -3867,6 +4665,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festival-delle-colline-geotermiche/": {
+  "email": "info@officinepapage.it",
+  "fine": "2026-07-11",
+  "hash": "899ffc9c8e1303687d57d8b312f31b19e0528a84",
+  "inizio": "2026-07-11",
+  "lastmod": "2026-07-20T10:14:34+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pomarance, centro, piazze e luoghi limitrofi, Pomarance",
+  "orario": "19:00–23:30",
+  "periodi": [
+   [
+    "2026-07-11",
+    "2026-07-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "058862089",
+  "titolo": "Festival delle Colline Geotermiche",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festival-estate-san-martino/": {
   "email": "",
   "fine": "2026-11-01",
@@ -3885,6 +4704,69 @@
   "sito": "",
   "telefono": "338 5271841",
   "titolo": "“L’Estate di San Martino: Festival di teatro amatoriale” | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festival-filo-di-identita/": {
+  "email": "",
+  "fine": "2026-07-12",
+  "hash": "9e7404836ae3888eabde0da0a715cd126d9a7f6b",
+  "inizio": "2026-07-06",
+  "lastmod": "2026-06-19T07:17:22+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-06",
+    "2026-07-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festival “Filo di identità”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festival-internazionale-del-teatro-di-figura-san-miniato/": {
+  "email": "teatrodistrada@terzostudio.it",
+  "fine": "2026-06-21",
+  "hash": "b036f583e09bd533cb3f217d531cbfeeabd412f7",
+  "inizio": "2026-06-19",
+  "lastmod": "2026-06-09T09:31:02+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2026-06-19",
+    "2026-06-21"
+   ]
+  ],
+  "sito": "http://www.terzostudio.it/festival/la-luna-e-azzurra/",
+  "telefono": "0571.487058",
+  "titolo": "Festival del Teatro di Figura “La Luna è Azzurra” | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festival-internazionale-del-teatro-romano-volterra/": {
+  "email": "info@teatroromanovolterra.it",
+  "fine": "2026-08-08",
+  "hash": "fcb71eaac8fb546ccf51705307b42bde1d736cc7",
+  "inizio": "2026-08-06",
+  "lastmod": "2026-08-06T06:01:38+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Teatro Romano, Piazza Caduti nei Lager Nazisti, Volterra",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-08-06",
+    "2026-08-08"
+   ]
+  ],
+  "sito": "https://www.teatroromanovolterra.it/",
+  "telefono": "3475972883",
+  "titolo": "Festival Internazionale del Teatro Romano di Volterra",
   "v": 4,
   "verifica": false
  },
@@ -3990,6 +4872,69 @@
   "sito": "",
   "telefono": "",
   "titolo": "Festival “Statale 439” – Buti",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festival-toscano-musica-antica/": {
+  "email": "info@ftma.it",
+  "fine": "2026-07-10",
+  "hash": "4bd94eaa589d31c290651bed0e22bbfcd53ffa17",
+  "inizio": "2026-07-05",
+  "lastmod": "2026-07-05T09:03:40+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Chiostro della Sapienza, Via Curtatone e Montanara, Pisa",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2026-07-05",
+    "2026-07-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.941144",
+  "titolo": "Festival Toscano di Musica Antica | Pisa, Calci e Vicopisano",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/festival-tra-terra-e-stelle/": {
+  "email": "semivolanti@gmail.com",
+  "fine": "2026-08-14",
+  "hash": "893ef4792c2960b740920fd3407ce8c99107a0cc",
+  "inizio": "2026-08-14",
+  "lastmod": "2026-08-04T09:16:27+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Terre di Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "20:30–22:30",
+  "periodi": [
+   [
+    "2026-08-14",
+    "2026-08-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3203839434",
+  "titolo": "Festival “Tra Terra e Stelle”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festival-undici-lune-peccioli/": {
+  "email": "",
+  "fine": "2026-07-30",
+  "hash": "b3e1ce84fa3254608fdb119bed340a9971020935",
+  "inizio": "2026-07-30",
+  "lastmod": "2026-07-29T10:24:50+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Anfiteatro Fonte Mazzola,  Strada Vicinale delle Serre, 20, Peccioli",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-30",
+    "2026-07-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festival “Undici Lune” | Peccioli",
   "v": 4,
   "verifica": false
  },
@@ -4140,6 +5085,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/fiera-di-santermolao-festa-patronale-di-calci/": {
+  "email": "",
+  "fine": "2026-08-03",
+  "hash": "beccffc57f856a33b47fb3f211e9adafd439889f",
+  "inizio": "2026-08-03",
+  "lastmod": "2026-08-03T07:52:55+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Calci, Piazza Garibaldi, Calci",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-08-03",
+    "2026-08-03"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Fiera di Sant’Ermolao -Festa patronale di Calci",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/fiera-fischi-campanelle-pontedera-la-rotta/": {
   "email": "",
   "fine": "2026-09-20",
@@ -4158,6 +5124,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Fiera dei fischi e delle campanelle e Sagra del bombolone  | La Rotta",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/fiera-nazionale-degli-uccelli-capannoli/": {
+  "email": "info@fieranazionaledegliuccelli.it",
+  "fine": "2026-09-13",
+  "hash": "cdf367da7aef4f0dd62dac40140da02f41bb9f9e",
+  "inizio": "2026-09-13",
+  "lastmod": "2026-08-05T07:36:56+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Parco Villa Baciocchi, Via Volterrana, Capannoli",
+  "orario": "07:00–23:00",
+  "periodi": [
+   [
+    "2026-09-13",
+    "2026-09-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 606245",
+  "titolo": "Fiera Nazionale degli Uccelli | Capannoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/fiera-paesana-fauglia/": {
+  "email": "",
+  "fine": "2026-08-07",
+  "hash": "b26c9e5d528650d7f3b61a91ded68cea9d55e541",
+  "inizio": "2026-08-07",
+  "lastmod": "2026-08-06T09:06:22+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Fauglia, Piazza Trento e Trieste, Fauglia",
+  "orario": "17:00–23:30",
+  "periodi": [
+   [
+    "2026-08-07",
+    "2026-08-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa paesana | Fauglia",
   "v": 4,
   "verifica": false
  },
@@ -4266,6 +5274,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/fuochi-di-san-giovanni-san-miniato/": {
+  "email": "comitatomanifestazioni.s.miniato@gmail.com",
+  "fine": "2026-06-23",
+  "hash": "577ef0a0ad98198752f81987f6199280302ad2b3",
+  "inizio": "2026-06-23",
+  "lastmod": "2026-06-22T09:11:36+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "20:00–23:30",
+  "periodi": [
+   [
+    "2026-06-23",
+    "2026-06-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Fuochi di San Giovanni | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/ganza-gravel-bici-forcoli-palaia/": {
+  "email": "",
+  "fine": "2026-09-20",
+  "hash": "50c7327675debdfb7aa4e88e1f97ea4b30bb06d4",
+  "inizio": "2026-09-19",
+  "lastmod": "2026-08-04T08:20:31+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Anfiteatro Fonte Mazzola,  Strada Vicinale delle Serre, 20, Peccioli",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-09-19",
+    "2026-09-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Ganza Gravel nelle Terre di Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/giardino-sonoro-di-ghizzano-peccioli/": {
   "email": "info@tenutadighizzanoresort.it",
   "fine": "2026-09-27",
@@ -4326,6 +5376,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Gioco del Mulino | Calci",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/gioco-del-ponte-pisa/": {
+  "email": "",
+  "fine": "2026-06-27",
+  "hash": "c655db42b27173fc419b8dbef33d1c11213eb67f",
+  "inizio": "2026-06-27",
+  "lastmod": "2026-06-22T09:31:20+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "16:00–23:00",
+  "periodi": [
+   [
+    "2026-06-27",
+    "2026-06-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Gioco del Ponte | Giugno Pisano",
   "v": 4,
   "verifica": false
  },
@@ -4557,6 +5628,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Giornata nazionale dei Locali Storici d’Italia | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/giornata-oasi-wwf-tirrenia-calambrone-pisa/": {
+  "email": "",
+  "fine": "2026-06-02",
+  "hash": "f10eaeed24c0b41cb874a2b738dc2629c4ef2c4f",
+  "inizio": "2026-06-02",
+  "lastmod": "2026-07-07T10:32:11+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Oasi WWF Bosco Cornacchiaia, Vione dei Porcari, Calambrone",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-06-02",
+    "2026-06-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "La Primavera delle Oasi WWF",
   "v": 4,
   "verifica": false
  },
@@ -5043,6 +6135,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/i-suoni-di-sillene-festival-itinerante-nelle-terre-delle-acque-casciana-terme/": {
+  "email": "",
+  "fine": "2026-08-11",
+  "hash": "114594c899ae3dc352f526e9c3f43bf7bf907892",
+  "inizio": "2026-08-11",
+  "lastmod": "2026-08-09T22:32:16+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Casciana Terme, Piazza Garibaldi, Casciana Terme",
+  "orario": "21:15–23:15",
+  "periodi": [
+   [
+    "2026-08-11",
+    "2026-08-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "344 0599683",
+  "titolo": "I Suoni di Sillene”, Festival itinerante nelle Terre delle Acque | Casciana Terme",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/i-venerdi-in-rocca-santa-maria-a-monte/": {
+  "email": "musei@comune.santamariaamonte.pi.it",
+  "fine": "2026-07-10",
+  "hash": "62950bef7a30e49612f676e5a75929f4a3bd0b93",
+  "inizio": "2026-07-10",
+  "lastmod": "2026-07-05T09:35:30+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-10",
+    "2026-07-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3333495168",
+  "titolo": "Venerdì in Rocca a Santa Maria a Monte",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/il-cinema-della-normale-pisa/": {
   "email": "",
   "fine": "2026-09-15",
@@ -5082,6 +6216,31 @@
   "sito": "",
   "telefono": "",
   "titolo": "Il futuro ha una grande memoria. Dai Cray ai prossimi supercomputer per l’intelligenza artificiale",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/il-giugno-pisano/": {
+  "email": "",
+  "fine": "2026-06-30",
+  "hash": "656ccfb9b9574c358518686bf0c2c327422d4b68",
+  "inizio": "2026-06-11",
+  "lastmod": "2026-06-12T09:19:42+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-06-04",
+    "2026-06-05"
+   ],
+   [
+    "2026-06-11",
+    "2026-06-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Il Giugno Pisano",
   "v": 4,
   "verifica": false
  },
@@ -5232,6 +6391,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/io-vado-a-orciano-pisano/": {
+  "email": "",
+  "fine": "2026-07-19",
+  "hash": "7ed964cf9b84aac2cda77819304ebe2655fa4373",
+  "inizio": "2026-07-18",
+  "lastmod": "2026-07-18T11:01:59+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Via Piano della Tora, Orciano Pisano",
+  "orario": "19:30–23:45",
+  "periodi": [
+   [
+    "2026-07-18",
+    "2026-07-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festival musicale “Io vado a Orciano Pisano”",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/jazz-in-macelleria-san-miniato/": {
   "email": "",
   "fine": "2026-10-25",
@@ -5332,6 +6512,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/la-gloriosa-pisa/": {
+  "email": "",
+  "fine": "2026-06-25",
+  "hash": "fdfccf17d22d88cc21fa97e4b4ab31a9b2d68d7f",
+  "inizio": "2026-06-25",
+  "lastmod": "2026-06-19T11:59:59+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-06-25",
+    "2026-06-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3386761609",
+  "titolo": "La Gloriosa, visite guidate nei giovedì di giugno | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/la-miniera-al-chiar-di-luna/": {
   "email": "",
   "fine": "2026-08-28",
@@ -5371,6 +6572,27 @@
   "sito": "",
   "telefono": "050 0987480",
   "titolo": "La Natura sulle Mura di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/la-notte-bianca-dei-dj-a-santa-maria-a-monte/": {
+  "email": "",
+  "fine": "2026-07-28",
+  "hash": "cef00019b086ab153806a3c7f1936a505d4fc94d",
+  "inizio": "2026-07-28",
+  "lastmod": "2026-07-27T03:49:06+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
+  "orario": "21:30–23:45",
+  "periodi": [
+   [
+    "2026-07-28",
+    "2026-07-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "La Notte Bianca dei DJ a Santa Maria a Monte",
   "v": 4,
   "verifica": false
  },
@@ -5521,6 +6743,11 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/le-notti-dellarcheologia-2026-pisa-citta-della-scienza-e-lorigine-del-cosmo/": {
+  "ko": true,
+  "lastmod": "2026-07-13T11:44:42+00:00",
+  "letta": "2026-12-29"
+ },
  "https://www.terredipisa.it/events/leggiamo-in-circolo-bibliolandia/": {
   "email": "museicivicisanminiato@coopculture.it",
   "fine": "2027-01-01",
@@ -5621,6 +6848,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/ludus-balistris-volterra/": {
+  "email": "info@balestrierivolterra.it",
+  "fine": "2026-08-22",
+  "hash": "9e9c642c8c66c2c113a819107aa6a0d179bbcc2a",
+  "inizio": "2026-08-22",
+  "lastmod": "2026-06-24T08:10:23+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza dei Priori, Volterra",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-08-22",
+    "2026-08-22"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "“Ludus balistris Città di Volterra” – Palio dei Balestrieri",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/luglio-a-casciana-terme-e-lari/": {
   "email": "",
   "fine": "2026-08-30",
@@ -5702,6 +6950,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Marconi Music Nights – Il Venerdì a Coltano Marconi",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/marenia-nonsolomare-8-notte-blu-a-tirrenia/": {
+  "email": "tirrenia@turismo.pisa.it",
+  "fine": "2026-07-17",
+  "hash": "81a79f739c32e0a8a3688206ed4f7e0610316027",
+  "inizio": "2026-07-17",
+  "lastmod": "2026-07-08T06:28:11+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Tirrenia, Piazza Belvedere, Tirrenia",
+  "orario": "17:00–23:45",
+  "periodi": [
+   [
+    "2026-07-17",
+    "2026-07-17"
+   ]
+  ],
+  "sito": "",
+  "telefono": "337 1390514",
+  "titolo": "Notte blu a Tirrenia",
   "v": 4,
   "verifica": false
  },
@@ -5873,6 +7142,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/melasono-music-fest-crespina-lorenzana/": {
+  "email": "melasonomusicfest@gmail.com",
+  "fine": "2026-07-19",
+  "hash": "ea9de72392f87d1c2f86370d35d4c2e6aa4c1a97",
+  "inizio": "2026-07-18",
+  "lastmod": "2026-07-18T11:02:36+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Spazio Festa, Via Giacomo Brodolini, 168B, Cenaia",
+  "orario": "20:00–23:45",
+  "periodi": [
+   [
+    "2026-07-18",
+    "2026-07-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Melasòno Music Fest a Cenaia",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mercantico-cascina/": {
   "email": "prolococascina@gmail.com",
   "fine": "2026-12-06",
@@ -5912,6 +7202,27 @@
   "sito": "https://sanminiatopromozione.it/",
   "telefono": "335.6010684",
   "titolo": "Mercato della terra a San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mercatini-a-km-zero-a-casciana-terme-lari-e-dintorni/": {
+  "email": "",
+  "fine": "2026-07-29",
+  "hash": "eb39cd2ac160ed87c320425da5324a83816da990",
+  "inizio": "2026-07-29",
+  "lastmod": "2026-07-24T09:24:46+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Perignano, centro, piazze e luoghi limitrofi, Casciana Terme",
+  "orario": "20:30–22:30",
+  "periodi": [
+   [
+    "2026-07-29",
+    "2026-07-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mercatini a km zero a Casciana Terme, Lari e dintorni",
   "v": 4,
   "verifica": false
  },
@@ -6078,6 +7389,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/metarock-pisa/": {
+  "email": "",
+  "fine": "2026-07-11",
+  "hash": "feb695cd23393216fae362de3cc87c6f5ac40c76",
+  "inizio": "2026-07-11",
+  "lastmod": "2026-07-13T11:43:51+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Giardino della Nunziatina, Via La Nunziatina, Pisa",
+  "orario": "19:00–21:00",
+  "periodi": [
+   [
+    "2026-07-11",
+    "2026-07-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Colpi di Grazia al Giardino di Via La Nunziatina | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mezza-maratona-di-san-miniato/": {
   "email": "",
   "fine": "2026-12-08",
@@ -6131,6 +7463,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/monte-pisano-festival-vicopisano-calci/": {
+  "email": "",
+  "fine": "2026-07-26",
+  "hash": "1449d0da08aa9408e1cfa4d22c14e08ebc9ccc9b",
+  "inizio": "2026-07-26",
+  "lastmod": "2026-07-26T07:49:13+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Buti, Piazza Garibaldi, Buti",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-26",
+    "2026-07-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Monte Pisano Art Festival",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/montescudaio-film-fest/": {
   "email": "",
   "fine": "2026-12-05",
@@ -6173,6 +7526,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mosaico-pisa-tour-itinerante-di-walking-cinema/": {
+  "email": "",
+  "fine": "2026-06-21",
+  "hash": "05122f0fb23c3462e86950e1955ea29fd8f0a443",
+  "inizio": "2026-06-21",
+  "lastmod": "2026-06-19T10:36:48+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-06-21",
+    "2026-06-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Non solo Pisa: vecchi filmati amatoriali al Parco delle Concette",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-a-pisa-collezionismo-e-spiritualismo-nel-900-per-lviii-centenario-di-san-francesco/": {
   "email": "francesca.cagianelli@gmail.com",
   "fine": "2026-12-05",
@@ -6194,6 +7568,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-al-palp-pontedera-chi-vespa-ottanta-artisti-contemporanei-per-gli-80-anni-della-vespa/": {
+  "email": "",
+  "fine": "2026-06-14",
+  "hash": "84d6260bd49b507212a0755aaf41aca68f1d4b67",
+  "inizio": "2026-06-11",
+  "lastmod": "2026-06-10T07:33:03+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro Pontedera, Corso Matteotti, Pontedera",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2026-06-11",
+    "2026-06-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra al PALP Pontedera: “Chi Vespa… Ottanta artisti contemporanei per gli 80 anni della Vespa”",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-autunnale-edward-hopper-a-palazzo-blu-pisa/": {
   "email": "info@palazzoblu.it",
   "fine": "2027-03-07",
@@ -6207,6 +7602,48 @@
   "sito": "",
   "telefono": "050 916950",
   "titolo": "Mostra autunnale “Edward Hopper” a Palazzo Blu | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-buon-compleanno-vespa-al-museo-piaggio-di-pontedera/": {
+  "email": "museo@museopiaggio.it",
+  "fine": "2026-06-30",
+  "hash": "c91111aed6c5837a11419bd764681b189a96e41e",
+  "inizio": "2026-06-11",
+  "lastmod": "2026-06-10T07:28:42+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Museo Piaggio, Via Rinaldo Piaggio, Pontedera",
+  "orario": "09:30–17:00",
+  "periodi": [
+   [
+    "2026-06-11",
+    "2026-06-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "058727171",
+  "titolo": "Mostra “Buon Compleanno Vespa” al Museo Piaggio di Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-confronti-al-museo-di-palazzo-reale-pisa/": {
+  "email": "mn-pi.museopalazzoreale@cultura.gov.it",
+  "fine": "2026-06-20",
+  "hash": "789bbd232275738935daa773198af7ea912004f2",
+  "inizio": "2026-06-11",
+  "lastmod": "2026-06-10T07:28:22+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Museo Nazionale di Palazzo Reale, Lungarno Pacinotti, 46, Pisa",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2026-06-11",
+    "2026-06-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050926573 – 334",
+  "titolo": "Mostra “Confronti” al Museo di Palazzo Reale | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -6983,6 +8420,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/musei-nazionali-di-pisa/": {
+  "email": "info@visitamusei.pisa.it",
+  "fine": "2026-07-23",
+  "hash": "27abe2f772ff3aaa215d78c3d3a7aa130bc5d2a4",
+  "inizio": "2026-07-23",
+  "lastmod": "2026-07-20T11:14:30+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Museo delle Navi Antiche di Pisa, Lungarno Simonelli, Pisa",
+  "orario": "10:00–12:00",
+  "periodi": [
+   [
+    "2026-07-23",
+    "2026-07-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Coi nonni al Museo delle Navi Antiche",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/musei-santa-maria-a-monte/": {
   "email": "musei@comune.santamariaamonte.pi.it",
   "fine": "2027-01-06",
@@ -7105,6 +8563,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Musica e danza nei Musei Nazionali di Pisa e Calci",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/musica-sotto-la-torre-in-camposanto/": {
+  "email": "",
+  "fine": "2026-07-04",
+  "hash": "5c022467aba58516470ee62918698f3535752543",
+  "inizio": "2026-07-04",
+  "lastmod": "2026-07-07T11:40:33+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza dei Miracoli, Pisa",
+  "orario": "21:30–23:00",
+  "periodi": [
+   [
+    "2026-07-04",
+    "2026-07-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Musica sotto la Torre nel Chiostro del Museo dell’Opera | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -7889,6 +9368,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/notte-bianca-del-vino-doc-montescudaio-2/": {
+  "email": "",
+  "fine": "2026-08-15",
+  "hash": "674006cc9238a2d923e158c5d2faa87442187ead",
+  "inizio": "2026-08-15",
+  "lastmod": "2026-08-13T14:44:23+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Montescudaio, Piazzale Belvedere, Montescudaio",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-08-15",
+    "2026-08-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0586 651631",
+  "titolo": "Vino e Scarpinata di Ferragosto a Montescudaio",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/notte-bianca-dello-sport-pisa/": {
   "email": "",
   "fine": "2026-09-19",
@@ -7928,6 +9428,48 @@
   "sito": "",
   "telefono": "0588.86099",
   "titolo": "Notte Bianca a Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/notte-nera-peccioli/": {
+  "email": "turismo@comune.peccioli.pi.it",
+  "fine": "2026-06-27",
+  "hash": "a2f8b2d7ca043875c5da2da7afc9cf622e81393a",
+  "inizio": "2026-06-27",
+  "lastmod": "2026-06-22T09:12:13+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Peccioli, Via Roma, Peccioli",
+  "orario": "19:00–23:30",
+  "periodi": [
+   [
+    "2026-06-27",
+    "2026-06-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.936423",
+  "titolo": "Notte nera | Peccioli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/notte-piacere-casciana-terme/": {
+  "email": "info@visitcascianatermelari.it",
+  "fine": "2026-07-18",
+  "hash": "02a04dfb0ea1659009ee599a1bb9b11229180caf",
+  "inizio": "2026-07-18",
+  "lastmod": "2026-07-11T15:05:06+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza Garibaldi, Casciana Terme",
+  "orario": "18:00–23:45",
+  "periodi": [
+   [
+    "2026-07-18",
+    "2026-07-18"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.646258",
+  "titolo": "Una Notte di Piacere | Casciana Terme",
   "v": 4,
   "verifica": false
  },
@@ -8012,6 +9554,69 @@
   "sito": "",
   "telefono": "0587.738111",
   "titolo": "Notte vintage | Ponsacco",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/notti-archeologia-sistema-ateneo-pisa/": {
+  "email": "gruppoarcheologicodelbientina@gmail.com",
+  "fine": "2026-06-14",
+  "hash": "ed9323312241339f3e85815aef8b1424f5a95859",
+  "inizio": "2026-06-12",
+  "lastmod": "2026-06-11T15:55:37+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-06-12",
+    "2026-06-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Giornate Europee dell’Archeologia",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/notti-archeologia/": {
+  "email": "",
+  "fine": "2026-07-31",
+  "hash": "3b4c6e412918fe5a84ba8687f8a672eb7a6846a5",
+  "inizio": "2026-07-31",
+  "lastmod": "2026-08-02T07:54:30+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Terre di Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "19:00–22:30",
+  "periodi": [
+   [
+    "2026-07-31",
+    "2026-07-31"
+   ]
+  ],
+  "sito": "https://www.regione.toscana.it/-/le-notti-dell-archeologia-2022",
+  "telefono": "",
+  "titolo": "Notti dell’archeologia nelle Terre di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/odeon-sotto-le-stelle-a-ponsacco/": {
+  "email": "",
+  "fine": "2026-07-16",
+  "hash": "6a7bb59f7c5367eafc6f1bff3f610deaf49c638a",
+  "inizio": "2026-07-16",
+  "lastmod": "2026-07-15T10:07:23+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Ponsacco, Piazza D'Appiano, Ponsacco",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-07-16",
+    "2026-07-16"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Odeon sotto le stelle a Ponsacco",
   "v": 4,
   "verifica": false
  },
@@ -8222,6 +9827,27 @@
   "sito": "",
   "telefono": "338 5847087",
   "titolo": "Palio di San Rocco Pellegrino",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/palio-rionale-di-vecchiano/": {
+  "email": "",
+  "fine": "2026-07-04",
+  "hash": "20d36d3cc255c2aa3f274d67d4399819bf003c7f",
+  "inizio": "2026-07-04",
+  "lastmod": "2026-06-30T15:28:00+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Vecchiano, centro, piazze e luoghi limitrofi, Vecchiano",
+  "orario": "20:30–23:30",
+  "periodi": [
+   [
+    "2026-07-04",
+    "2026-07-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Palio dei Rioni di Vecchiano",
   "v": 4,
   "verifica": false
  },
@@ -8456,6 +10082,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/pinocchio-in-strada-san-miniato-basso/": {
+  "email": "",
+  "fine": "2026-06-25",
+  "hash": "784cd89ef7586f757b75916f7fb7c67e25876f83",
+  "inizio": "2026-06-25",
+  "lastmod": "2026-06-19T11:57:19+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Via Tosco Romagnola, San Miniato Basso",
+  "orario": "19:00–23:45",
+  "periodi": [
+   [
+    "2026-06-25",
+    "2026-06-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pinocchio in Strada | San Miniato Basso",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/pisa-art-week/": {
   "email": "",
   "fine": "2027-06-06",
@@ -8587,6 +10234,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/pisa-folk-festival/": {
+  "email": "info@pisafolk.org",
+  "fine": "2026-07-04",
+  "hash": "2432defcd1b9de01600a7ad8a7099d2355cbcbdf",
+  "inizio": "2026-07-03",
+  "lastmod": "2026-07-03T13:00:27+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Giardino Scotto, Lungarno Galilei, Pisa",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-03",
+    "2026-07-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pisa Folk Festival",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/pisa-gospel-festival/": {
   "email": "",
   "fine": "2026-12-17",
@@ -8605,6 +10273,48 @@
   "sito": "http://www.voicesofheaven.it/events/",
   "telefono": "344 1674920",
   "titolo": "Pisa Gospel Festival",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/pisa-half-marathon/": {
+  "email": "info@pisahalfmarathon.com",
+  "fine": "2026-10-11",
+  "hash": "fffd419565e2d9e77678e402ee5451526d4fda70",
+  "inizio": "2026-10-11",
+  "lastmod": "2026-07-31T08:02:39+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "09:00–14:00",
+  "periodi": [
+   [
+    "2026-10-11",
+    "2026-10-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pisa Half Marathon",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/pisa-in-fiore/": {
+  "email": "",
+  "fine": "2026-07-29",
+  "hash": "2a57cd30a646df69e81e936dd41cf62f0caf6351",
+  "inizio": "2026-07-29",
+  "lastmod": "2026-07-28T10:21:21+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza Cavallotti, Pisa",
+  "orario": "21:15–23:15",
+  "periodi": [
+   [
+    "2026-07-29",
+    "2026-07-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Un fiume di libri in Piazza Cavallotti a Pisa",
   "v": 4,
   "verifica": false
  },
@@ -8712,6 +10422,27 @@
   "titolo": "Capodanno alla Piscina esterna di Casciana Terme",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/pomarance-in-piazza/": {
+  "email": "info@pomaranceinpiazza.net",
+  "fine": "2026-07-29",
+  "hash": "bcb2c87a7d5b5f60d9a6d1d54e8fe50f54c42f5c",
+  "inizio": "2026-07-29",
+  "lastmod": "2026-07-24T09:24:20+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico Pomarance, Via Roncalli, Pomarance",
+  "orario": "18:00–23:45",
+  "periodi": [
+   [
+    "2026-07-29",
+    "2026-07-29"
+   ]
+  ],
+  "sito": "http://www.pomaranceinpiazza.net",
+  "telefono": "0588.62089",
+  "titolo": "I mercoledì di Pomarance in Piazza",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/ponsacco-rende-omaggio-ad-antonio-possenti/": {
   "email": "info@comune.ponsacco.pi.it",
@@ -9321,6 +11052,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/querceto-international-piano-festival/": {
+  "email": "accademialibera2000@gmail.com",
+  "fine": "2026-07-31",
+  "hash": "c6ab38e9a9886bee20d77254bc535ae162707d2a",
+  "inizio": "2026-07-30",
+  "lastmod": "2026-07-27T04:11:45+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Castello Ginori di Querceto, Via del Borgo, Ponteginori",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-07-30",
+    "2026-07-31"
+   ]
+  ],
+  "sito": "https://www.accademia-marcopolo.it/piano-festival/",
+  "telefono": "366.1351567",
+  "titolo": "Querceto International Piano Festival",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/r-estate-a-pontedera/": {
+  "email": "info@visitvaldera.eu",
+  "fine": "2026-07-30",
+  "hash": "57cf019b831ba7732376d9928d8913ae1af2ed42",
+  "inizio": "2026-07-30",
+  "lastmod": "2026-07-29T10:24:17+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Pontedera, Corso Matteotti, Pontedera",
+  "orario": "21:30–23:55",
+  "periodi": [
+   [
+    "2026-07-30",
+    "2026-07-30"
+   ]
+  ],
+  "sito": "https://www.visitvaldera.eu/?fbclid=IwAR14WDsGiFddQDPFUI1voKbUKFS6QiI6Ac5ns-fijt43JfykOUjriigAQNM",
+  "telefono": "388 7583081",
+  "titolo": "Shopping sotto le stelle martedì e giovedì | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/raduno-di-vespe-in-collina/": {
   "email": "",
   "fine": "2026-09-13",
@@ -9384,6 +11157,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/rassegna-di-cucina-povera-castellina-marittima/": {
+  "email": "prolococastellinamarittima@gmail.com",
+  "fine": "2026-08-02",
+  "hash": "ba5587a16e2fab490d2a6aea83b8c04815d3c9d9",
+  "inizio": "2026-08-02",
+  "lastmod": "2026-08-02T07:56:06+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Castellina Marittima, Via Roma, Castellina Marittima",
+  "orario": "19:30–23:45",
+  "periodi": [
+   [
+    "2026-08-02",
+    "2026-08-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "388.8459119",
+  "titolo": "Festa della cucina povera | Castellina Marittima",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/rassegna-teatro-popolare-mauro-monni-palaia/": {
+  "email": "",
+  "fine": "2026-07-05",
+  "hash": "ec4d9e3565ca38ff1cf6124e953391f189697a93",
+  "inizio": "2026-07-04",
+  "lastmod": "2026-07-03T13:00:53+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Colleoli, Via Panoramica, 20, Colleoli",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-04",
+    "2026-07-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Rassegna Teatro Popolare “Mauro Monni”| Colleoli, Palaia",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/regioni-europa-pisa/": {
   "email": "",
   "fine": "2026-11-01",
@@ -9418,6 +11233,27 @@
   "sito": "https://www.vicopisanoturismo.it/",
   "telefono": "050.551285",
   "titolo": "Vicopisano: visite guidate al complesso della Rocca del Brunelleschi",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/riapertura-monumenti-piazza-dei-miracoli-pisa/": {
+  "email": "",
+  "fine": "2026-08-09",
+  "hash": "83e718848aaa2332c8b1535dd92ada46cbfdae29",
+  "inizio": "2026-08-09",
+  "lastmod": "2026-08-03T11:13:14+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Torre Pendente, Piazza dei Miracoli, Pisa",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-08-09",
+    "2026-08-09"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "9 agosto 2026: Gran Galà Lirico per il compleanno della Torre Pendente",
   "v": 4,
   "verifica": false
  },
@@ -9460,6 +11296,27 @@
   "sito": "",
   "telefono": "050.550100",
   "titolo": "Rievocazione fine dell’assedio fiorentino del 1499 | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/rievocazione-cocomerata-lari/": {
+  "email": "",
+  "fine": "2026-08-08",
+  "hash": "69eebfc731be69aa3fe3cbe5fd3e6b1a1b21aa5f",
+  "inizio": "2026-08-08",
+  "lastmod": "2026-07-21T07:19:57+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico di Lari, Lari",
+  "orario": "20:00–23:30",
+  "periodi": [
+   [
+    "2026-08-08",
+    "2026-08-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3533455164",
+  "titolo": "Rievocazione della Cocomerata | Lari",
   "v": 4,
   "verifica": false
  },
@@ -9652,6 +11509,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/sagra-del-popone-pomaia-santa-luce/": {
+  "email": "info@sagradipomaia.com",
+  "fine": "2026-08-09",
+  "hash": "cc9432ebda9baf33e277fcb017afcbc2925b72e5",
+  "inizio": "2026-08-09",
+  "lastmod": "2026-08-09T04:53:36+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Pomaia, Pomaia",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-08-09",
+    "2026-08-09"
+   ]
+  ],
+  "sito": "",
+  "telefono": "347.6971760",
+  "titolo": "Sagra del popone a Pomaia",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/sagra-del-tartufo-corazzano/": {
   "email": "",
   "fine": "2026-10-04",
@@ -9691,6 +11569,48 @@
   "sito": "",
   "telefono": "339.2393899",
   "titolo": "Sagra del tartufo bianco a Ponte a Egola",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sagra-del-totano-fritto-bientina/": {
+  "email": "",
+  "fine": "2026-08-02",
+  "hash": "d3e343904d12ac58468a92f0c653eb217006bdc2",
+  "inizio": "2026-08-02",
+  "lastmod": "2026-08-02T08:14:11+00:00",
+  "letta": "2026-12-29",
+  "luogo": "campo sportivo Bientina, Via Leonardo da Vinci, Bientina",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2026-08-02",
+    "2026-08-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Sagra del totano fritto | Bientina",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sagra-dell-anguilla-uliveto-terme/": {
+  "email": "passetti.aldo@gmail.com",
+  "fine": "2026-07-19",
+  "hash": "6abb19146276ccda8733487ef53b4bda53bdfa98",
+  "inizio": "2026-07-18",
+  "lastmod": "2026-07-18T11:01:42+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Parco Uliveto Terme, Via provinciale Vicarese 197, Uliveto Terme",
+  "orario": "19:00–23:30",
+  "periodi": [
+   [
+    "2026-07-18",
+    "2026-07-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "331 1311663",
+  "titolo": "Sagra dell’anguilla e baccalà | Uliveto Terme",
   "v": 4,
   "verifica": false
  },
@@ -9807,6 +11727,31 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/sagra-della-trippa-cerretti/": {
+  "email": "",
+  "fine": "2026-06-28",
+  "hash": "d3e20720fc57e2d173c259d6b7a432e227b93968",
+  "inizio": "2026-06-19",
+  "lastmod": "2026-06-09T13:34:53+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Cerretti, Via Cerretti, Santa Maria a Monte",
+  "orario": "20:00–23:45",
+  "periodi": [
+   [
+    "2026-06-19",
+    "2026-06-21"
+   ],
+   [
+    "2026-06-25",
+    "2026-06-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Sagra della trippa | Cerretti",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/sagra-della-zuppa-del-lago-perduto/": {
   "email": "",
   "fine": "2026-11-21",
@@ -9828,6 +11773,69 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/sagra-della-zuppa-di-cavolo-e-del-coniglio-fritto-fabbrica-di-peccioli/": {
+  "email": "",
+  "fine": "2026-07-12",
+  "hash": "be76c834dc3ecd73b20f47d3471705192b2da27d",
+  "inizio": "2026-07-11",
+  "lastmod": "2026-07-01T16:09:12+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Via Vittorio Veneto, 44, Fabbrica di Peccioli",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2026-07-11",
+    "2026-07-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.697213",
+  "titolo": "Sagra della zuppa di cavolo e del coniglio fritto | Fabbrica di Peccioli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sagra-delle-pallette-ai-funghi-madonna-dellacqua/": {
+  "email": "%20santuariomda@gmail.com",
+  "fine": "2026-07-26",
+  "hash": "e87cd090f3d3136d3ee2980397d5e6bb88d3ada6",
+  "inizio": "2026-07-26",
+  "lastmod": "2026-07-26T08:16:09+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Parrocchia del SS Sacramento, Via delle Murella, Madonna dell'Acqua",
+  "orario": "19:00–23:30",
+  "periodi": [
+   [
+    "2026-07-26",
+    "2026-07-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "339.8287438",
+  "titolo": "Sagra delle pallette ai funghi | Madonna dell’Acqua",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sagra-delle-pesche-a-usigliano-di-lari/": {
+  "email": "",
+  "fine": "2026-07-19",
+  "hash": "732fd5e3cf0845b59a084bce2dbff4c1f28751c6",
+  "inizio": "2026-07-18",
+  "lastmod": "2026-07-18T10:45:22+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Usigliano di Lari, Via della Cella, 4B, Usigliano di Lari",
+  "orario": "19:30–22:30",
+  "periodi": [
+   [
+    "2026-07-18",
+    "2026-07-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.646258",
+  "titolo": "Sagra delle pesche a Usigliano di Lari",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/sagra-dellolio-nuovo-2025-montecastelli-pisano/": {
   "email": "",
   "fine": "2026-11-28",
@@ -9846,6 +11854,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Festa dell’Olio a Montecastelli Pisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sagra-pappardella-lepre-staffoli/": {
+  "email": "prolocostaffoli@hotmail.it",
+  "fine": "2026-07-26",
+  "hash": "bc3882f95a013f8505bfebdd6a3e8dc43e2fef10",
+  "inizio": "2026-07-26",
+  "lastmod": "2026-07-26T08:15:41+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Staffoli, Via Ugo Foscolo, Staffoli",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2026-07-26",
+    "2026-07-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "366.8970391",
+  "titolo": "Sagra della pappardella alla lepre | Staffoli",
   "v": 4,
   "verifica": false
  },
@@ -9888,6 +11917,31 @@
   "sito": "",
   "telefono": "339 5929312",
   "titolo": "Palio del papero | Balconevisi",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sagradelpinolo/": {
+  "email": "sagradelpinolo@gmail.com",
+  "fine": "2026-07-12",
+  "hash": "f85497820905afee6df72dcefbef9f140f2babc2",
+  "inizio": "2026-07-03",
+  "lastmod": "2026-06-19T07:02:28+00:00",
+  "letta": "2026-12-29",
+  "luogo": "San Piero a Grado, Via Deodato Orlandi, Pisa",
+  "orario": "19:00–23:45",
+  "periodi": [
+   [
+    "2026-07-03",
+    "2026-07-05"
+   ],
+   [
+    "2026-07-10",
+    "2026-07-12"
+   ]
+  ],
+  "sito": "https://www.sagradelpinolo.it",
+  "telefono": "",
+  "titolo": "Sagra del pinolo | San Piero a Grado",
   "v": 4,
   "verifica": false
  },
@@ -10017,6 +12071,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/santallago-adventure-fest-2026/": {
+  "email": "info@montipisanipromotion.com",
+  "fine": "2026-07-12",
+  "hash": "5217944c2da67db16cd284585766c2aa946f3de3",
+  "inizio": "2026-07-11",
+  "lastmod": "2026-07-06T06:43:10+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Tenuta Santallago, Calci",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-11",
+    "2026-07-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Santallago Adventure Fest 2026",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/sapori-di-autunno-in-borgo-pisa/": {
   "email": "",
   "fine": "2026-11-14",
@@ -10035,6 +12110,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Sapori di Autunno in Borgo | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sara-coniglio-casciana-terme/": {
+  "email": "",
+  "fine": "2026-08-02",
+  "hash": "6d902690ea807c18a420f3cb059204bd3da4c77f",
+  "inizio": "2026-08-02",
+  "lastmod": "2026-08-02T08:09:44+00:00",
+  "letta": "2026-12-29",
+  "luogo": "via della Chiesa, Parlascio, Parlascio",
+  "orario": "17:00–23:45",
+  "periodi": [
+   [
+    "2026-08-02",
+    "2026-08-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.646258",
+  "titolo": "Sagra del coniglio e Settimana della Rocca al Parlascio | Casciana Terme",
   "v": 4,
   "verifica": false
  },
@@ -10121,6 +12217,48 @@
   "titolo": "Pisa Insieme: scopri Pisa con una guida turistica",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/segreti-del-corpo-un-viaggio-nellanatomia-umana-al-museo-di-anatomia-umana-di-pisa/": {
+  "email": "info@sma.unipi.it",
+  "fine": "2026-07-31",
+  "hash": "f86b056ef2a407dcfa93e38f09ba078595c5f7d0",
+  "inizio": "2026-07-30",
+  "lastmod": "2026-07-29T10:26:42+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Cittadella Galileiana, Via Bonanno Pisano, 2, Pisa",
+  "orario": "09:00–12:00",
+  "periodi": [
+   [
+    "2026-07-30",
+    "2026-07-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra permanente “Segreti del corpo” al Museo di Anatomia di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/serata-fortunata-capannoli/": {
+  "email": "",
+  "fine": "2026-07-18",
+  "hash": "78aa17d1c7a58872d6bf131d91f7320a88773a6c",
+  "inizio": "2026-07-18",
+  "lastmod": "2026-07-15T07:25:12+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Teatro Comunale di Capannoli, Piazza del Popolo, 8, Capannoli",
+  "orario": "19:30–23:45",
+  "periodi": [
+   [
+    "2026-07-18",
+    "2026-07-18"
+   ]
+  ],
+  "sito": "https://vivicapannoli.it/",
+  "telefono": "",
+  "titolo": "Serata fortunata | Capannoli",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/sere-destate-a-crespina-e-lorenzana/": {
   "email": "prolococrespinalorenzana@gmail.com",
@@ -10248,6 +12386,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/settimana-musica-pontedera/": {
+  "email": "",
+  "fine": "2026-06-20",
+  "hash": "e2eae8feefd44ce3e35808939537de0e6b7d04d3",
+  "inizio": "2026-06-19",
+  "lastmod": "2026-06-19T06:21:54+00:00",
+  "letta": "2026-12-29",
+  "luogo": "",
+  "orario": "18:00–22:30",
+  "periodi": [
+   [
+    "2026-06-19",
+    "2026-06-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa della Musica | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/silent-reading-book-party-montopoli-in-valdarno/": {
   "email": "IAT@COMUNE.MONTOPOLI.PI.IT",
   "fine": "2026-06-06",
@@ -10308,6 +12467,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Small Movie Festival | Calcinaia",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/spatiamentum-calci/": {
+  "email": "",
+  "fine": "2026-07-27",
+  "hash": "61b492f10974fce4fbf30f82e0f086680c7a563a",
+  "inizio": "2026-07-27",
+  "lastmod": "2026-07-21T06:42:15+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Calci, Piazza Garibaldi, Calci",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-07-27",
+    "2026-07-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "338.6761609",
+  "titolo": "Spatiamentum, passeggiate serali a Calci e dintorni",
   "v": 4,
   "verifica": false
  },
@@ -10717,6 +12897,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/teatro-ariston-san-giuliano-terme/": {
+  "email": "",
+  "fine": "2026-07-24",
+  "hash": "df274fce9596b3e9aa2f372c819e1a57246688cd",
+  "inizio": "2026-07-24",
+  "lastmod": "2026-07-18T11:00:18+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Centro storico San Giuliano Terme, centro, piazze e luoghi limitrofi, San Giuliano Terme",
+  "orario": "18:00–23:00",
+  "periodi": [
+   [
+    "2026-07-24",
+    "2026-07-24"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.819111",
+  "titolo": "Bagni di Stelle a San Giuliano Terme",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/teatro-bambini-baule-sogni-santa-maria-a-monte/": {
   "email": "info@giallomare.it",
   "fine": "2027-01-17",
@@ -10820,6 +13021,27 @@
   "titolo": "Concerto di Capodanno al Cinema Teatro Olimpia di Vecchiano",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/teatro-opera-tour-visite-guidate-al-teatro-verdi-di-pisa/": {
+  "email": "info@teatrodipisa.pi.it",
+  "fine": "2026-07-31",
+  "hash": "ee0aaffb06f82acad029877086554c17801a4c54",
+  "inizio": "2026-07-31",
+  "lastmod": "2026-07-26T08:13:39+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Teatro Verdi, Via Palestro, 40, Pisa",
+  "orario": "11:00–19:00",
+  "periodi": [
+   [
+    "2026-07-31",
+    "2026-07-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 941188",
+  "titolo": "Mostra “Manifesti storici del Teatro Verdi” di Pisa",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/teatro-quaranthana-di-corazzano-san-miniato/": {
   "email": "info@teatrinodeifondi.it",
@@ -10978,6 +13200,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/toscana-arcobaleno-destate/": {
+  "email": "",
+  "fine": "2026-06-07",
+  "hash": "84eae69da67edaf969ea90ad6e6ae2bdb964cc0e",
+  "inizio": "2026-06-07",
+  "lastmod": "2026-06-10T06:49:52+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Ponte di mezzo, Lungarno Mediceo, Pisa",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2026-06-07",
+    "2026-06-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Cena sul Ponte di Mezzo a Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/tour-experience-volterra/": {
   "email": "info@volterratur.it",
   "fine": "2026-10-31",
@@ -11125,6 +13368,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/trekking-urbano-a-volterra/": {
+  "email": "info@volterratur.it",
+  "fine": "2026-10-31",
+  "hash": "b9b8614972f046443912e18ac108635f6a24020f",
+  "inizio": "2026-10-31",
+  "lastmod": "2026-07-23T13:25:08+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Volterra, centro storico, Volterra",
+  "orario": "14:30–17:00",
+  "periodi": [
+   [
+    "2026-10-31",
+    "2026-10-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588.86088",
+  "titolo": "Trekking urbano a Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/treno-storico-del-sale-saline-volterra/": {
+  "email": "booking@visionedelmondo.com",
+  "fine": "2026-11-01",
+  "hash": "f926772b1e13943865367db1107abb06e05b5971",
+  "inizio": "2026-11-01",
+  "lastmod": "2026-06-25T07:52:51+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Saline di Volterra, Via di Saline, Saline di Volterra",
+  "orario": "09:30–18:00",
+  "periodi": [
+   [
+    "2026-11-01",
+    "2026-11-01"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0577.48003",
+  "titolo": "Il treno del sale: treno a vapore alla scoperta della Salina di Volterra",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/tuffo-di-befana-a-marina-di-pisa/": {
   "email": "pisa.comunale@avis.it",
   "fine": "2027-01-06",
@@ -11206,6 +13491,27 @@
   "sito": "",
   "telefono": "320 0291217",
   "titolo": "Quadri viventi – Un giorno da presepe a Montefoscoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/una-notte-a-santo-pietro-belvedere/": {
+  "email": "",
+  "fine": "2026-07-04",
+  "hash": "473dc38b2be938ce1cdaaeaf42ade33ee6224e25",
+  "inizio": "2026-07-04",
+  "lastmod": "2026-06-23T10:06:43+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Santo Pietro Belvedere, Piazza Belvedere, Santo Pietro Belvedere",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-07-04",
+    "2026-07-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Una Notte a Santo Pietro Belvedere",
   "v": 4,
   "verifica": false
  },
@@ -11419,6 +13725,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/vin-vinile-vino-vintage-e-vinile-a-volterra/": {
+  "email": "",
+  "fine": "2026-06-27",
+  "hash": "020abc95d4e44d869864b36fc2fc2a7e12dfc2a1",
+  "inizio": "2026-06-26",
+  "lastmod": "2026-06-23T13:29:57+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Piazza dei Priori, Volterra",
+  "orario": "11:00–23:45",
+  "periodi": [
+   [
+    "2026-06-26",
+    "2026-06-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Vin Vinile: Vino, Vintage e Vinile a Volterra",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/vino-swing-a-santa-maria-a-monte/": {
   "email": "",
   "fine": "2026-09-26",
@@ -11481,6 +13808,27 @@
   "titolo": "Vinopoli a Montopoli in Valdarno",
   "v": 4,
   "verifica": false
+ },
+ "https://www.terredipisa.it/events/visita-campi-lavanda-pieve-santa-luce/": {
+  "email": "",
+  "fine": "2026-07-12",
+  "hash": "fc884d211429936a24556954ca4bbc96b3bc55c6",
+  "inizio": "2026-07-05",
+  "lastmod": "2026-07-05T09:12:54+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Pieve di Santa Luce, Pieve di Santa Luce",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-07-05",
+    "2026-07-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "I Giorni della Lavanda | Colli Pisani",
+  "v": 4,
+  "verifica": true
  },
  "https://www.terredipisa.it/events/visita-grotta-monticello-asciano/": {
   "email": "info@prolocoagnanopisano.com",
@@ -11600,6 +13948,27 @@
   "sito": "",
   "telefono": "050-8057880",
   "titolo": "Aperture Natale e visite guidate al Museo delle Navi Antiche di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visita-spiaggia-gombo-parco-di-san-rossore-pisa/": {
+  "email": "",
+  "fine": "2026-07-31",
+  "hash": "79a9bbc1a6a4cc02961a3e746a96f0f41e918ba4",
+  "inizio": "2026-07-30",
+  "lastmod": "2026-07-29T09:09:41+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Tenuta di San Rossore, Località Cascine Vecchie, Pisa",
+  "orario": "18:30–23:45",
+  "periodi": [
+   [
+    "2026-07-30",
+    "2026-07-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "“Vivi Parco” | Parco di San Rossore",
   "v": 4,
   "verifica": false
  },
@@ -11978,6 +14347,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/visite-guidate-villa-camugliano/": {
+  "email": "",
+  "fine": "2026-07-01",
+  "hash": "a99b3fac81860175dac853054eef19e9dab3dccc",
+  "inizio": "2026-07-01",
+  "lastmod": "2026-06-30T15:48:18+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Tenuta di Camugliano, Via di Camugliano, Ponsacco",
+  "orario": "10:30–19:00",
+  "periodi": [
+   [
+    "2026-07-01",
+    "2026-07-01"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 738111",
+  "titolo": "Musica nella Tenuta di Camugliano | Ponsacco",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/visite-guidate-wwf-bosco-di-cornacchiaia-tenuta-tombolo-pisa/": {
   "email": "pisa@wwf.it",
   "fine": "2026-11-21",
@@ -12059,6 +14449,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Visite guidate all’Anfiteatro che non c’era | Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visite-oasi-wwf-dune-tirrenia/": {
+  "email": "duneditirrenia@wwfaltatoscana.it",
+  "fine": "2026-08-07",
+  "hash": "b2a10ebce875891930587ad7359913f8fddd57bd",
+  "inizio": "2026-08-07",
+  "lastmod": "2026-07-27T04:09:51+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Oasi WWF Tirrenia, Viale del Tirreno, Tirrenia",
+  "orario": "19:30–21:30",
+  "periodi": [
+   [
+    "2026-08-07",
+    "2026-08-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3277053078",
+  "titolo": "Dune al tramonto nell’Oasi WWF di Tirrenia",
   "v": 4,
   "verifica": false
  },
@@ -12175,6 +14586,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/voltango-montecatini-val-di-cecina/": {
+  "email": "accademialibera2000@gmail.com",
+  "fine": "2026-08-14",
+  "hash": "5a62c027299be8139e0a3de54476cf78e8329e1a",
+  "inizio": "2026-08-14",
+  "lastmod": "2026-08-13T08:21:20+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Castello Ginori di Querceto, Via del Borgo, Ponteginori",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2026-08-14",
+    "2026-08-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3661351567",
+  "titolo": "Vol’Tango – Querceto",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/volterra-ad-1398-settimana-medievale/": {
+  "email": "",
+  "fine": "2026-08-16",
+  "hash": "47eadc1ed44e1c61eb0d7cfb18fd5647c892be8e",
+  "inizio": "2026-08-16",
+  "lastmod": "2026-08-09T22:14:55+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Volterra, centro storico, Volterra",
+  "orario": "",
+  "periodi": [
+   [
+    "2026-08-16",
+    "2026-08-16"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Volterra AD 1398 – Festa Medievale",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/volterra-comics-fantasy/": {
   "email": "etruriapro@gmail.com",
   "fine": "2027-05-16",
@@ -12217,6 +14670,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/volterra-guitar-project/": {
+  "email": "info@volterratur.it",
+  "fine": "2026-07-17",
+  "hash": "27762ca008995fe211bd113576d8926fd3c02d0a",
+  "inizio": "2026-07-16",
+  "lastmod": "2026-07-08T09:47:38+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Volterra, centro storico, Volterra",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2026-07-16",
+    "2026-07-17"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588.86099",
+  "titolo": "Volterra Guitar Project",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/volterra-gusto-il-tartufo-bianco-volterra/": {
   "email": "infovolterragusto@gmail.com",
   "fine": "2026-11-01",
@@ -12238,6 +14712,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/volterra-jazz/": {
+  "email": "volterrajazz@gmail.com",
+  "fine": "2026-08-05",
+  "hash": "6d6d359591eda7fd4fb810ce56c84a0006879c45",
+  "inizio": "2026-08-05",
+  "lastmod": "2026-08-05T08:16:02+00:00",
+  "letta": "2026-12-29",
+  "luogo": "centro storico Volterra, centro storico, Volterra",
+  "orario": "21:30–23:00",
+  "periodi": [
+   [
+    "2026-08-05",
+    "2026-08-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "338.2028412",
+  "titolo": "Volterra Jazz",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/volterra-teatro-volterra/": {
   "email": "info@compagniadellafortezza.org",
   "fine": "2026-07-26",
@@ -12256,6 +14751,27 @@
   "sito": "http://www.compagniadellafortezza.org/new/?fbclid=IwAR3bVGnN9zaS40ZRQ8U3nKs4ejTiVI-ZlEC9gYILQzJ-5XIuOjHNXgn8rJQ",
   "telefono": "0588 80392",
   "titolo": "Spettacoli della Compagnia della Fortezza a Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/walking-cinema-da-calci-a-caprona-sui-passi-della-liberazione/": {
+  "email": "",
+  "fine": "2026-07-12",
+  "hash": "3a33de8799d40048c85aacea8689e024fd03c834",
+  "inizio": "2026-07-12",
+  "lastmod": "2026-07-08T09:42:19+00:00",
+  "letta": "2026-12-29",
+  "luogo": "Caprona, Via delle Cave, Caprona",
+  "orario": "20:00–22:00",
+  "periodi": [
+   [
+    "2026-07-12",
+    "2026-07-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Walking Cinema: da Calci a Caprona sui passi della Liberazione",
   "v": 4,
   "verifica": false
  },
