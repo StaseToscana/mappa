@@ -1073,5 +1073,50 @@
   "comune": "Orbetello",
   "assente": true,
   "verificato": "2026-12-29"
+ },
+ "castellina in chianti": {
+  "comune": "Castellina in Chianti",
+  "file": "paese-castellina-in-chianti-q4ibu1.jpg",
+  "titolo": "Castellina in Chianti",
+  "autore": "No machine-readable author provided. BetacommandBot assumed (based on copyright ",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Castellina_in_Chianti.jpg",
+  "verificato": "2026-12-31"
+ },
+ "rufina": {
+  "comune": "Rufina",
+  "file": "paese-rufina-psaiob.jpg",
+  "titolo": "Rufina",
+  "autore": "Sailko",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:Rufina%2C_comune_01.JPG",
+  "verificato": "2026-12-31"
+ },
+ "rapolano terme": {
+  "comune": "Rapolano Terme",
+  "assente": true,
+  "verificato": "2026-12-31"
+ },
+ "cavriglia": {
+  "comune": "Cavriglia",
+  "file": "paese-cavriglia-1bjdlt3.jpg",
+  "titolo": "Cavriglia",
+  "autore": "LigaDue",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:CavrigliaPanorama2.JPG",
+  "verificato": "2026-12-31"
+ },
+ "barberino di mugello": {
+  "comune": "Barberino di Mugello",
+  "file": "paese-barberino-di-mugello-7sjucn.jpg",
+  "titolo": "Barberino di Mugello",
+  "autore": "Christianlorenz97",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "paginaUrl": "https://commons.wikimedia.org/wiki/File:PiazzaCavourBarberino.jpg",
+  "verificato": "2026-12-31"
  }
 }
