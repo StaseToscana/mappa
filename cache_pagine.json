@@ -83,6 +83,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/1984-2024-la-galleria-dei-cetacei-del-museo-di-storia-naturale-delluniversita-di-pisa-calci/": {
+  "email": "info@msn.unipi.it",
+  "fine": "2024-09-20",
+  "hash": "a9d0cb6790653a5e8ef293b301cfd7c13329dd45",
+  "inizio": "2024-08-19",
+  "lastmod": "2024-08-17T13:50:14+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-08-19",
+    "2024-09-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.2212970",
+  "titolo": "1984-2024: la Galleria dei Cetacei del Museo di Storia Naturale dell’Università di Pisa” | Calci",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/2-birra-in-borgo-montescudaio/": {
   "email": "info@borghipiubelliditalia.it",
   "fine": "2026-06-20",
@@ -145,6 +166,11 @@
   "titolo": "Sagra della Castagna | Calci",
   "v": 4,
   "verifica": false
+ },
+ "https://www.terredipisa.it/events/51382/": {
+  "ko": true,
+  "lastmod": "2024-11-29T12:10:13+00:00",
+  "letta": "2027-01-01"
  },
  "https://www.terredipisa.it/events/52762/": {
   "email": "comunicazione@comune.vicopisano.pi.it",
@@ -377,6 +403,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/alice-sulle-mura-danza-con-il-panorama-di-piazza-dei-miracoli/": {
+  "email": "",
+  "fine": "2024-05-26",
+  "hash": "bac0d16b61ffb161148814bbcc40aae3627b3e71",
+  "inizio": "2024-05-24",
+  "lastmod": "2024-05-18T11:33:22+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "11:00–22:00",
+  "periodi": [
+   [
+    "2024-05-24",
+    "2024-05-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0500987480",
+  "titolo": "Alice sulle Mura: danza con il panorama di piazza dei Miracoli",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/alla-scoperta-della-pisa-islamica-e-orientale/": {
   "email": "fanny.weitel@yahoo.fr",
   "fine": "2026-12-04",
@@ -521,6 +568,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Antica Fiera di San Luca | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/antifona-festival-arena-metato/": {
+  "email": "assoicavalieri@gmail.com",
+  "fine": "2023-09-28",
+  "hash": "84baaf5c7baa0fdd1093571521c6c36433ea8045",
+  "inizio": "2023-09-28",
+  "lastmod": "2023-09-27T07:28:08+00:00",
+  "letta": "2027-01-01",
+  "luogo": "centro storico Calci, Piazza Garibaldi, Calci",
+  "orario": "20:00–23:30",
+  "periodi": [
+   [
+    "2023-09-28",
+    "2023-09-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Antifona Festival | Calci",
   "v": 4,
   "verifica": false
  },
@@ -926,6 +994,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/art-view-cascina/": {
+  "email": "",
+  "fine": "2025-05-28",
+  "hash": "b4079291194c05d9cc1dbbf510fa2a50232d1983",
+  "inizio": "2025-05-23",
+  "lastmod": "2025-05-22T09:06:40+00:00",
+  "letta": "2027-01-01",
+  "luogo": "La Città del Teatro, Via Tosco Romagnola, Cascina",
+  "orario": "20:30–22:30",
+  "periodi": [
+   [
+    "2025-05-23",
+    "2025-05-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050744400",
+  "titolo": "Festival Art View “Teatro, Arte e Scienza” | Cascina",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/arte-con-gusto-al-palp-di-pontedera/": {
+  "email": "info.fondazionepontedera@gmail.com",
+  "fine": "2024-11-10",
+  "hash": "cefd7bab54f70a22af91da7b782c6dc5b41a9708",
+  "inizio": "2024-11-09",
+  "lastmod": "2024-11-06T01:08:33+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "16:30–20:30",
+  "periodi": [
+   [
+    "2024-11-09",
+    "2024-11-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 468487",
+  "titolo": "Arte con Gusto al PALP di Pontedera",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/arte-vinile-mostra-a-san-miniato/": {
   "email": "",
   "fine": "2026-11-29",
@@ -1099,6 +1209,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/avanguardie-palazzo-blu/": {
+  "email": "",
+  "fine": "2024-04-07",
+  "hash": "d659eccbb4a2d62c9edd0b9f3c9ad03a8c9419cd",
+  "inizio": "2024-03-01",
+  "lastmod": "2024-03-02T14:13:36+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Gli artisti in mostra: da Picasso a Chagall",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-03-01",
+    "2024-04-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "“Le Avanguardie” in mostra a Palazzo Blu",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/azienda-che-vai-chef-che-trovi-terre-di-pisa/": {
+  "email": "perondi@cnapisa.it",
+  "fine": "2023-10-07",
+  "hash": "3ef8d3561bf5cc058db9f3e9b0c0d0d541e70c59",
+  "inizio": "2023-10-07",
+  "lastmod": "2023-09-19T06:19:58+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Liquorificio Morelli, VIa Antonio Meucci, Forcoli",
+  "orario": "10:30–13:00",
+  "periodi": [
+   [
+    "2023-10-07",
+    "2023-10-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3473574200",
+  "titolo": "“Azienda che VAI, CHEF che trovi” | Terre di Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/bacco-tabacco-venere-palaia/": {
   "email": "turismo@comune.palaia.pi.it",
   "fine": "2026-09-06",
@@ -1183,6 +1335,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/banchi-gusto-pisa/": {
+  "email": "",
+  "fine": "2025-04-06",
+  "hash": "15b1ed51f99ffdd16b08b97eb77fde76df4db5d3",
+  "inizio": "2025-04-05",
+  "lastmod": "2025-04-06T06:07:25+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Logge di Banchi, Corso Italia, Pisa",
+  "orario": "10:00–20:00",
+  "periodi": [
+   [
+    "2025-04-05",
+    "2025-04-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.876111",
+  "titolo": "Banchi di Gusto | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/bandiere-arancioni-terre-di-pisa/": {
   "email": "",
   "fine": "2026-10-04",
@@ -1217,6 +1390,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "“Banksy e la street art” agli Arsenali Repubblicani di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/battaglia-dei-sapori-montopoli/": {
+  "email": "",
+  "fine": "2024-06-28",
+  "hash": "bf67d29ec5202bf233eb53e1b3ac415d0de05703",
+  "inizio": "2024-06-28",
+  "lastmod": "2024-06-27T20:02:04+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "18:00–23:00",
+  "periodi": [
+   [
+    "2024-06-28",
+    "2024-06-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "La Battaglia dei sapori | Montopoli in Valdarno",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/battello-mura-pisa/": {
+  "email": "",
+  "fine": "2024-09-29",
+  "hash": "df41b9f67d76f12f8e4e3700a14556cdc0e4354e",
+  "inizio": "2024-09-29",
+  "lastmod": "2024-09-30T14:58:07+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Scalo Roncioni, Lungarno Mediceo, Pisa",
+  "orario": "14:30–17:30",
+  "periodi": [
+   [
+    "2024-09-29",
+    "2024-09-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pisa dal basso e dall’alto: Mura e Arno",
   "v": 4,
   "verifica": false
  },
@@ -1556,6 +1771,69 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/brunelleschi-a-vicopisano/": {
+  "email": "biblioteca@comune.vicopisano.pit.it",
+  "fine": "2024-04-28",
+  "hash": "52448b232f44ceef06001c6c0a4260113c1acadd",
+  "inizio": "2024-04-28",
+  "lastmod": "2024-04-26T11:14:01+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-04-28",
+    "2024-04-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.796525",
+  "titolo": "Brunelleschi a Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/bruno-pontecorvo-da-pisa-a-mosca-un-viaggio-tra-storia-e-scienza/": {
+  "email": "info@palazzoblu.it",
+  "fine": "2025-02-09",
+  "hash": "3288558d3b4481ba93d98dbe1604f550a30399a9",
+  "inizio": "2025-01-11",
+  "lastmod": "2025-01-10T12:50:40+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Palazzo Blu, Lungarno Gambacorti, 9, Pisa",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2025-01-11",
+    "2025-02-09"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 916950",
+  "titolo": "Bruno Pontecorvo. Da Pisa a Mosca un viaggio tra storia e scienza",
+  "v": 4,
+  "verifica": true
+ },
+ "https://www.terredipisa.it/events/buti-manga-festival/": {
+  "email": "associazionegaribaldi.buti@gmail.com",
+  "fine": "2023-04-23",
+  "hash": "02d3cde1bad18810750d2ad18afc70d8d2f36d9a",
+  "inizio": "2023-04-22",
+  "lastmod": "2024-06-25T09:03:22+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2023-04-22",
+    "2023-04-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Buti Manga Festival",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/caccia-ai-tesori-arancioni-casciana-terme-e-vicopisano/": {
   "email": "",
   "fine": "2026-10-04",
@@ -1598,6 +1876,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/cacio-la-stazione-dei-formaggi-pisa/": {
+  "email": "",
+  "fine": "2023-11-05",
+  "hash": "3624e3bfc4fd365fdf15f8aff3d7b29af2168da1",
+  "inizio": "2023-11-04",
+  "lastmod": "2023-11-03T22:10:23+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Stazione Leopolda, Piazza Guerrazzi, Pisa",
+  "orario": "10:00–20:00",
+  "periodi": [
+   [
+    "2023-11-04",
+    "2023-11-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Cacio: la stazione dei formaggi | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/calci-stelle-terricciola/": {
   "email": "",
   "fine": "2026-08-02",
@@ -1616,6 +1915,27 @@
   "sito": "",
   "telefono": "0587.65651",
   "titolo": "Le Notti del Vino | Terricciola",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/calendario-escursioni-ripafratta-san-giuliano-terme/": {
+  "email": "",
+  "fine": "2025-05-25",
+  "hash": "45c7f16e2f9f08587aa22ed2d75fe5c2ea4e8cd8",
+  "inizio": "2025-05-25",
+  "lastmod": "2025-05-05T17:29:48+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Rocca di Ripafratta, Via della Rocca, Ripafratta",
+  "orario": "",
+  "periodi": [
+   [
+    "2025-05-25",
+    "2025-05-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Passeggiate lungo le Vie del Confine | Ripafratta",
   "v": 4,
   "verifica": false
  },
@@ -2509,6 +2829,27 @@
   "lastmod": "2026-12-24T11:45:02+00:00",
   "letta": "2026-12-24"
  },
+ "https://www.terredipisa.it/events/caveland-concorso-fotografico-vicopisano/": {
+  "email": "info@speleofotocontest.com",
+  "fine": "2024-09-15",
+  "hash": "0d671a36f1f59871642916146d0d4b8e6ccbb8f3",
+  "inizio": "2024-09-14",
+  "lastmod": "2025-06-27T22:25:34+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-09-14",
+    "2024-09-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Caveland, concorso fotografico | Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/cena-in-bianco-peccioli/": {
   "email": "",
   "fine": "2025-07-26",
@@ -2635,6 +2976,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/cene-galeotte-nel-carcere-di-volterra-2/": {
+  "email": "info@volterratur.it",
+  "fine": "2023-12-15",
+  "hash": "7d1845f6d7a93f9640021cf99d1ee81655442ba4",
+  "inizio": "2023-12-15",
+  "lastmod": "2023-08-20T19:56:50+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "20:00–23:00",
+  "periodi": [
+   [
+    "2023-12-15",
+    "2023-12-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588-86099",
+  "titolo": "Cene Galeotte nel Carcere di Volterra",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/cento-canti-di-dante-per-san-miniato/": {
   "email": "",
   "fine": "2026-11-08",
@@ -2740,6 +3102,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/chi-vuol-esser-lieto-sia-san-giuliano-terme/": {
+  "email": "info@chivuolesserlietosia.org",
+  "fine": "2024-05-11",
+  "hash": "4fb48c7fe344d1ae42495df5af593ff4232f79d0",
+  "inizio": "2024-05-11",
+  "lastmod": "2024-04-29T21:10:20+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Cimitero di Agnano, Strada Provinciale Lungomonte, Agnano",
+  "orario": "17:30–19:00",
+  "periodi": [
+   [
+    "2024-05-11",
+    "2024-05-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3478890899",
+  "titolo": "Festival musica classica “Chi vuol esser lieto sia”",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/chianni-eventi-estate/": {
   "email": "prolocochianni@gmail.com",
   "fine": "2026-08-30",
@@ -2761,6 +3144,11 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/chianni-gravel-classic/": {
+  "ko": true,
+  "lastmod": "2024-08-18T12:55:49+00:00",
+  "letta": "2027-01-01"
+ },
  "https://www.terredipisa.it/events/chiare-fresche-e-dolci-sere-estate-a-calcinaia/": {
   "email": "ufficio.stampa@comune.calcinaia.pi.it",
   "fine": "2026-09-27",
@@ -2779,6 +3167,27 @@
   "sito": "https://comune.calcinaia.pisa.it/",
   "telefono": "0587.265408",
   "titolo": "Estate a Calcinaia",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/chiassi-in-gusto-vicopisano/": {
+  "email": "turismo@comune.vicopisano.pi.it",
+  "fine": "2025-04-06",
+  "hash": "dcabf8191992056d88056180bb5536fd4d585063",
+  "inizio": "2025-04-06",
+  "lastmod": "2025-03-30T19:52:40+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico Vicopisano, centro, piazze e luoghi limitrofi, Vicopisano",
+  "orario": "",
+  "periodi": [
+   [
+    "2025-04-06",
+    "2025-04-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.796581",
+  "titolo": "Chiassi in Gusto | Vicopisano",
   "v": 4,
   "verifica": false
  },
@@ -2821,6 +3230,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Choco Moments | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/choco-pisa-festival-cioccolato/": {
+  "email": "info@alteregofiere.com",
+  "fine": "2023-11-19",
+  "hash": "df973c77298eedc370371bc5ea2066e53e87bab7",
+  "inizio": "2023-11-17",
+  "lastmod": "2025-06-19T10:44:28+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Logge di Banchi, Corso Italia, Pisa",
+  "orario": "10:00–20:00",
+  "periodi": [
+   [
+    "2023-11-17",
+    "2023-11-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "333 3405845 – 333",
+  "titolo": "ChocoPisa – Festival del cioccolato",
   "v": 4,
   "verifica": false
  },
@@ -3021,6 +3451,61 @@
   "sito": "",
   "telefono": "3249511491",
   "titolo": "Tursenum Festival a Terricciola",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/concerti-musica-classica-santa-croce-sull-arno/": {
+  "email": "",
+  "fine": "2023-07-27",
+  "hash": "bd0b459ad2e6cca6e9d93c9eca3f988258d3042b",
+  "inizio": "2023-07-13",
+  "lastmod": "2023-07-15T05:25:54+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "21:30–23:00",
+  "periodi": [
+   [
+    "2023-07-13",
+    "2023-07-13"
+   ],
+   [
+    "2023-07-20",
+    "2023-07-20"
+   ],
+   [
+    "2023-07-27",
+    "2023-07-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571.30642",
+  "titolo": "A Cielo Aperto – musica classica a Santa Croce sull’Arno",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/concerti-repubblica-ponsacco/": {
+  "ko": true,
+  "lastmod": "2025-03-29T09:18:45+00:00",
+  "letta": "2027-01-01"
+ },
+ "https://www.terredipisa.it/events/concerto-dei-kraftwerk-al-teatro-del-silenzio-di-lajatico/": {
+  "email": "",
+  "fine": "2025-07-18",
+  "hash": "e46b2649ea2fd0ef7db983f86db455941560f334",
+  "inizio": "2025-07-18",
+  "lastmod": "2024-12-23T09:56:59+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Teatro del Silenzio, Lajatico",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2025-07-18",
+    "2025-07-18"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Concerto dei Kraftwerk al Teatro del Silenzio di Lajatico",
   "v": 4,
   "verifica": false
  },
@@ -3255,6 +3740,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/corona-sunsets-festival-al-teatro-del-silenzio-di-lajatico/": {
+  "email": "",
+  "fine": "2023-07-22",
+  "hash": "7abe8eea32909e59e317582c5b96b870410117bc",
+  "inizio": "2023-07-22",
+  "lastmod": "2023-07-19T19:03:37+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2023-07-22",
+    "2023-07-22"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "“Corona Sunsets Festival World Tour” al Teatro del Silenzio di Lajatico",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/cosplay-pontedera/": {
   "email": "Pontederacosplay@gmail.com",
   "fine": "2026-09-26",
@@ -3273,6 +3779,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Pontedera Cosplay",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/costruire-piazza-dei-savalieri-in-mattoncini-lego-scuola-normale-superiore-pisa/": {
+  "email": "",
+  "fine": "2024-11-24",
+  "hash": "f90315c7755020bd7550995ccb174230d6d49e3e",
+  "inizio": "2024-11-23",
+  "lastmod": "2024-11-22T10:28:17+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza dei Cavalieri, Pisa",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2024-11-23",
+    "2024-11-24"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Costruire Piazza dei Cavalieri in mattoncini Lego | Scuola Normale Superiore, Pisa",
   "v": 4,
   "verifica": false
  },
@@ -3607,6 +4134,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/e-bike-tour-in-val-di-cecina/": {
+  "email": "",
+  "fine": "2024-08-28",
+  "hash": "9caf8841247ecb785e46b1531daec078ef5f2de1",
+  "inizio": "2024-08-28",
+  "lastmod": "2024-08-23T12:09:46+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico Pomarance, centro, piazze e luoghi limitrofi, Pomarance",
+  "orario": "08:30–12:30",
+  "periodi": [
+   [
+    "2024-08-28",
+    "2024-08-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Montecatini Val di Cecina E-bike Tour ogni mercoledì di luglio e agosto",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/e-state-a-terricciola/": {
   "email": "",
   "fine": "2026-09-27",
@@ -3755,6 +4303,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "El dia de los Muertos – Halloween a Terricciola",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/entra-a-far-parte-di-razza-umana-vieni-a-farti-fotografare/": {
+  "email": "",
+  "fine": "2025-06-29",
+  "hash": "8003d808d3780cec097c6f1b23ff3f75e410e597",
+  "inizio": "2025-06-23",
+  "lastmod": "2025-06-22T21:32:49+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Palazzo Blu, Lungarno Gambacorti, 9, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2025-06-23",
+    "2025-06-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Razza Umana” di Oliviero Toscani a Palazzo Blu | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -4273,6 +4842,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/estate-buti-off/": {
+  "email": "",
+  "fine": "2024-06-27",
+  "hash": "18da1264f2d17fbe17a1fecfd15d9bd53c13f802",
+  "inizio": "2024-06-27",
+  "lastmod": "2025-07-04T10:11:17+00:00",
+  "letta": "2027-01-01",
+  "luogo": "centro storico Buti, Piazza Garibaldi, Buti",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2024-06-27",
+    "2024-06-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587.722511",
+  "titolo": "Arie di Buti: festival estivo di musica e teatro",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/estate-calcesana-calci/": {
   "email": "",
   "fine": "2026-09-30",
@@ -4561,6 +5151,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/estate-sceprese-oratoio-pisa/": {
+  "email": "",
+  "fine": "2024-06-29",
+  "hash": "c3365b2e9f9faa0f70e1767061e087fcefc3c0d3",
+  "inizio": "2024-06-08",
+  "lastmod": "2024-07-05T22:46:30+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Circolo La Scepre, Via Fonda 15 - Oratoio, Pisa",
+  "orario": "21:00–23:30",
+  "periodi": [
+   [
+    "2024-06-08",
+    "2024-06-29"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pisa, Oratoio | Estate Sceprese",
+  "v": 4,
+  "verifica": true
+ },
  "https://www.terredipisa.it/events/estate-vecchianese/": {
   "email": "",
   "fine": "2026-09-26",
@@ -4729,6 +5340,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/eventi-mostre-palp-pontedera/": {
+  "email": "info.fondazionepontedera@gmail.com",
+  "fine": "2024-11-17",
+  "hash": "68eee1f86d8e15fb7638350a3b384cb7956a88b9",
+  "inizio": "2024-11-16",
+  "lastmod": "2024-11-13T07:05:04+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2024-11-16",
+    "2024-11-17"
+   ]
+  ],
+  "sito": "https://www.comune.pontedera.pi.it/27-premio-nazionale-di-arti-visive-giovanni-gronchi-citta-di-pontedera/",
+  "telefono": "0587299276",
+  "titolo": "“L’Era dei Libri” – Festival della letteratura Indipendente | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/eventi-musei-civici-san-miniato/": {
+  "email": "museicivicsanminiato@coopculture.it",
+  "fine": "2023-12-03",
+  "hash": "c3fa3a92d88d590773bcd55d64803323acb8c3b5",
+  "inizio": "2023-12-02",
+  "lastmod": "2023-11-27T16:41:53+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2023-12-02",
+    "2023-12-03"
+   ]
+  ],
+  "sito": "https://museisanminiato.it/",
+  "telefono": "345.3038991",
+  "titolo": "Celebrazioni dei 150 anni della nascita di Galileo Chini ai Musei Civici di San Miniato",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/eventi-musei-pisa/": {
   "email": "",
   "fine": "2027-05-21",
@@ -4742,6 +5395,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "DoMus, domeniche (e non solo) al Museo | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/eventi-museo-delle-sinopie-visite-gratuite-alla-mostra-temporanea-dietro-i-simboli/": {
+  "email": "",
+  "fine": "2025-07-18",
+  "hash": "c5614a5783688cd5920cb9ca056d356432f3ec9d",
+  "inizio": "2025-07-18",
+  "lastmod": "2025-07-14T11:30:47+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico Pisa, centro, piazze e luoghi limitrofi, Pisa",
+  "orario": "20:00–22:30",
+  "periodi": [
+   [
+    "2025-07-18",
+    "2025-07-18"
+   ]
+  ],
+  "sito": "https://www.impegnoefuturo.it/contattaci",
+  "telefono": "",
+  "titolo": "Eventi Museo delle Sinopie: Visite gratuite alla mostra temporanea “Dietro i simboli”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/eventi-piazza-dei-miracoli/": {
+  "email": "",
+  "fine": "2025-03-07",
+  "hash": "2ff1928369e7078987520322a4938baf10932e42",
+  "inizio": "2025-03-07",
+  "lastmod": "2025-03-31T14:44:38+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza dei Miracoli, Pisa",
+  "orario": "17:15–19:00",
+  "periodi": [
+   [
+    "2025-03-07",
+    "2025-03-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Un caffè al Museo delle Sinopie in Piazza dei Miracoli",
   "v": 4,
   "verifica": false
  },
@@ -4829,6 +5524,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/fancy-women-ride-bike-pisa/": {
+  "email": "info@smileandride.com",
+  "fine": "2024-09-22",
+  "hash": "b89e0c9fa504954ea73fb82d1da2176a0c2f5bad",
+  "inizio": "2024-09-22",
+  "lastmod": "2024-10-06T09:52:04+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza Vittorio Emanuele II, Piazza Vittorio Emanuele II, 5, Pisa",
+  "orario": "17:30–20:00",
+  "periodi": [
+   [
+    "2024-09-22",
+    "2024-09-22"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3755617631",
+  "titolo": "Pisa Fancy Women Bike Ride",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/fashion-in-flair-regalo-di-natale-alla-stazione-leopolda-di-pisa/": {
   "email": "",
   "fine": "2026-12-13",
@@ -4875,6 +5591,27 @@
   "titolo": "Festa dell’allegria a Morrona | Terricciola",
   "v": 4,
   "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-american-western-pontedera/": {
+  "email": "festaamericanwestern@gmail.com",
+  "fine": "2023-07-16",
+  "hash": "20d615d2de8bae8c63d743f2a32d96226b0bca97",
+  "inizio": "2023-07-07",
+  "lastmod": "2024-07-04T18:15:47+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza del Mercato, Pontedera",
+  "orario": "18:00–23:30",
+  "periodi": [
+   [
+    "2023-07-07",
+    "2023-07-16"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa American Western Pontedera  RIMANDATA",
+  "v": 4,
+  "verifica": true
  },
  "https://www.terredipisa.it/events/festa-becchi-vicopisano/": {
   "email": "grupporosellini@yahoo.it",
@@ -5191,6 +5928,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festa-del-cinghiale-sui-monti-pisani-uliveto-terme/": {
+  "email": "",
+  "fine": "2025-06-08",
+  "hash": "e21418f430d93780e77e111e0caa789d655ed86e",
+  "inizio": "2025-06-07",
+  "lastmod": "2025-06-07T07:47:51+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Campo sportivo Uliveto Terme, Via Provinciale Vicarese, 2, Uliveto Terme",
+  "orario": "19:00–23:00",
+  "periodi": [
+   [
+    "2025-06-07",
+    "2025-06-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa del cinghiale sui Monti Pisani | Uliveto Terme",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festa-del-cioccolato-cascina/": {
   "email": "",
   "fine": "2026-03-15",
@@ -5356,6 +6114,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Festa del Teatro “Dramma Popolare” | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-del-vino-montecastelli-igp-castelnuovo-val-di-cecina/": {
+  "email": "Dannymaxxy@libero.it",
+  "fine": "2025-07-06",
+  "hash": "fddeecfbd860606d91bc5eeb759533d453f3d5f7",
+  "inizio": "2025-07-05",
+  "lastmod": "2025-06-17T13:17:14+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Montecastelli Pisano, Castelnuovo Val di Cecina",
+  "orario": "",
+  "periodi": [
+   [
+    "2025-07-05",
+    "2025-07-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "342 1893647",
+  "titolo": "Montecastelli in Festa",
   "v": 4,
   "verifica": false
  },
@@ -5589,6 +6368,27 @@
   "titolo": "Festa dell’Arno | Uliveto Terme",
   "v": 4,
   "verifica": false
+ },
+ "https://www.terredipisa.it/events/festa-dello-sport-e-dellintrattenimento-san-giuliano-terme/": {
+  "email": "",
+  "fine": "2024-06-30",
+  "hash": "214042553838de8206e08ee90ef15b03ad879579",
+  "inizio": "2024-06-25",
+  "lastmod": "2024-06-27T21:12:58+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-06-25",
+    "2024-06-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festa dello sport e dell’intrattenimento | San Giuliano Terme",
+  "v": 4,
+  "verifica": true
  },
  "https://www.terredipisa.it/events/festa-dellolio-di-oliva-calci/": {
   "email": "",
@@ -5879,6 +6679,11 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festa-medievale-staffoli/": {
+  "ko": true,
+  "lastmod": "2023-09-03T13:29:27+00:00",
+  "letta": "2027-01-01"
+ },
  "https://www.terredipisa.it/events/festa-medievale-vicopisano/": {
   "email": "info@festamedievalevicopisano.it",
   "fine": "2026-09-06",
@@ -6140,6 +6945,11 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/feste-triennali-monteverdi-marittimo/": {
+  "ko": true,
+  "lastmod": "2024-07-21T19:24:43+00:00",
+  "letta": "2027-01-01"
+ },
  "https://www.terredipisa.it/events/festival-animali-narranti-allo-spazio-mumu/": {
   "email": "",
   "fine": "2026-09-20",
@@ -6179,6 +6989,47 @@
   "sito": "",
   "telefono": "0587.621437",
   "titolo": "Artempio, Festival delle Arti Vaghe | Montefoscoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/festival-cosimo-demedici-e-giorgio-vasari-vicopisano/": {
+  "email": "associazionethething@gmail.com",
+  "fine": "2024-11-24",
+  "hash": "af0df015707320fa340fdb1c5bbf2bfb18c09665",
+  "inizio": "2024-11-08",
+  "lastmod": "2024-11-08T11:34:39+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-11-08",
+    "2024-11-08"
+   ],
+   [
+    "2024-11-17",
+    "2024-11-17"
+   ],
+   [
+    "2024-11-19",
+    "2024-11-19"
+   ],
+   [
+    "2024-11-21",
+    "2024-11-21"
+   ],
+   [
+    "2024-11-24",
+    "2024-11-24"
+   ],
+   [
+    "2024-11-28",
+    "2024-11-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Festival “Cosimo de’Medici e Giorgio Vasari” | Vicopisano",
   "v": 4,
   "verifica": false
  },
@@ -6476,6 +7327,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/festival-muse-contemporanee/": {
+  "email": "associazionefanny@gmail.com",
+  "fine": "2023-10-13",
+  "hash": "d96f5daea3d21f4749121a656ca4b4dc5e1efd4b",
+  "inizio": "2023-10-13",
+  "lastmod": "2023-10-11T19:00:30+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "21:00–23:30",
+  "periodi": [
+   [
+    "2023-10-13",
+    "2023-10-13"
+   ]
+  ],
+  "sito": "",
+  "telefono": "347-6371189",
+  "titolo": "Festival “Muse Contemporanee e Note d’Arte”",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/festival-p-arte-da-noi/": {
   "email": "info@officinepapage.it",
   "fine": "2026-12-18",
@@ -6770,6 +7642,11 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/fiera-di-primavera-a-la-rosa-di-terricciola/": {
+  "ko": true,
+  "lastmod": "2024-04-29T20:53:02+00:00",
+  "letta": "2027-01-01"
+ },
  "https://www.terredipisa.it/events/fiera-di-primavera-vecchiano/": {
   "email": "",
   "fine": "2026-04-06",
@@ -7001,6 +7878,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/finale-miss-toscana-casciana-terme/": {
+  "email": "",
+  "fine": "2022-09-02",
+  "hash": "7175f0ca4dbe1eb71307ddf11d1e902f4a2a52e4",
+  "inizio": "2022-09-02",
+  "lastmod": "2023-07-26T09:27:16+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2022-09-02",
+    "2022-09-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Finale Miss Toscana | Casciana Terme 2022",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/food-fest-festival-pisa/": {
   "email": "",
   "fine": "2025-09-07",
@@ -7019,6 +7917,32 @@
   "sito": "https://www.alteregofiere.com/fest-food-festival/",
   "telefono": "3334317972",
   "titolo": "Fest Food Festival | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/forza-onore-e-storia-il-gioco-del-ponte-a-palazzo-reale-pisa/": {
+  "ko": true,
+  "lastmod": "2025-06-27T05:06:47+00:00",
+  "letta": "2027-01-01"
+ },
+ "https://www.terredipisa.it/events/fstival-street-market-san-miniato/": {
+  "email": "millanteeventitoscana@hotmail.com",
+  "fine": "2024-05-19",
+  "hash": "6c7fbd3e24b93481aa36faf967623fa8be742c63",
+  "inizio": "2024-05-16",
+  "lastmod": "2024-06-22T08:59:05+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza Luigi Einaudi, Montopoli in Val d'Arno",
+  "orario": "18:00–23:00",
+  "periodi": [
+   [
+    "2024-05-16",
+    "2024-05-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3343917242",
+  "titolo": "Street Food Festival | San Miniato Basso",
   "v": 4,
   "verifica": false
  },
@@ -7145,6 +8069,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Ganza Gravel nelle Terre di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/ganzo-comics-pisa/": {
+  "email": "",
+  "fine": "2024-12-08",
+  "hash": "77947c0932cf9ae6769710464ae784b7c88a92ad",
+  "inizio": "2024-12-07",
+  "lastmod": "2024-12-05T06:43:08+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "10:00–20:00",
+  "periodi": [
+   [
+    "2024-12-07",
+    "2024-12-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Ganzo Comics | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/ghezzano-summer-festival/": {
+  "email": "ghznevents@gmail.com",
+  "fine": "2024-06-21",
+  "hash": "1be4997bf1c398a1beaabe627967be2d20f2df01",
+  "inizio": "2024-06-21",
+  "lastmod": "2024-05-28T06:54:06+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Parco Pubblico Pratali, Via Berchet, Ghezzano",
+  "orario": "17:00–23:00",
+  "periodi": [
+   [
+    "2024-06-21",
+    "2024-06-21"
+   ]
+  ],
+  "sito": "https://www.ghznevents.com/prodotto/ghezzano-summer-festival/",
+  "telefono": "",
+  "titolo": "Ghezzano Summer Festival",
   "v": 4,
   "verifica": false
  },
@@ -7694,6 +8660,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/giro-ditalia-a-pisa-tappa-a-cronometro-20-maggio/": {
+  "email": "",
+  "fine": "2025-05-20",
+  "hash": "1aeab8d80f08d7be6e707146bc5a25a87c3a3f6d",
+  "inizio": "2025-05-20",
+  "lastmod": "2025-04-30T07:50:20+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza dei Miracoli, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2025-05-20",
+    "2025-05-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Giro d’Italia a Pisa – tappa a cronometro 20 maggio",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/giro-ditalia-plogging-casciana-terme/": {
+  "email": "",
+  "fine": "2025-05-25",
+  "hash": "4b8a0780d2ddd04e8dc97a4ed0591561e5c53420",
+  "inizio": "2025-05-25",
+  "lastmod": "2025-04-22T09:32:32+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza Garibaldi, Casciana Terme",
+  "orario": "09:30–12:30",
+  "periodi": [
+   [
+    "2025-05-25",
+    "2025-05-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Giro d’Italia Plogging | Casciana Terme",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/giro-toscana-memorial-martini/": {
   "email": "",
   "fine": "2026-09-09",
@@ -8177,6 +9185,77 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/i-giorni-dell-orsa-ponsacco/": {
+  "email": "",
+  "fine": "2024-04-28",
+  "hash": "3b5985273e746a8424fbbf5c5418956aa2d78f6b",
+  "inizio": "2024-04-07",
+  "lastmod": "2024-04-24T21:28:39+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza della Chiesa, Ponsacco",
+  "orario": "17:00–19:00",
+  "periodi": [
+   [
+    "2024-04-07",
+    "2024-04-07"
+   ],
+   [
+    "2024-04-21",
+    "2024-04-21"
+   ],
+   [
+    "2024-04-28",
+    "2024-04-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 738111",
+  "titolo": "Musicando in Versi | Ponsacco",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/i-sabati-del-villaggio-montecalvoli/": {
+  "email": "musei@comune.santamariaamonte.pi.it",
+  "fine": "2025-07-19",
+  "hash": "796d787f4aae8b16e292976cad7c9ee66326a01d",
+  "inizio": "2025-07-19",
+  "lastmod": "2025-07-07T07:28:42+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Montecalvoli, Piazza del Comune, Montecalvoli",
+  "orario": "21:30–23:30",
+  "periodi": [
+   [
+    "2025-07-19",
+    "2025-07-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3333495168",
+  "titolo": "I Sabati del Villaggio | Montecalvoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/i-suoni-del-rosso-fiorentino-alla-pinacoteca-civica-di-volterra/": {
+  "email": "",
+  "fine": "2025-05-11",
+  "hash": "5c78ccc796837d3bafea3647ac3a68e2c66dbdbf",
+  "inizio": "2025-05-11",
+  "lastmod": "2025-05-02T09:15:11+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Pinacoteca Civica, Via dei Sarti, 1, Volterra",
+  "orario": "21:15–23:15",
+  "periodi": [
+   [
+    "2025-05-11",
+    "2025-05-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588 87580",
+  "titolo": "I suoni del Rosso Fiorentino alla Pinacoteca Civica di Volterra",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/i-suoni-di-sillene-festival-itinerante-nelle-terre-delle-acque-casciana-terme/": {
   "email": "",
   "fine": "2026-08-11",
@@ -8454,6 +9533,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/international-lyrical-festival-volterra/": {
+  "email": "",
+  "fine": "2024-08-30",
+  "hash": "81baa2cce62ed3577323f6047f1ca96ab3c54e80",
+  "inizio": "2024-08-30",
+  "lastmod": "2024-08-17T08:44:26+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Teatro Persio Flacco, Via dei Sarti, 37, Volterra",
+  "orario": "18:00–20:00",
+  "periodi": [
+   [
+    "2024-08-30",
+    "2024-08-30"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "International Lyrical Festival | Volterra",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/internet-festival-pisa/": {
   "email": "segreteria@internetfestival.it",
   "fine": "2026-10-11",
@@ -8517,6 +9617,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/italian-motor-week-pontedera-e-pisa/": {
+  "email": "pontederaeventi@gmail.com",
+  "fine": "2023-09-23",
+  "hash": "2353490364219a56e8023fc76d11bd4d2a83d2ee",
+  "inizio": "2023-09-10",
+  "lastmod": "2023-09-11T19:20:48+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2023-09-10",
+    "2023-09-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Italian Motor Week | Pontedera",
+  "v": 4,
+  "verifica": true
+ },
  "https://www.terredipisa.it/events/jazz-in-macelleria-san-miniato/": {
   "email": "",
   "fine": "2026-10-25",
@@ -8537,6 +9658,48 @@
   "titolo": "Sagra dell’olio novo e del fegatello | La Serra – San Miniato",
   "v": 4,
   "verifica": false
+ },
+ "https://www.terredipisa.it/events/joyful-world-rassegna-di-canto-e-musica-internazionale-capannoli/": {
+  "email": "",
+  "fine": "2025-04-02",
+  "hash": "0b280235fb9f64cd1f9ae32507c33e3f350834ce",
+  "inizio": "2025-04-02",
+  "lastmod": "2025-03-30T19:37:24+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Chiesa di San Bartolomeo Apostolo, Piazza San Bartolomeo, 1, Capannoli",
+  "orario": "21:00–22:00",
+  "periodi": [
+   [
+    "2025-04-02",
+    "2025-04-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Joyful World: Rassegna di canto e musica internazionale | Capannoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/kobra-festival-della-strada-a-palazzo-blu-pisa/": {
+  "email": "info@palazzoblu.it",
+  "fine": "2024-01-07",
+  "hash": "a96ec298dffd81bfec0612e549b204578cd9209c",
+  "inizio": "2024-01-02",
+  "lastmod": "2024-01-01T13:12:01+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Kobra e il Festival della Strada",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-01-02",
+    "2024-01-07"
+   ]
+  ],
+  "sito": "https://palazzoblu.it/mostra/festival-della-strada/",
+  "telefono": "",
+  "titolo": "Kobra in mostra a Palazzo Blu! Festival della Strada",
+  "v": 4,
+  "verifica": true
  },
  "https://www.terredipisa.it/events/la-bambina-ricolma-di-cielo-tiepolo-in-mostra-al-museo-diocesano-di-san-miniato/": {
   "email": "museodiocesano@diocesisanminiato.it",
@@ -8572,6 +9735,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Rievocazione della Battaglia del Ponte di Sacco AD 1497",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/la-circolare-dei-castelli-quattro-domeniche-a-spasso-nei-borghi-del-valdarno/": {
+  "email": "",
+  "fine": "2024-04-28",
+  "hash": "410868a41d75a066e7a17f91fa4392d37fa83a77",
+  "inizio": "2024-04-28",
+  "lastmod": "2024-10-09T08:29:27+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-04-28",
+    "2024-04-28"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "“La Circolare dei Castelli”: quattro domeniche alla scoperta del Valdarno – edizione primavera",
   "v": 4,
   "verifica": false
  },
@@ -9079,6 +10263,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/lirica-cinema-arsenale-pisa/": {
+  "email": "",
+  "fine": "2025-05-27",
+  "hash": "6bc0cd55fe772d899a4fcdd987dc5c03325e096a",
+  "inizio": "2025-05-27",
+  "lastmod": "2025-05-22T09:04:49+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Cinema Arsenale, Via San Martino, angolo Via Scaramucci, Pisa",
+  "orario": "18:00–20:00",
+  "periodi": [
+   [
+    "2025-05-27",
+    "2025-05-27"
+   ]
+  ],
+  "sito": "https://www.arsenalecinema.com/archivio-eventi/lirica-allarsenale-opera-at-the-arsenale-2025",
+  "telefono": "",
+  "titolo": "Martedì di Lirica all’Arsenale | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/ljke-eat-lajatico/": {
   "email": "prolocolajatico@gmail.com",
   "fine": "2026-09-05",
@@ -9205,6 +10410,35 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/maggio-passione-cristo-buti/": {
+  "email": "compagniamaggiopietrofrediani@gmail.com",
+  "fine": "2025-04-20",
+  "hash": "193d26991810b7d5895402dc9cc0740dba2af5b4",
+  "inizio": "2025-04-13",
+  "lastmod": "2025-04-06T06:08:30+00:00",
+  "letta": "2027-01-01",
+  "luogo": "centro storico Buti, Piazza Garibaldi, Buti",
+  "orario": "17:00–19:00",
+  "periodi": [
+   [
+    "2025-04-06",
+    "2025-04-06"
+   ],
+   [
+    "2025-04-13",
+    "2025-04-13"
+   ],
+   [
+    "2025-04-27",
+    "2025-04-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 724548",
+  "titolo": "Rassegna del Maggio e Ottava Rima  | Buti",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mangia-longa/": {
   "email": "ufficioturistico@comune.pontedera.pi.it",
   "fine": "2026-05-17",
@@ -9223,6 +10457,27 @@
   "sito": "",
   "telefono": "3887583081",
   "titolo": "Mangia… Longa | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mangiandando-ponsacco/": {
+  "email": "",
+  "fine": "2023-09-02",
+  "hash": "1becb12fb058d867b1d4c7c96ce832176c07e033",
+  "inizio": "2023-09-02",
+  "lastmod": "2023-09-03T13:32:28+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2023-09-02",
+    "2023-09-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 735447",
+  "titolo": "Mangiandando | Ponsacco",
   "v": 4,
   "verifica": false
  },
@@ -9391,6 +10646,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Marenia | Estate sul Litorale Pisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/marina-di-pisa-musica-e-street-food/": {
+  "email": "linomarcuccetti@yahoo.it",
+  "fine": "2025-06-02",
+  "hash": "3bbfba1c83acd7e3995a0bb93dec30f0540ba2d7",
+  "inizio": "2025-06-01",
+  "lastmod": "2025-06-02T06:50:13+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza Sardegna, Marina di Pisa",
+  "orario": "18:00–00:00",
+  "periodi": [
+   [
+    "2025-06-01",
+    "2025-06-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Marina di Pisa : Street Food e Fiesta Loca",
   "v": 4,
   "verifica": false
  },
@@ -9919,6 +11195,48 @@
   "lastmod": "2026-05-06T20:09:02+00:00",
   "letta": "2026-12-30"
  },
+ "https://www.terredipisa.it/events/mille-miglia-pontedera/": {
+  "email": "",
+  "fine": "2023-08-27",
+  "hash": "6525a72159720d0a2d0bfd92b0d107eac89b8388",
+  "inizio": "2023-07-18",
+  "lastmod": "2023-07-26T10:04:24+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "10:00–18:30",
+  "periodi": [
+   [
+    "2023-07-18",
+    "2023-08-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra fotografica al Museo Piaggio: Dal mare sul Mare”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mitica-marcia-notturna-di-montopoli/": {
+  "email": "arcodicastruccio@gmail.com",
+  "fine": "2025-06-20",
+  "hash": "d0500ff5624fdaa39809857720d4757e455dbbb8",
+  "inizio": "2025-06-20",
+  "lastmod": "2025-06-09T08:58:52+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "20:30–23:30",
+  "periodi": [
+   [
+    "2025-06-20",
+    "2025-06-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "335 5280225",
+  "titolo": "Mitica Marcia notturna di Montopoli",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/molina-mon-amour/": {
   "email": "associazionemolinamonamour@gmail.com",
   "fine": "2027-05-27",
@@ -10056,6 +11374,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-a-palazzo-blu-igort-attraversare-le-forme/": {
+  "email": "info@palazzoblu.it",
+  "fine": "2023-09-10",
+  "hash": "fb806027870b8c41b00e7d40caf1951f2702a4f4",
+  "inizio": "2023-09-01",
+  "lastmod": "2023-09-01T07:03:12+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2023-09-01",
+    "2023-09-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra a Palazzo Blu “Igort: Attraversare le forme”",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-a-pisa-collezionismo-e-spiritualismo-nel-900-per-lviii-centenario-di-san-francesco/": {
   "email": "francesca.cagianelli@gmail.com",
   "fine": "2026-12-05",
@@ -10098,6 +11437,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-alabastro-volterra/": {
+  "email": "info@volterratur.it",
+  "fine": "2025-01-06",
+  "hash": "ed34b86ea1c8a1e59ff81b26cac19195371196f8",
+  "inizio": "2025-01-03",
+  "lastmod": "2024-12-31T16:31:57+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro Studi Maria Maddalena, Piazza San Giovanni, Volterra",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2025-01-03",
+    "2025-01-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588.86099",
+  "titolo": "Mostra “Banski: realismo capitalista” al Centro Studi – prorogata al 6 gennaio 2025| Volterra",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-alla-torre-guelfa-il-novecento-di-catarsini/": {
   "email": "info@fondazionecatarsini.com",
   "fine": "2025-09-26",
@@ -10119,6 +11479,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-aprilia-vista-da-oriente-al-museo-piaggio-pontedera/": {
+  "email": "",
+  "fine": "2024-04-06",
+  "hash": "d87978b32a806eabfc6a785e015aeb712511d69d",
+  "inizio": "2024-04-06",
+  "lastmod": "2024-04-06T07:16:24+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2024-04-06",
+    "2024-04-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Aprilia vista da Oriente” al Museo Piaggio | Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-autunnale-a-palazzo-blu/": {
+  "email": "info@palazzoblu.it",
+  "fine": "2025-02-23",
+  "hash": "eda7c2c283023c3804814205b665872d18489182",
+  "inizio": "2025-02-13",
+  "lastmod": "2025-02-13T11:24:26+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Palazzo Blu, Lungarno Gambacorti, 9, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2025-02-13",
+    "2025-02-23"
+   ]
+  ],
+  "sito": "https://palazzoblu.it/mostra/explore-oceani-ultima-frontiera/",
+  "telefono": "",
+  "titolo": "Mostra “HOKUSAI” a Palazzo Blu – orario prolungato | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-autunnale-edward-hopper-a-palazzo-blu-pisa/": {
   "email": "info@palazzoblu.it",
   "fine": "2027-03-07",
@@ -10132,6 +11534,27 @@
   "sito": "",
   "telefono": "050 916950",
   "titolo": "Mostra autunnale “Edward Hopper” a Palazzo Blu | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-babb-vita-opera-e-bugia-al-palp-di-pontedera/": {
+  "email": "",
+  "fine": "2025-05-11",
+  "hash": "72208bfb6c8e706f4a76868cf3c2a6d235f54617",
+  "inizio": "2025-05-08",
+  "lastmod": "2025-05-08T14:47:31+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Palazzo Pretorio, Piazza Curtatone, 1, Pontedera",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2025-05-08",
+    "2025-05-11"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Babb: Vita, Opera e “Bugia” al PALP di Pontedera",
   "v": 4,
   "verifica": false
  },
@@ -10174,6 +11597,27 @@
   "sito": "",
   "telefono": "050926573 – 334",
   "titolo": "Mostra “Confronti” al Museo di Palazzo Reale | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-dalla-meloria-al-milione-pisa-palazzo-toscanelli/": {
+  "email": "",
+  "fine": "2024-10-27",
+  "hash": "5d680d1ce53969de74bb6cbbd7a53aefb09b7953",
+  "inizio": "2024-10-27",
+  "lastmod": "2024-10-27T11:21:25+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Archivio di Stato, Lungarno Mediceo, Pisa",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2024-10-27",
+    "2024-10-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Dalla Meloria al Milione” | Pisa, Palazzo Toscanelli",
   "v": 4,
   "verifica": false
  },
@@ -10319,6 +11763,60 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-echoes-mk1-a-palazzo-pretorio-vicopisano/": {
+  "email": "massimo@massimofrancalanci.com",
+  "fine": "2024-01-07",
+  "hash": "6f7da0916872fa9be6fbe007846d8d8757fa8d7c",
+  "inizio": "2023-12-09",
+  "lastmod": "2023-12-20T16:54:31+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "10:30–20:00",
+  "periodi": [
+   [
+    "2023-12-08",
+    "2023-12-08"
+   ],
+   [
+    "2024-01-07",
+    "2024-01-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Echoes MK1” a Palazzo Pretorio | Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-elliott-erwitt-icons-agli-arsenali-repubblicani-di-pisa/": {
+  "email": "",
+  "fine": "2025-05-04",
+  "hash": "7c2ec0a12715aaafc87389bb117dc3574fdd4761",
+  "inizio": "2025-04-23",
+  "lastmod": "2025-04-22T09:58:28+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Arsenali Repubblicani, Via Bonanno, Pisa",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2025-04-20",
+    "2025-04-21"
+   ],
+   [
+    "2025-04-25",
+    "2025-04-25"
+   ],
+   [
+    "2025-05-01",
+    "2025-05-01"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Elliott Erwitt. Icons” agli Arsenali Repubblicani di Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-fashion-sport-tourism-al-museo-della-grafica-di-pisa/": {
   "email": "museodellagrafica@adm.unipi.it",
   "fine": "2024-01-28",
@@ -10424,6 +11922,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-guarneri-hemmes-illusione-e-vibrazione-al-museo-piaggio/": {
+  "email": "",
+  "fine": "2024-01-16",
+  "hash": "65074af4cbe55edcc630f3151f26749848740a3b",
+  "inizio": "2024-01-01",
+  "lastmod": "2024-01-08T12:22:26+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-01-01",
+    "2024-01-16"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Guarneri – Hemmes, illusione e Vibrazione” al Museo Piaggio",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-guerra-senza-eroi-jacques-courtois-detto-il-borgognone-e-la-pittura-di-battaglia-tra-sei-e-settecento/": {
   "email": "info.fondazionepontedera@gmail.com",
   "fine": "2027-04-04",
@@ -10477,6 +11996,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-i-sigilli-di-al-tikha-in-oman/": {
+  "email": "info.gipsoteca@sma.unipi.it",
+  "fine": "2025-07-19",
+  "hash": "94c1f81786964738bf9955afdcc955bd9c447a78",
+  "inizio": "2025-07-08",
+  "lastmod": "2025-07-04T10:31:31+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Gipsoteca di arte antica, Piazza San Paolo all'Orto, Pisa",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2025-07-08",
+    "2025-07-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 2211278",
+  "titolo": "Mostra “I Sigilli di Al Tikha in Oman”alla Gipsoteca di Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-icons-di-steve-mc-curry-a-pisa/": {
+  "email": "",
+  "fine": "2024-04-07",
+  "hash": "94ca5c465e7e3c147906293ca4a9804d893fdef7",
+  "inizio": "2024-03-01",
+  "lastmod": "2024-03-02T14:14:06+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Il percorso espositivo",
+  "orario": "10:00–19:00",
+  "periodi": [
+   [
+    "2024-03-01",
+    "2024-04-07"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Icons” di Steve McCurry a Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-jump-la-fotografia-in-movimento-a-volterra/": {
   "email": "",
   "fine": "2026-09-27",
@@ -10495,6 +12056,52 @@
   "sito": "",
   "telefono": "",
   "titolo": "Mostra “Jump: la fotografia in movimento” a Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-kryptos-inganno-e-mimetismo-nel-mondo-animale-museo-storia-naturale-di-calci/": {
+  "email": "info@msn.unipi.it",
+  "fine": "2023-11-12",
+  "hash": "b2bcc13ae1e1caa96b38d015dcb8557e9ed142fd",
+  "inizio": "2023-11-01",
+  "lastmod": "2023-11-08T13:49:33+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2023-11-01",
+    "2023-11-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.2212970",
+  "titolo": "Mostra “Kryptòs. Inganno e mimetismo nel mondo animale” – Museo Storia Naturale di Calci",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-la-torre-allo-specchio-pisa/": {
+  "email": "",
+  "fine": "2024-09-30",
+  "hash": "fd1ff4cd7d8720da91821bef01b32edb5ef2a21d",
+  "inizio": "2024-09-16",
+  "lastmod": "2024-09-15T05:52:14+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Museo Opera Duomo, Piazza Arcivescovado, 1, Pisa",
+  "orario": "09:00–20:00",
+  "periodi": [
+   [
+    "2024-09-20",
+    "2024-09-20"
+   ],
+   [
+    "2024-09-27",
+    "2024-09-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra e incontri ” La Torre allo Specchio” | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -10579,6 +12186,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Mostra “Ligabue. Il ruggito dell’anima” | Pisa, Arsenali Repubblicani",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-ludoteca-scientifica-pisa/": {
+  "email": "ludotecascientifica@gmail.com",
+  "fine": "2025-05-31",
+  "hash": "c34b12467e7d14c2da2465cede7a4e74f50a775e",
+  "inizio": "2025-05-31",
+  "lastmod": "2025-08-01T18:08:44+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Cittadella Galileiana, Via Bonanno Pisano, 2, Pisa",
+  "orario": "20:00–22:00",
+  "periodi": [
+   [
+    "2025-05-31",
+    "2025-05-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "320.0403946",
+  "titolo": "Alla Ludoteca Scientifica le Serate astronomiche | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -10897,6 +12525,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-piaggio-100-anni-a-pontedera/": {
+  "email": "",
+  "fine": "2025-02-23",
+  "hash": "b4752cbc42ff4fbc9e629d9740d7f33d28484db0",
+  "inizio": "2025-02-08",
+  "lastmod": "2025-02-08T10:41:58+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Museo Piaggio, Via Rinaldo Piaggio, Pontedera",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2025-02-08",
+    "2025-02-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra “Piaggio: 100 anni a Pontedera”",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-pietro-bacola-paesaggi-di-vita-a-palazzo-blu-pisa/": {
   "email": "info@palazzoblu.it",
   "fine": "2026-11-08",
@@ -11060,6 +12709,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/mostra-skim-dolcevita-al-museo-piaggio-di-pontedera/": {
+  "email": "galleria@arte-sanlorenzo.it",
+  "fine": "2025-04-05",
+  "hash": "7e787316a3fd49e9e7b2b2b2d778097665fb81ab",
+  "inizio": "2025-04-01",
+  "lastmod": "2025-03-31T09:27:50+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Museo Piaggio, Via Rinaldo Piaggio, Pontedera",
+  "orario": "10:00–18:00",
+  "periodi": [
+   [
+    "2025-04-01",
+    "2025-04-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571 43595",
+  "titolo": "Mostra SKIM – Dolcevita al Museo Piaggio di Pontedera",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-su-de-chirico-a-palazzo-grifoni-san-miniato/": {
+  "email": "galleria@arte-sanlorenzo.it",
+  "fine": "2025-03-23",
+  "hash": "e9057bc0358198e183061090fefc24e1ba4a28e2",
+  "inizio": "2025-03-23",
+  "lastmod": "2025-03-23T12:53:32+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Palazzo Grifoni, Piazza Grifoni, 12, San Miniato",
+  "orario": "09:00–18:00",
+  "periodi": [
+   [
+    "2025-03-23",
+    "2025-03-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "+39 0571 43595",
+  "titolo": "Mostra su De Chirico a Palazzo Grifoni | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/mostra-su-lord-byron-a-palazzo-toscanelli-pisa/": {
   "email": "",
   "fine": "2026-10-18",
@@ -11183,6 +12874,22 @@
   "sito": "",
   "telefono": "0587 27171",
   "titolo": "Mostra “Viaggi Dipinti” di Marina Romiti al Museo Piaggio",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/mostra-volterra/": {
+  "email": "segreteria@itinera.info",
+  "fine": "2024-05-09",
+  "hash": "62749785569af97bae371a3c94d02f7001b28a16",
+  "inizio": "2024-03-28",
+  "lastmod": "2024-03-28T12:02:49+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Palazzo dei Priori, Piazza dei Priori, Volterra",
+  "orario": "09:00–19:00",
+  "periodi": [],
+  "sito": "https://volterra22.it/eventi/raffaello-gambogi/",
+  "telefono": "0586.894563",
+  "titolo": "Mostra “1984-2024 L’alabastro ritrovato” | Volterra",
   "v": 4,
   "verifica": false
  },
@@ -13300,6 +15007,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/passeggiate-gratuite-a-castelnuovo-val-di-cecina/": {
+  "email": "utc@comune.castelnuovo.pi.it",
+  "fine": "2023-09-12",
+  "hash": "3869ea269a5abfc069e5faaa3fb482ceb5606d86",
+  "inizio": "2023-09-12",
+  "lastmod": "2023-09-01T06:50:11+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "17:00–18:30",
+  "periodi": [
+   [
+    "2023-09-12",
+    "2023-09-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588 20775",
+  "titolo": "Passeggiate del martedì negli angoli nascosti di Castelnuovo VDC",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/passeggiate-nel-borgo-di-lari/": {
   "email": "",
   "fine": "2026-08-27",
@@ -13339,6 +15067,27 @@
   "sito": "",
   "telefono": "3403460859",
   "titolo": "Passeggiate storico naturalistiche | San Miniato",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/passione-moto-guzzi-larte-di-ettore-gambioli-mostra-al-museo-piaggio/": {
+  "email": "museo@museopiaggio.it",
+  "fine": "2023-11-12",
+  "hash": "00084c401086c10fbf1ef8f201fff874c6f97378",
+  "inizio": "2023-11-12",
+  "lastmod": "2023-11-12T19:23:25+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2023-11-12",
+    "2023-11-12"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 27171",
+  "titolo": "Passione Moto Guzzi: l’arte di Ettore Gambioli | Mostra al Museo Piaggio",
   "v": 4,
   "verifica": false
  },
@@ -13444,6 +15193,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Festival “Pensavo Peccioli”",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/pensavo-peccioli/": {
+  "email": "info@pensavopeccioli.it",
+  "fine": "2024-09-04",
+  "hash": "636a47f717aa8a1baa7503fbaf6fb097327c9710",
+  "inizio": "2024-09-04",
+  "lastmod": "2024-08-29T16:00:58+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Incubatore d’impresa, Via De Chirico, Peccioli",
+  "orario": "21:30–23:00",
+  "periodi": [
+   [
+    "2024-09-04",
+    "2024-09-04"
+   ]
+  ],
+  "sito": "https://www.pensavopeccioli.it/#",
+  "telefono": "0587.672158",
+  "titolo": "Aspettando Pensavo Peccioli “Cose d’autunno” – dialogo tra Carlo Cottarelli e Oscar Farinetti",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/per-giuseppe-viviani-museo-della-grafica/": {
+  "email": "",
+  "fine": "2023-10-15",
+  "hash": "7027c5e04b62bdaa5523a0f0a5aa39abae429898",
+  "inizio": "2023-10-01",
+  "lastmod": "2023-10-03T20:37:41+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Palazzo Lanfranchi – Museo della Grafica, Lungarno Galilei, 9, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2023-10-01",
+    "2023-10-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Per Giuseppe Viviani. Omaggio al Principe di Boccadarno – Mostra al Museo della Grafica",
   "v": 4,
   "verifica": false
  },
@@ -13598,6 +15389,27 @@
   "ko": true,
   "lastmod": "2026-09-15T11:53:25+00:00",
   "letta": "2026-12-27"
+ },
+ "https://www.terredipisa.it/events/pisa-buskers/": {
+  "email": "",
+  "fine": "2022-09-24",
+  "hash": "d759d1d077b6c88f5c4acf8783843b48d0821590",
+  "inizio": "2022-09-23",
+  "lastmod": "2023-09-21T20:06:51+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2022-09-23",
+    "2022-09-24"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Pisa Buskers: Festival degli artisti di strada  “Giardino Incantato”",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/pisa-chinese-film-festival/": {
   "email": "",
@@ -13955,6 +15767,27 @@
   "titolo": "Capodanno alla Piscina esterna di Casciana Terme",
   "v": 4,
   "verifica": true
+ },
+ "https://www.terredipisa.it/events/pizza-festival-pisa/": {
+  "email": "",
+  "fine": "2024-04-21",
+  "hash": "c4f87f040d42f28032b1340fba3428b9b87fac7c",
+  "inizio": "2024-04-19",
+  "lastmod": "2024-03-28T12:34:12+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza Don Minzoni, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-04-19",
+    "2024-04-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "371.6161167",
+  "titolo": "Pizza Festival | Pisa",
+  "v": 4,
+  "verifica": false
  },
  "https://www.terredipisa.it/events/pomarance-in-piazza/": {
   "email": "info@pomaranceinpiazza.net",
@@ -14732,6 +16565,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/puccini-chamber-opera-festival-alla-pieve-di-san-casciano/": {
+  "email": "info@puccini-iocal.it",
+  "fine": "2025-05-25",
+  "hash": "3535906051d12097786dc570a8acbdd95598fa45",
+  "inizio": "2025-05-25",
+  "lastmod": "2025-04-17T13:23:29+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Pieve di San Cassiano, Via della Pieve, San Casciano",
+  "orario": "21:00–22:30",
+  "periodi": [
+   [
+    "2025-05-25",
+    "2025-05-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Puccini Chamber Opera Festival alla Pieve di San Casciano",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/punto-arte-festival-volterra/": {
   "email": "jeannette@puntoarte.nl",
   "fine": "2026-07-09",
@@ -14771,6 +16625,27 @@
   "sito": "",
   "telefono": "0571.479486",
   "titolo": "Quattro passi in Valdarno | Castelfranco di Sotto",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/quattro-stagioni-sulle-mura-di-pisa/": {
+  "email": "",
+  "fine": "2024-10-06",
+  "hash": "9f83f68536bd1576f1d894d72bf7d5a6eaf17947",
+  "inizio": "2024-10-06",
+  "lastmod": "2024-10-03T13:00:36+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Mura di Pisa, Piazza dei Miracoli, , Pisa",
+  "orario": "16:00–18:00",
+  "periodi": [
+   [
+    "2024-10-06",
+    "2024-10-06"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Yoga sulle Mura aspettando il tramonto | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -14900,6 +16775,48 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/raduno-fan-harry-potter-pisa/": {
+  "email": "",
+  "fine": "2022-09-01",
+  "hash": "ea9b94367aded256ca117d74b4fe53092d18b927",
+  "inizio": "2022-08-27",
+  "lastmod": "2023-07-26T09:26:04+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Cittadella Galileiana, Via Bonanno Pisano, 2, Pisa",
+  "orario": "",
+  "periodi": [
+   [
+    "2022-08-27",
+    "2022-09-01"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Raduno dei fan di Harry Potter 2022",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/raduno-vespa-pontedera/": {
+  "email": "",
+  "fine": "2024-04-21",
+  "hash": "2b0b8275466079283f33ff83cea314caa834a74c",
+  "inizio": "2024-04-18",
+  "lastmod": "2025-02-17T10:05:20+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-04-18",
+    "2024-04-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Vespa World Days: Pontedera",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/rally-casciana-terme/": {
   "email": "info@visitcascianatermelari.it",
   "fine": "2026-09-06",
@@ -14981,6 +16898,27 @@
   "sito": "",
   "telefono": "388.8459119",
   "titolo": "Festa della cucina povera | Castellina Marittima",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/rassegna-peccioli-classica-peccioli/": {
+  "email": "",
+  "fine": "2024-05-19",
+  "hash": "b2e9742a7190bd8f383a238673a10bc7d01d9720",
+  "inizio": "2024-05-18",
+  "lastmod": "2024-05-19T06:31:15+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "09:00–13:00",
+  "periodi": [
+   [
+    "2024-05-18",
+    "2024-05-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 672158",
+  "titolo": "Tra arte e natura: trekking a Ghizzano di Peccioli",
   "v": 4,
   "verifica": false
  },
@@ -15315,6 +17253,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/rosso-di-scena-teatro-amatoriale-a-buti/": {
+  "email": "info@butiteatro.it",
+  "fine": "2024-05-25",
+  "hash": "c13408ab7953088db09cf453b8fc36dd69e0d9a0",
+  "inizio": "2024-05-04",
+  "lastmod": "2024-05-08T08:03:39+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2024-05-04",
+    "2024-05-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 724548",
+  "titolo": "Rosso di Scena – Teatro amatoriale a Buti",
+  "v": 4,
+  "verifica": true
+ },
  "https://www.terredipisa.it/events/rosso-montopoli-in-val-darno/": {
   "email": "IAT@COMUNE.MONTOPOLI.PI.IT",
   "fine": "2026-08-02",
@@ -15354,6 +17313,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Sabato Botanico | Visita guidata mensile",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/sabato-raccontando-santa-maria-a-monte/": {
+  "email": "",
+  "fine": "2024-06-08",
+  "hash": "31303bdc33a019954183b94530600d6bec6a54a3",
+  "inizio": "2024-06-08",
+  "lastmod": "2024-06-02T17:19:58+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
+  "orario": "17:00–18:00",
+  "periodi": [
+   [
+    "2024-06-08",
+    "2024-06-08"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Sabato Raccontando – Leggere coi bambini | Santa Maria a Monte",
   "v": 4,
   "verifica": false
  },
@@ -16322,6 +18302,32 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/san-miniato-dei-lettori/": {
+  "email": "",
+  "fine": "2024-05-26",
+  "hash": "5cf784c1d22b2c6f09658b7c4e3690ac2237373b",
+  "inizio": "2024-05-25",
+  "lastmod": "2024-05-24T13:08:43+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-05-25",
+    "2024-05-26"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571.42745",
+  "titolo": "San Miniato dei Lettori",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/san-miniato-notte-san-lorenzo/": {
+  "ko": true,
+  "lastmod": "2024-08-23T09:12:05+00:00",
+  "letta": "2027-01-01"
+ },
  "https://www.terredipisa.it/events/san-valentino-a-casciana-terme/": {
   "email": "",
   "fine": "2026-02-15",
@@ -16403,6 +18409,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Festival del Tibet | Pomaia",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/santa-maria-a-monte-celebra-vincenzo-galilei-con-una-mostra-permanente/": {
+  "email": "musei@comune.santamariaamonte.pi.it",
+  "fine": "2024-01-20",
+  "hash": "f1652117b1ba7602d6bd6c9b8f13e2055bc78dc4",
+  "inizio": "2024-01-20",
+  "lastmod": "2024-01-10T11:50:03+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico Santa Maria a Monte, centro, piazze e luoghi limitrofi, Santa Maria a Monte",
+  "orario": "10:00–13:00",
+  "periodi": [
+   [
+    "2024-01-20",
+    "2024-01-20"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3333495168",
+  "titolo": "Mostra permanente di Vincenzo Galilei | Santa Maria a Monte",
   "v": 4,
   "verifica": false
  },
@@ -16550,6 +18577,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Estate a Montescudaio",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/scavi-archeologici-santa-mustiola-peccioli/": {
+  "email": "",
+  "fine": "2025-07-18",
+  "hash": "0206c6aa92dc03af704cccdbeb482aedcf9c4bbd",
+  "inizio": "2025-07-18",
+  "lastmod": "2025-07-18T14:13:14+00:00",
+  "letta": "2027-01-01",
+  "luogo": "scavi Santa Mustiola, Ghizzano , Peccioli",
+  "orario": "21:00–22:30",
+  "periodi": [
+   [
+    "2025-07-18",
+    "2025-07-18"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0587 672158 / 936423",
+  "titolo": "Visite guidate area archeologica di Santa Mustiola | Peccioli",
   "v": 4,
   "verifica": false
  },
@@ -16742,6 +18790,27 @@
   "v": 4,
   "verifica": true
  },
+ "https://www.terredipisa.it/events/settembre-a-vicopisano/": {
+  "email": "turismo@comune.vicopisano.pi.it",
+  "fine": "2023-12-03",
+  "hash": "01aaae6e6ca585b0c9a6a1642f0c7e81ccdb5037",
+  "inizio": "2023-12-03",
+  "lastmod": "2023-11-12T19:18:16+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "16:00–18:00",
+  "periodi": [
+   [
+    "2023-12-03",
+    "2023-12-03"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050 796581",
+  "titolo": "Rassegna di musica “Pietre Armoniche” a Vicopisano",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/settembre-sangiulianese-san-giuliano-terme/": {
   "email": "",
   "fine": "2026-10-18",
@@ -16844,6 +18913,27 @@
   "sito": "",
   "telefono": "351.5321262",
   "titolo": "Sgambata a Capannoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/signoria-montalto-parco-giochi-fauglia/": {
+  "email": "",
+  "fine": "2024-08-25",
+  "hash": "985e03286a571a7e809f57e79424ca64e006cd6c",
+  "inizio": "2024-08-24",
+  "lastmod": "2024-08-25T14:56:21+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Parco storico Montalto, Via Querciole, Fauglia",
+  "orario": "18:00–23:45",
+  "periodi": [
+   [
+    "2024-08-24",
+    "2024-08-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3661311575",
+  "titolo": "Fauglia | “Contra Normannes”al Parco medievale di Montalto",
   "v": 4,
   "verifica": false
  },
@@ -17110,6 +19200,39 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/stagione-al-teatro-rossini-di-pontasserchio-san-giuliano-terme/": {
+  "email": "teatrorossini@gmail.com",
+  "fine": "2024-12-20",
+  "hash": "017b2a83d1cda6c1ea6ad22808fd053eb2840cc9",
+  "inizio": "2024-12-07",
+  "lastmod": "2024-12-07T18:50:42+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Teatro Rossini, Piazza Palmiro Togliatti, 4, Pontasserchio",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-11-30",
+    "2024-11-30"
+   ],
+   [
+    "2024-12-06",
+    "2024-12-07"
+   ],
+   [
+    "2024-12-20",
+    "2024-12-20"
+   ],
+   [
+    "2024-12-22",
+    "2024-12-22"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Stagione al Teatro Rossini, Pontasserchio | San Giuliano T.",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/stagione-al-teatro-verdi-santa-croce-sullarno/": {
   "email": "info@giallomare.it",
   "fine": "2027-03-24",
@@ -17234,6 +19357,48 @@
   "sito": "",
   "telefono": "334 9972297",
   "titolo": "Stravino | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/street-food-capannoli/": {
+  "email": "",
+  "fine": "2025-06-15",
+  "hash": "f5d1974354eed4622db6a32e49017298cd11f25a",
+  "inizio": "2025-06-15",
+  "lastmod": "2025-06-14T21:02:44+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Capannoli, sedi varie, Capannoli",
+  "orario": "18:00–23:00",
+  "periodi": [
+   [
+    "2025-06-15",
+    "2025-06-15"
+   ]
+  ],
+  "sito": "",
+  "telefono": "339.2027829",
+  "titolo": "Street Food | Capannoli",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/street-food-cascina/": {
+  "email": "",
+  "fine": "2024-03-17",
+  "hash": "3a0eaf11d648051ee66253bd8f44a815772515ad",
+  "inizio": "2024-03-15",
+  "lastmod": "2024-03-14T16:25:00+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-03-15",
+    "2024-03-17"
+   ]
+  ],
+  "sito": "",
+  "telefono": "393.9117966",
+  "titolo": "International Street Food Fest | Cascina",
   "v": 4,
   "verifica": false
  },
@@ -17509,6 +19674,27 @@
   "sito": "",
   "telefono": "0587 65651",
   "titolo": "Mostra “Omaggio a Collodi” al Teatro Comunale di Terricciola",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/teatro-in-galera-al-castello-di-lari/": {
+  "email": "info@castellodilari.it",
+  "fine": "2025-05-04",
+  "hash": "1f4010bceb6e245b4c015183e7b625147030a170",
+  "inizio": "2025-05-04",
+  "lastmod": "2025-05-02T07:20:21+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Castello dei Vicari, Via del Castello, Lari",
+  "orario": "15:30–18:30",
+  "periodi": [
+   [
+    "2025-05-04",
+    "2025-05-04"
+   ]
+  ],
+  "sito": "",
+  "telefono": "334.3963782",
+  "titolo": "Teatro in Galera al Castello di Lari",
   "v": 4,
   "verifica": false
  },
@@ -17837,6 +20023,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/tra-castelli-e-castagne-ripafratta/": {
+  "email": "info@ripafratta.it",
+  "fine": "2024-11-10",
+  "hash": "e0df88977c2c53bcad8e98e710996b3bdc91e95e",
+  "inizio": "2024-11-10",
+  "lastmod": "2024-10-29T15:55:58+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "09:00–13:00",
+  "periodi": [
+   [
+    "2024-11-10",
+    "2024-11-10"
+   ]
+  ],
+  "sito": "",
+  "telefono": "3398358584",
+  "titolo": "Autunno a Ripafratta",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/tra-oriente-e-occidente-un-viaggio-nel-tempo-alla-scoperta-dei-bacini-ceramici-islamici-al-museo-san-matteo-pisa/": {
   "email": "",
   "fine": "2025-10-18",
@@ -17855,6 +20062,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Tra Oriente e Occidente: Un Viaggio nel Tempo alla Scoperta dei Bacini Ceramici Islamici al Museo San Matteo Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/tra-sogno-magia-e-benessere-pisa-2/": {
+  "email": "",
+  "fine": "2025-06-02",
+  "hash": "8d6154b1f868881c7c8d2a74748c48ed69c3efde",
+  "inizio": "2025-05-31",
+  "lastmod": "2025-05-22T07:08:29+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Stazione Leopolda, Piazza Guerrazzi, Pisa",
+  "orario": "15:00–23:00",
+  "periodi": [
+   [
+    "2025-05-31",
+    "2025-06-02"
+   ]
+  ],
+  "sito": "",
+  "telefono": "333.3405845",
+  "titolo": "Tra sogno, magia e benessere – edizione estiva | Pisa",
   "v": 4,
   "verifica": false
  },
@@ -18152,6 +20380,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/un-sonno-bestia-il-sonno-nel-mondo-animale-museo-storia-naturale-di-calci/": {
+  "email": "info@msn.unipi.it",
+  "fine": "2025-01-25",
+  "hash": "3840643db644bee6ba292432ca9811fe8345af79",
+  "inizio": "2025-01-13",
+  "lastmod": "2025-01-10T12:44:33+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Museo Storia Naturale, Via Roma, Calci",
+  "orario": "09:00–19:00",
+  "periodi": [
+   [
+    "2025-01-13",
+    "2025-01-25"
+   ]
+  ],
+  "sito": "",
+  "telefono": "050.2212970",
+  "titolo": "Mostra “Le specie aliene nelle acque interne e le minacce alla biodiversità” al Museo di Storia Naturale di Calci |",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/una-notte-a-santo-pietro-belvedere/": {
   "email": "",
   "fine": "2026-07-04",
@@ -18212,6 +20461,27 @@
   "sito": "",
   "telefono": "3386761609",
   "titolo": "Vagamonti: Camminate sul Monte Pisano",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/venerdi-di-fauglia/": {
+  "email": "",
+  "fine": "2025-04-19",
+  "hash": "6290083e14abf1492c8a8494427ff25716c0273f",
+  "inizio": "2025-04-19",
+  "lastmod": "2025-04-10T10:15:46+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Acciaiolo di Fauglia, Via Guglielmo Marconi, Acciaiolo di Fauglia",
+  "orario": "09:20–14:00",
+  "periodi": [
+   [
+    "2025-04-19",
+    "2025-04-19"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Museo Kienerk e Caseificio Busti",
   "v": 4,
   "verifica": false
  },
@@ -18298,6 +20568,27 @@
   "titolo": "Vespa in Vetrina | Pisa",
   "v": 4,
   "verifica": false
+ },
+ "https://www.terredipisa.it/events/vespart-pontedera-art-exhibition-al-palp/": {
+  "email": "info.fondazionepontedera@gmail.com",
+  "fine": "2024-04-21",
+  "hash": "ad8f54bf0c1b0ff114f356c372f42255936bdc98",
+  "inizio": "2024-04-17",
+  "lastmod": "2024-04-17T07:30:56+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "",
+  "periodi": [
+   [
+    "2024-04-17",
+    "2024-04-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Vespart: Pontedera Art Exhibition in attesa del Vespa World Days",
+  "v": 4,
+  "verifica": true
  },
  "https://www.terredipisa.it/events/vespri-dorgano-nella-cattedrale-di-pisa/": {
   "email": "",
@@ -18814,6 +21105,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/visite-del-fai-buti-i-personaggi-e-le-tradizioni/": {
+  "email": "",
+  "fine": "2024-09-07",
+  "hash": "a58e6243ddc8c1115c3043a668052065e6c120cf",
+  "inizio": "2024-09-07",
+  "lastmod": "2024-09-03T08:21:15+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "10:00–12:30",
+  "periodi": [
+   [
+    "2024-09-07",
+    "2024-09-07"
+   ]
+  ],
+  "sito": "http://www.faiprenotazioni.fondoambiente.it",
+  "telefono": "",
+  "titolo": "Visite del FAI: Buti: i personaggi e le tradizioni",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/visite-escursioni-al-museo-della-geotermia-a-larderello/": {
   "email": "",
   "fine": "2027-03-31",
@@ -18827,6 +21139,48 @@
   "sito": "",
   "telefono": "",
   "titolo": "Visita al Museo della Geotermia e al Soffione di Larderello",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visite-gratuite-al-museo-dellopera-del-duomo-pisa/": {
+  "email": "",
+  "fine": "2025-06-14",
+  "hash": "94bc04f339508eab9f746b69f58962c8bf3b7ceb",
+  "inizio": "2025-06-14",
+  "lastmod": "2025-06-07T08:59:19+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Piazza Duomo, Pisa",
+  "orario": "15:00–17:00",
+  "periodi": [
+   [
+    "2025-06-14",
+    "2025-06-14"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visita guidata gratuita al Museo dell’Opera del Duomo | Pisa",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visite-guidate-agli-angoli-nascosti-di-montecastelli-pisano/": {
+  "email": "info@volterratur.it",
+  "fine": "2023-09-05",
+  "hash": "24ab29a76746063d3f21c5033366f863afca17b7",
+  "inizio": "2023-09-05",
+  "lastmod": "2023-09-01T06:40:48+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "17:00–18:45",
+  "periodi": [
+   [
+    "2023-09-05",
+    "2023-09-05"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0588.20775",
+  "titolo": "Visite guidate agli angoli nascosti di Montecastelli Pisano",
   "v": 4,
   "verifica": false
  },
@@ -19065,6 +21419,43 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/visite-guidate-casino-nobili-pisa/": {
+  "email": "info@casinodeinobili.com",
+  "fine": "2024-03-31",
+  "hash": "29be3ef2b4be57e164bfd3aa801a82bce48248c0",
+  "inizio": "2024-03-02",
+  "lastmod": "2024-02-28T08:00:14+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Casino dei Nobili, Piazza Garibaldi, Pisa",
+  "orario": "15:00–16:30",
+  "periodi": [
+   [
+    "2024-03-02",
+    "2024-03-03"
+   ],
+   [
+    "2024-03-09",
+    "2024-03-10"
+   ],
+   [
+    "2024-03-16",
+    "2024-03-17"
+   ],
+   [
+    "2024-03-23",
+    "2024-03-24"
+   ],
+   [
+    "2024-03-30",
+    "2024-03-31"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Visite guidate al Casino dei Nobili | Pisa",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/visite-guidate-da-giugno-a-dicembre-a-buti/": {
   "email": "",
   "fine": "2026-12-20",
@@ -19212,6 +21603,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Viaggio nel mondo del sale: la Salina Locatelli | Saline di Volterra",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/visite-guidate-sulle-mura-medievali-di-pisa-in-autunno-e-inverno/": {
+  "email": "r.zortea@coopculture.it",
+  "fine": "2024-09-27",
+  "hash": "70b389faa4fc295dd34d1e9d5faf636782f966f3",
+  "inizio": "2024-09-27",
+  "lastmod": "2024-09-22T09:56:50+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Mura di Pisa, Piazza dei Miracoli, , Pisa",
+  "orario": "21:00–23:00",
+  "periodi": [
+   [
+    "2024-09-27",
+    "2024-09-27"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0500987480",
+  "titolo": "Quattro stagioni sulle Mura di Pisa",
   "v": 4,
   "verifica": false
  },
@@ -19430,6 +21842,27 @@
   "sito": "https://avanzi.unipi.it/percorso-didattico%20una-passeggiata-negli-agro-ecosistemi/",
   "telefono": "338.4965482",
   "titolo": "Open Day al Centro Avanzi, ex Tenuta di Tombolo",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/viviparco-tra-uomo-e-natura-san-rossore/": {
+  "email": "info@azulteatro.com",
+  "fine": "2024-09-22",
+  "hash": "3bffb69a11124d556f0c268d3792263264fad1ef",
+  "inizio": "2024-09-21",
+  "lastmod": "2024-09-16T10:52:12+00:00",
+  "letta": "2027-01-01",
+  "luogo": "",
+  "orario": "18:00–22:00",
+  "periodi": [
+   [
+    "2024-09-21",
+    "2024-09-22"
+   ]
+  ],
+  "sito": "",
+  "telefono": "333-3061368",
+  "titolo": "Concerti alla Villa del Gombo| San Rossore",
   "v": 4,
   "verifica": false
  },
@@ -19664,6 +22097,27 @@
   "v": 4,
   "verifica": false
  },
+ "https://www.terredipisa.it/events/volterra-prima-citta-cultura-toscana-2022/": {
+  "email": "",
+  "fine": "2023-07-21",
+  "hash": "b33e85f516df485fbae118061ad576d90c339158",
+  "inizio": "2023-07-21",
+  "lastmod": "2023-07-20T15:25:50+00:00",
+  "letta": "2027-01-01",
+  "luogo": "salina locatelli, via delle moie vecchie, saline di volterra",
+  "orario": "18:00–20:00",
+  "periodi": [
+   [
+    "2023-07-21",
+    "2023-07-21"
+   ]
+  ],
+  "sito": "",
+  "telefono": "",
+  "titolo": "Mostra fotografica della Compagnia della Fortezza nella Salina Locatelli",
+  "v": 4,
+  "verifica": false
+ },
  "https://www.terredipisa.it/events/volterra-teatro-volterra/": {
   "email": "info@compagniadellafortezza.org",
   "fine": "2026-07-26",
@@ -19703,6 +22157,27 @@
   "sito": "",
   "telefono": "",
   "titolo": "Volterragusto: Mostra mercato del tartufo marzuolo e dei prodotti tipici",
+  "v": 4,
+  "verifica": false
+ },
+ "https://www.terredipisa.it/events/volumi-sonori-nella-biblioteca-di-san-miniato/": {
+  "email": "prestito@comune.san-miniato.pi.it",
+  "fine": "2025-05-23",
+  "hash": "32698ad26690edfcec7600626e454d4ffe035fe2",
+  "inizio": "2025-05-23",
+  "lastmod": "2025-04-22T09:54:25+00:00",
+  "letta": "2027-01-01",
+  "luogo": "Centro storico San Miniato, centro, piazze e luoghi limitrofi, San Miniato",
+  "orario": "21:15–22:45",
+  "periodi": [
+   [
+    "2025-05-23",
+    "2025-05-23"
+   ]
+  ],
+  "sito": "",
+  "telefono": "0571/406710",
+  "titolo": "“Volumi Sonori 3” nella Biblioteca di San Miniato",
   "v": 4,
   "verifica": false
  },
